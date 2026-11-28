@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T16:20:15.796590+00:00",
+  "actualizado": "2026-11-28T16:31:17.133479+00:00",
   "total": 500,
   "items": [
     {
@@ -80,6 +80,17 @@
         "Presidente"
       ],
       "fecha": "2026-11-28T14:02:28+00:00"
+    },
+    {
+      "titulo": "Vehículo detonó una mina antitanque en sector fronterizo con Perú",
+      "link": "https://www.cooperativa.cl/noticias/pais/region-de-arica/vehiculo-detono-una-mina-antitanque-en-sector-fronterizo-con-peru/2026-11-28/101310.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "La Fiscalía de Frontera de Arica investiga una nueva detonación de una mina que fue activada por un vehículo en el sector del Hito 16, una zona de campos minados en la frontera con Perú.\nSegún informó la Jefatura de Área Fronteriza de la Región de Arica y Parinacota, el hecho ocurrió a las 23:30 horas del viernes, cuando se detectó la aproximación de un vehículo al campo minado ubicado en la zona ",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-11-28T13:13:10+00:00"
     },
     {
       "titulo": "Kast defiende a ministro Rabat y pide rechazar acusación constitucional: “No ha cometido ninguna infracción legal ni constitucional”",
@@ -5630,17 +5641,6 @@
         "Senadores"
       ],
       "fecha": "2026-11-25T00:20:33+00:00"
-    },
-    {
-      "titulo": "Florencia Pérez llegó a Chillán luciendo flamante medalla de plata",
-      "link": "https://ladiscusion.cl/florencia-perez-llego-a-chillan-luciendo-flamante-medalla-de-plata/",
-      "fuente": "La Discusión (Chillán)",
-      "region": "Ñuble",
-      "resumen": "La Municipalidad de Chillán recibió a la destacada tenimesista paralímpica Florencia Pérez, quien obtuvo la medalla de plata en el mundial de la especialidad disputado en Tailandia, logro que la posiciona entre las mejores exponentes del mundo en su disciplina. La deportista fue recibida por el alcalde Camilo Benavente en un encuentro donde también participaron [&#8230;]",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-11-25T00:19:00+00:00"
     }
   ]
 }
