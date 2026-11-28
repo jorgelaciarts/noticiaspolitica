@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T20:01:32.682415+00:00",
+  "actualizado": "2026-11-28T20:16:24.096066+00:00",
   "total": 500,
   "items": [
     {
@@ -24,6 +24,17 @@
         "Diputados"
       ],
       "fecha": "2026-11-28T19:44:44+00:00"
+    },
+    {
+      "titulo": "Puerto Montt premiará a cinco grupos de innovación universitaria con un viaje a Estados Unidos",
+      "link": "https://www.cooperativa.cl/noticias/pais/region-de-los-lagos/puerto-montt-premiara-a-cinco-grupos-de-innovacion-universitaria-con-un/2026-11-28/163918.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "La Municipalidad de Puerto Montt lanzó el Patagonia Tech Summit, iniciativa que brindará a estudiantes de educación superior de la ciudad la posibilidad de conocer problemas reales de la industria local y buscarles solución a través de la innovación, con un viaje a Estados Unidos.\nCon el apoyo de la Universidad San Sebastián, Universidad Austral, Universidad de Los Lagos, Universidad Santo Tomas e",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-11-28T19:39:18+00:00"
     },
     {
       "titulo": "UDI busca crear nueva instancia de coordinación política y legislativa en el Congreso: Incluiría al PNL - CNN Chile",
@@ -61,6 +72,17 @@
         "Diputados"
       ],
       "fecha": "2026-11-28T17:58:28+00:00"
+    },
+    {
+      "titulo": "Partido Nacional Libertario cuestiona al cardenal Fernando Chomalí por defensa a ministra de Salud May Chomalí - 24horas",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVWFoa3hJUkRRTmxtSEhhWHRRYWNqWG0zVFNjbWo0dmQ4RW0yOWdfdDAzRkNpdVJObjNIQktXSXEza0x3UUpPMkpqakc2LTNpbmQ2ZVBJQnB5Zk5OcmxBbUVMc1YtU1pTNUhRWldRaGJ3cE56amYxNl9JRnFZSU1wZmptZ0dvOXFJaDZjNWJuLW9kWGIxS0Utc09EdW5Tb0VPc0I0RWUxV0YtOExhelE?oc=5",
+      "fuente": "24Horas (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Partido Nacional Libertario cuestiona al cardenal Fernando Chomalí por defensa a ministra de Salud May Chomalí&nbsp;&nbsp;24horas",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-11-28T17:31:00+00:00"
     },
     {
       "titulo": "Partido Nacional Libertario cuestiona al cardenal Fernando Chomalí por defensa a ministra de Salud May Chomalí - 24horas",
@@ -5620,28 +5642,6 @@
         "Senadores"
       ],
       "fecha": "2026-11-25T03:06:06+00:00"
-    },
-    {
-      "titulo": "Cámara de Diputados de Chile aprueba resolución para juzgar crímenes de lesa humanidad en Cuba - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORTV2cU8tY2xBVkxoc0NTYVpReTY1UUZ3UzVxOW82RnFuc24wRjA2YS1qZTRhV2FfWHJKQnNaQms0N3JmLXJXYkdhOEo5amVzLWJLbVE0Y1l6OGYtUW1CNkxRQzczcm1ZWklFdkpPbnJXWWRyWUJzUkU0Tk5HZ0JZQlotLUlXNnRPcjBuajE1QmZGY1h6OE56dHh0UTFubG84a1I5MDBDTmJmWnlJZWpCRE05Uy1fTEVLeXpKUExUT0tmbFp6eGN3c1JBZWMxTXJY0gHrAUFVX3lxTFBNb3FxWGh1UlphNk4ySVlGTUpzTUxQdllYaV94TVB4VjlfSGtYSmdPMDNfOUJ3bVVzVFJnOEVqRk15MWVvN1pmNk53Y1Nqd2hwYjFRREx2TXZMNUpEeXZ4MGtwTG1DS2IzR1U2WVNIY0pVTUplY3kydlRLRTVqQnVBcGpEajRjdmUtMjQ5aHNybUxnR3FGeHZLOW05QjZxYjZUZ2hFa0lBZ0lsUF9heXN0Mm1Fc0hsVmNtSGp5VDU0Zm12NHR5VG9SSmhYa0dxbjRQTkxzOWZRUmt4cGVLV3ZJeW16NXJ6S2k0b2s?oc=5",
-      "fuente": "Infobae - América/Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Cámara de Diputados de Chile aprueba resolución para juzgar crímenes de lesa humanidad en Cuba&nbsp;&nbsp;Infobae",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-11-25T02:49:00+00:00"
-    },
-    {
-      "titulo": "\"Menos votos afirmativos que la semana pasada\": Las diferencias en el PDG que marcan la AC contra Rabat - Emol",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMDNpeUs3SENrTGt3S3BCZF9TLWN3bTVFbWtSSVhKa0FQa01vMTVvRzlJQ2JkWGJaanVadnJ3T1l2UnpPVmFqSU5hOWVnQUZFN2NLVTJJckcwLVpjNmh4RExBbzZvZ21RbzkwQV9BZWk4SFYxNGJ2TUdNMlF0TWNrd1J2cDJDbkVMZWFIVUpXZlJZUDNm?oc=5",
-      "fuente": "Emol - Nacional (vía Google News)",
-      "region": "Nacional",
-      "resumen": "\"Menos votos afirmativos que la semana pasada\": Las diferencias en el PDG que marcan la AC contra Rabat&nbsp;&nbsp;Emol",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-11-25T02:09:23+00:00"
     }
   ]
 }
