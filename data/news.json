@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-11-29T21:16:20.373681+00:00",
+  "actualizado": "2026-11-29T21:31:34.115390+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "El PP de Alberto Núñez Feijóo gana las elecciones y suma mayoría absoluta con Vox",
+      "link": "https://laprensaaustral.cl/2026/11/29/el-pp-de-alberto-nunez-feijoo-gana-las-elecciones-y-suma-mayoria-absoluta-con-vox/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "El Partido Popular (PP), liderado por Alberto Núñez Feijóo, se impuso en las elecciones generales de España y consiguió, junto a Vox, una mayoría absoluta de 186 diputados, resultado que pone fin a ocho años de gobierno del socialista Pedro Sánchez. Con el 39,62% de los votos escrutados, los populares obtenían 134 escaños, mientras que...",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-11-29T21:29:27+00:00"
+    },
     {
       "titulo": "Derecha española podría ganar las elecciones, según sondeos difundidos por la televisión pública",
       "link": "https://laprensaaustral.cl/2026/11/29/derecha-espanola-podria-ganar-las-elecciones-segun-sondeos-difundidos-por-la-television-publica/",
@@ -5628,18 +5639,6 @@
         "Diputados"
       ],
       "fecha": "2026-11-25T16:07:11+00:00"
-    },
-    {
-      "titulo": "“Feliz cumpleaños, presidente Augusto Pinochet”: Diputada Santelices sorprende con saludo a Pinochet durante debate en la Cámara",
-      "link": "https://www.theclinic.cl/2026/11/25/feliz-cumpleanos-presidente-augusto-pinochet-diputada-santelices-sorprende-con-saludo-a-pinochet-durante-debate-en-la-camara/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "En medio de la discusión por la ley de Presupuesto 2027 en la Cámara de Diputadas y Diputados, la diputada independiente de la bancada UDI, Macarena Santelices, protagonizó un tenso momento luego de recordar el cumpleaños del dictador Augusto Pinochet y señalar que este miércoles 25 de noviembre “cumpliría un nuevo año”. Santelices también cuestionó a los parlamentarios de oposición que califican ",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-11-25T16:05:48+00:00"
     }
   ]
 }
