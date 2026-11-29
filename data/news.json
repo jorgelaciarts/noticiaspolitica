@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T11:46:32.468775+00:00",
+  "actualizado": "2026-11-29T12:01:27.012209+00:00",
   "total": 500,
   "items": [
     {
@@ -662,6 +662,17 @@
         "Diputados"
       ],
       "fecha": "2026-11-28T03:31:00+00:00"
+    },
+    {
+      "titulo": "Presidente Kast sobre dichos de Rau por desempleo: \"El sueño de encontrar trabajo se empieza a recuperar\" - 24horas",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaWVCS2dZOUZZUGp0Q2FvYkJfNS1yT3pfTWVaV0FoT3FrX2J0SXE2Sk42cHpFWl9TM2o2c1pDM2R0Q0dUYkVoRmNDaE5KUjAweng2emNlRFdXTnR0d2lzZVczbEx2WUhKMmVfc3c3RzRxYkFmR2ZVQ3JBcUtBcFZIeU5QLXRQWjNtaTlvZ19oNENQVTFub2pzZjYzNE95Q1M4UXRCbWJiNA?oc=5",
+      "fuente": "24Horas (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Presidente Kast sobre dichos de Rau por desempleo: \"El sueño de encontrar trabajo se empieza a recuperar\"&nbsp;&nbsp;24horas",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-11-28T03:05:00+00:00"
     },
     {
       "titulo": "Presidente Kast sobre dichos de Rau por desempleo: \"El sueño de encontrar trabajo se empieza a recuperar\" - 24horas",
@@ -5635,18 +5646,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-11-25T12:09:00+00:00"
-    },
-    {
-      "titulo": "Caso firmas: PPD exige explicaciones a senador Juan Luis Castro",
-      "link": "https://ladiscusion.cl/caso-firmas-ppd-exige-explicaciones-a-senador-juan-luis-castro/",
-      "fuente": "La Discusión (Chillán)",
-      "region": "Ñuble",
-      "resumen": "La controversia por el retiro de los permisos constitucionales de los senadores Ximena Órdenes y Fidel Espinoza continuó escalando este martes y abrió un nuevo flanco de tensión entre el Partido Socialista (PS) y el Partido por la Democracia (PPD), en medio de una investigación del Ministerio Público por una eventual falsificación de documentos. El [&#8230;]",
-      "categorias": [
-        "Partidos políticos",
-        "Senadores"
-      ],
-      "fecha": "2026-11-25T12:02:13+00:00"
     }
   ]
 }
