@@ -1,7 +1,20 @@
 {
-  "actualizado": "2026-11-30T15:46:31.414834+00:00",
+  "actualizado": "2026-11-30T16:01:37.788635+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Las últimas y desesperadas gestiones opositoras para sumar al PDG a la acusación contra Rabat y evitar nuevo triunfo de La Moneda",
+      "link": "https://www.theclinic.cl/2026/11/30/las-ultimas-y-desesperadas-gestiones-opositoras-para-sumar-al-pdg-a-la-acusacion-contra-rabat-y-evitar-nuevo-triunfo-de-la-moneda/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "Acercamientos de dirigentes opositores con Franco Parisi, diálogos reservados con diputados del PDG y una presión pública sobre quienes han anunciado su abstención han marcado las horas previas a la votación de la acusación constitucional contra el ministro de Justicia. Los cálculos preliminares de la oposición apuntan a que les faltan cuatro votos y, ante un eventual rechazo del libelo, en el sec",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-11-30T15:57:08+00:00"
+    },
     {
       "titulo": "AC contra Rabat: diputadas Jiles y Parisi (PDG) llegan al Congreso para votar libelo",
       "link": "https://www.lanacion.cl/ac-contra-rabat-diputadas-jiles-y-parisi-pdg-llegan-al-congreso-para-votar-libelo/",
@@ -545,6 +558,18 @@
         "Presidente"
       ],
       "fecha": "2026-11-30T12:37:51+00:00"
+    },
+    {
+      "titulo": "[Streaming] Acusación contra ministro Rabat: Defensa descarta cuestión previa",
+      "link": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/streaming-acusacion-contra-ministro-rabat-defensa-descarta-cuestion/2026-11-30/092733.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Al mediodía de este lunes comenzó en la Cámara de Diputadas y Diputados la votación de la acusación constitucional contra el ministro de Justicia, Fernando Rabat.\nEl juicio político aborda las rebajas de condena otorgadas a pederastas, los beneficios concedidos a condenados por crímenes de lesa humanidad y eventuales infracciones al principio de probidad.\n\n[Lea también] Los argumentos de la acusac",
+      "categorias": [
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-11-30T12:27:33+00:00"
     },
     {
       "titulo": "[Streaming] Acusación contra Rabat: Cámara vota con el PDG y abstenciones como clave",
@@ -5610,28 +5635,6 @@
         "Presidente"
       ],
       "fecha": "2026-11-26T07:00:00+00:00"
-    },
-    {
-      "titulo": "Diputado Héctor ulloa (PPD) presidente comisión investigadora por la caída del fondo E: “Aquí no ha habido un mea culpa ni una autocrítica por parte de las AFP” - Diario Financiero",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRXBLcEpFdkJub1QzT3kyMjRxMno3cVRFNVBIWFAzZlpOUkhqMDh2cDV0VzFOczdyZVF0Xzh6eHZwamhTMWZZV18zUkFuZ2NHRFJlcFZWaDloVXUtbGwybjlSSTJSWVlaWU5pcFJtZk10UFFvS1VCNDczYVhwbzNBWUtEZklzRFZsNHNwTlJWcWVnYjRUSDViOE1OYXVhcldaVHVweUU0cWRqZ3lDd0E?oc=5",
-      "fuente": "Diario Financiero (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Diputado Héctor ulloa (PPD) presidente comisión investigadora por la caída del fondo E: “Aquí no ha habido un mea culpa ni una autocrítica por parte de las AFP”&nbsp;&nbsp;Diario Financiero",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-11-26T07:00:00+00:00"
-    },
-    {
-      "titulo": "El Congreso de Chile aprobó los presupuestos generales de Kast para 2027: prevén ajustes en educación, salud y cultura - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZWhDSnlzejREOVBLd3cwOFQxU3hBc1VxRlhaZkNqQVRWSG5RSTVmSDZsXzRqYVBOZWZlUzZlbVZKTTRQdVkxUmtwSnVkcmtndmlveldMNTdQY0pMU2o4ZUtkNGtEMjFuUFVTX3pxRk5hLXhCRzR1XzdhWVY3LTJNY1B3WFNjTGE5SG4yLVl4bmYzRjFuSVlQX0lLU1FGRXFYOERITTFYY2ZZTVUxMlJsQWZoZlJqVEpyek5Ic2Y3aEc5dnB6bTlGaFNTNGl5VDdxSmt1VWVmeUFWWXZjekt3R2lGWjZyWFhDWnY5UXVWdjlTQXpiT3BOZ2VybzhMbXB4Ykh6dXN30gGgAkFVX3lxTE5ra3pwSncyeG5LOE02MDhjUTRPandiWkZmNUpnVGNSNHlyb0E2Nkp0RGJOQUM0WXBlY190RkdMbnU0UTdwRFNFTklLUmtTa3lVNUtkT291WEpySml5bWc4Um5yU25ZR0FzR1d0WVlodWJXc2xuaDM1cGUyamwtaGY3YVdBUWZsVWtMQXNQaUFWZzZCMXR1Vy1Hc1VpM2lsOF84UXVIMTFXckEtaGJOTzN3LTNKWFdtMEVoWXNPU1JoX2tXZjZGVkRiUW1pSC1GZ0g2R09MVV8tU3NoMjNpMDRNNGhJV2RMeHp0TXRGNkJrclFwT1phZE9GTnpWU21VNXhISDRZOE9TVjM1cFl3Y2lScExsdGZNTVEyRU9Ed21Beg?oc=5",
-      "fuente": "Infobae - América/Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "El Congreso de Chile aprobó los presupuestos generales de Kast para 2027: prevén ajustes en educación, salud y cultura&nbsp;&nbsp;Infobae",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-11-26T05:18:00+00:00"
     }
   ]
 }
