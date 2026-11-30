@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-11-30T03:46:38.375861+00:00",
+  "actualizado": "2026-11-30T04:01:29.947130+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Eduardo Frei evita evaluar al Gobierno de Kast, pero califica los últimos 10 años de Chile como un período “muy flojo”",
+      "link": "https://cambio21.cl/pais/eduardo-frei-evita-evaluar-al-gobierno-de-kast-pero-califica-los-ultimos-10-anos-de-chile-como-un-periodo-muy-flojo-6b0cf2aa81aec7281a2f6367",
+      "fuente": "Cambio21",
+      "region": "Nacional",
+      "resumen": "",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-11-30T03:53:42+00:00"
+    },
     {
       "titulo": "Kast felicita a Feijóo y Abascal tras resultados electorales: “Los españoles han pedido un cambio”",
       "link": "https://cambio21.cl/politica/kast-felicita-a-feijoo-y-abascal-tras-resultados-electorales-los-espanoles-han-pedido-un-cambio-6b0cea45d396a1183f4c9633",
@@ -12,6 +23,17 @@
         "Presidente"
       ],
       "fecha": "2026-11-30T03:17:24+00:00"
+    },
+    {
+      "titulo": "Bancada PDG acuerda libertad de acción por AC contra Rabat y exige protección para las víctimas - BioBioChile",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaUZCRTdoeG41TGktZG16SlVUVDNUWjdVbmNmd2c3a0I1alhSam1Zak5yOWNWVDF5RWxnWU5Mc0tJeDNOVS1HSnZBaE05NlIxMEt2U3RxRUpFZFlRV2xGcHlHS01KZy1JbkNIQ1ZCY1NFc2RyMHBRMTNaNGdyTkxaaFZnbEJYQ0tDUFpsSlRUWWIwaGNMa1h3T2YyX1ZsMkgyZFlDUGNVTEpkNlcwVG1kN0dJWTdiT082V1VUSXg4Z0lBUFdaMmpORXh6RXI0c1FWTmJVVUtmMzBON2FhSTBWSk1WZEQ1SkI2d3JiRVJnT1U3U2tLUHc?oc=5",
+      "fuente": "BioBioChile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Bancada PDG acuerda libertad de acción por AC contra Rabat y exige protección para las víctimas&nbsp;&nbsp;BioBioChile",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-11-30T03:14:48+00:00"
     },
     {
       "titulo": "Municipalidad de Río Ibáñez capacita en primeros auxilios en zonas remotas a prestadores turísticos de Puerto Sánchez y a estudiantes de Cerro Castillo - El Divisadero",
@@ -5615,28 +5637,6 @@
         "Diputados"
       ],
       "fecha": "2026-11-25T17:56:47+00:00"
-    },
-    {
-      "titulo": "UDI cuestiona clasificación de película “Wildwood” en Chile y oficia al Consejo de Calificación Cinematográfica - ADN Radio",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMXlEdFRXMUxmVW11WC1aV2xacENvVENzc0M5S2pUbWlOMWlHZmtTdGM2ajI5dkVlOXNvaGt2NlN3dF8xUGdhYllTTkprRlZCeDNUX1htWEdtSk9TbElMNTlHMGxyQVlBYUFOMy1ncDBRRmZ3dl9PMlM3anZSazVIQ2hFbmV5bm5HNkdIR1NFU0JCODd6bWl1R2FMd1RsTDhCa3o4ckl3dW5reGtZRklqWVZic3lKcXRFdXk4b3hldGZFdE1zXzNBQnRUSlJTSVMxTktILXJtVVpzM2EzeUHSAfIBQVVfeXFMTUZjU3JnTUJFOGdkUkplMUNhcUI4NHNQeTFNRnBlVkZTbFItWExOMzVKNjFPX2NDOG9mSFpodWhNVzlnVkxaNmV2cG1wREJyYnctWklvZFJfdGc2WFNKMGxQc2d0bElvUjVMdmF3UWhTc0ZFZlZIcnZXWFdfajBaOFhnS0pQX1ZDN2I2VkR0bWw0T1dZU2paQk1UVC1fSmoyUllZeXM5dmJaRDJCMy1WRGl1SkNscVhpbWFlU29rU2FBanM5V1A0dXplWFpkS0p5cVA5bVRRck1ubTBoRUVDSjA2QkNpSUxDZmlYU2o0bEpUemc?oc=5",
-      "fuente": "ADN Radio (vía Google News)",
-      "region": "Nacional",
-      "resumen": "UDI cuestiona clasificación de película “Wildwood” en Chile y oficia al Consejo de Calificación Cinematográfica&nbsp;&nbsp;ADN Radio",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-11-25T17:52:31+00:00"
-    },
-    {
-      "titulo": "\"Presenten los antecedentes\": Zandra Parisi responde a críticas por licencia médica antes de votación de acusación contra Rabat - 24horas",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX2ViQndwSjZrS1FXS3lLdW1ZNkstVnBieWs2MTZZUDYzUThhLVFHSU0yOU1MR3FQUkdLbGR5QmxRbVk0WHlWM1QtdHgyRkdObktIRXhublU1WEFmVDdTQUc0RTA0cFBwQnRuZDJxX2VIWEU2YjhXUWlLZlVtOWYzNHRWNE05RmVrMGVmVUlZNVF4WTUtVFFGaER3SldhR2lRUmx1T05ZMnREMHhPRzNQcTBkQmFCTnZZYU44aV9B0gHDAUFVX3lxTE5hS3QzYk9NcmFQV25sZXdlRmFsd0R4SmtCQzBod0d6R29OV3lTOWlVQmdMZ0dnbm9HMUJsaWFNWDQxRGwxV3dxSFFhSlFEWi1BOGs1MzcydjBVUmpkY0dCRXZ1cGZRUjZialRtbkRzVTVDRmRyVDZHYy16VFBPRDA0UFBfRGFzVUNLckpGZmhFVVQ3Wng5UWhOaEpONEltMU9wV09kNDZyMzh5aHpXOUM4RDA2RXhZRndWS041SEhwdjlaVQ?oc=5",
-      "fuente": "24Horas (vía Google News)",
-      "region": "Nacional",
-      "resumen": "\"Presenten los antecedentes\": Zandra Parisi responde a críticas por licencia médica antes de votación de acusación contra Rabat&nbsp;&nbsp;24horas",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-11-25T17:42:00+00:00"
     }
   ]
 }
