@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-11-30T17:46:23.225469+00:00",
+  "actualizado": "2026-11-30T18:01:32.544068+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "El giro de Zandra Parisi en la antesala de la AC contra Rabat y sus descargos en el Congreso",
+      "link": "https://www.theclinic.cl/2026/11/30/el-giro-de-zandra-parisi-en-la-antesala-de-la-ac-contra-rabat-y-sus-descargos-en-el-congreso/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "En medio de la investigación que abrió de oficio la Fiscalía Metropolitana Oriente por el eventual uso irregular de una firma en su certificado médico, la diputada del PDG llegó esta mañana al Congreso para participar de la tramitación de la acusación constitucional contra el ministro de Justicia. La parlamentaria cuestionó el trato que ha recibido por parte de sus pares, denunció haber recibido a",
+      "categorias": [
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-11-30T17:54:36+00:00"
+    },
     {
       "titulo": "Cortafuegos alcanzan un 35% de avance en Chillán",
       "link": "https://ladiscusion.cl/cortafuegos-alcanzan-un-35-de-avance-en-chillan/",
@@ -56,6 +68,17 @@
         "Presidente"
       ],
       "fecha": "2026-11-30T17:17:08+00:00"
+    },
+    {
+      "titulo": "Los 100 días de Kast abren debate en el Gobierno: Quiroz modera expectativas y Alvarado descarta diferencias - ADN Radio",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVlM2RmgyS2tubG1GTDBhd1dVN2hpd1BxdWZxZGM3SjlUczhYODdMeFJrbFowbnZBVG5JaThEbTVTSGZhWFBxeTROeGMzdnNDbS1ycndiWm1UYXZxT0JkcmozTDBlYWV1RTB0ZGNkMVdtaS1keEhCenAxNl8xVDRtbmdxbkZGSVVUclZEaG5RdjZObXNBMDdmaTcyc3BFMGpCOFN5NkVPUmtweFhlRGoySlBCbjBNNjAtRGI4aTMxNExUanRpQ0FhbzBVRXJrcUdzaVQ5LUgzblJhVFXSAe8BQVVfeXFMTzZzODZPT0Y4NFhCYXlXTVJFRnVLS1BDOGxMcVdoMmE0SjVURE1PZGZ6YWlxelNiSG95bGd4TlVzOFdPTlJ1UktwVEoyandxRXpsTDJKUW9LWjVzSTM1NU9pZElLdG5pVWVFSGprZEw0SE1QN1Q5b1FrYTN3eG9DWHh1R0lTckViRzFRTTA0RnFLODg2bGc1UG1ORkVDc1lEZkdlS1hxWF8wT3J3bm1mbHpyMzRLdHpGMnFnZjFsQXhVdnFqYVVJOEFUU0ZhdUZDZnNmUG9ab2gxZ0FFYmxaQktsdktZb1lDZG5VdF90Q3M?oc=5",
+      "fuente": "ADN Radio (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Los 100 días de Kast abren debate en el Gobierno: Quiroz modera expectativas y Alvarado descarta diferencias&nbsp;&nbsp;ADN Radio",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-11-30T17:10:59+00:00"
     },
     {
       "titulo": "Las ausencias clave en la Cámara que suman incertidumbre al resultado de la AC contra Rabat",
@@ -5608,29 +5631,6 @@
         "Diputados"
       ],
       "fecha": "2026-11-26T13:04:22+00:00"
-    },
-    {
-      "titulo": "Con foco en la reactivación económica: Delegado presidencial plantea al presidente Kast un plan especial para Ñuble",
-      "link": "https://ladiscusion.cl/con-foco-en-la-reactivacion-economica-delegado-presidencial-plantea-al-presidente-kast-un-plan-especial-para-nuble/",
-      "fuente": "La Discusión (Chillán)",
-      "region": "Ñuble",
-      "resumen": "El delegado presidencial de Ñuble, Diego Sepúlveda, se reunió en el Palacio de La Moneda con el Presidente de la República, José Antonio Kast, para plantear la implementación de un plan especial de reactivación económica para la región, enfocado en la generación de empleo, el fortalecimiento del comercio y el turismo, además de medidas en [&#8230;]",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-11-26T13:02:12+00:00"
-    },
-    {
-      "titulo": "Gobierno de Kast sale al rescate del negocio de los Piñera: SEA apelará fallo que ordenó consulta indígena",
-      "link": "https://www.elciudadano.com/actualidad/gobierno-de-kast-sale-al-rescate-del-negocio-de-los-pinera-sea-apelara-fallo-que-ordeno-consulta-indigena/11/26/",
-      "fuente": "El Ciudadano",
-      "region": "Nacional",
-      "resumen": "El Ciudadano\nEl proyecto desarrollado en Bahía Coique por la Inmobiliaria Arenas Blancas, empresa vinculada a los hijos del expresidente Sebastián Piñera y que contempla la construcción de más de 200 casas de veraneo a orillas del Lago Ranco, fue frenado por la Corte de Apelaciones de Valdivia tras acoger un recurso de protección presentado por comunidades y ordenar el inicio de una consulta indíg",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-11-26T12:43:12+00:00"
     }
   ]
 }
