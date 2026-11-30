@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-11-30T17:31:37.111093+00:00",
+  "actualizado": "2026-11-30T17:46:23.225469+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Cortafuegos alcanzan un 35% de avance en Chillán",
+      "link": "https://ladiscusion.cl/cortafuegos-alcanzan-un-35-de-avance-en-chillan/",
+      "fuente": "La Discusión (Chillán)",
+      "region": "Ñuble",
+      "resumen": "La Municipalidad de Chillán ha completado trabajos preventivos en siete sectores de la comuna como parte de la Operación Cortafuegos 2026-2027. El plan busca dificultar la propagación del fuego y proteger a las familias que viven en zonas donde las viviendas colindan con áreas de vegetación. Según el balance del Departamento de Emergencias y Gestión [&#8230;]",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-11-30T17:44:05+00:00"
+    },
+    {
+      "titulo": "“Gobierno penca”: Excandidata presidencial Jeannette Jara eleva el tono por altas cifras de desempleo y critica a la actual administración de Kast",
+      "link": "https://cambio21.cl/politica/gobierno-penca-excandidata-presidencial-jeannette-jara-eleva-el-tono-por-altas-cifras-de-desempleo-y-critica-a-la-actual-administracion-de-kast-6b0db132aa1f9228057a09c7",
+      "fuente": "Cambio21",
+      "region": "Nacional",
+      "resumen": "",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-11-30T17:27:50+00:00"
+    },
     {
       "titulo": "“Gobierno penca”: Excandidata presidencial Jeannette Jara aborda altas cifras de desempleo y critica a la actual administración de Kast",
       "link": "https://cambio21.cl/politica/gobierno-penca-excandidata-presidencial-jeannette-jara-aborda-altas-cifras-de-desempleo-y-critica-a-la-actual-administracion-de-kast-6b0db132aa1f9228057a09c7",
@@ -5609,30 +5631,6 @@
         "Presidente"
       ],
       "fecha": "2026-11-26T12:43:12+00:00"
-    },
-    {
-      "titulo": "\"No hay coalición\": Dichos de diputado Romero irritan a Chile Vamos y provocan desmarque de republicanos - Emol",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWNwNzFMN2xMTTRzY0lYVWM3V0dSaXNNQkRhNThMUl9reFlSUzA4Q3hKMXp5b3FPZVlJT1BZOURGZ1NkYmVuM2ZBWXJMZGRZa0RzckgyS0w5X2NsOEVIWFRmR1ZvRkpUVExpWWdWcElsekkzcmNsU2w4RzltMW82Ym5WaDBGazVobTh2NkQtaFItV19DNjZCdFItQWZtWUVi?oc=5",
-      "fuente": "El Mercurio (vía Google News)",
-      "region": "Nacional",
-      "resumen": "\"No hay coalición\": Dichos de diputado Romero irritan a Chile Vamos y provocan desmarque de republicanos&nbsp;&nbsp;Emol",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-11-26T12:42:18+00:00"
-    },
-    {
-      "titulo": "Vanessa Kaiser (PNL): “Chile Vamos no debe permitir que el PS, el partido del caso firmas, llegue a la presidencia del Senado”",
-      "link": "https://www.theclinic.cl/2026/11/26/vanessa-kaiser-pnl-chile-vamos-no-debe-permitir-que-el-ps-el-partido-del-caso-firmas-llegue-a-la-presidencia-del-senado/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "La senadora nacional libertaria apunta a sus pares de derecha para que boten su acuerdo administrativo con la oposición, tras las polémicas generadas por el retiro de permisos constitucionales y por la expulsión de Pedro Araya de la comisión de Constitución. Asimismo, propone que el Partido Republicano sea quien lidere la Cámara Alta y nomina un nombre: Arturo Squella. \nThe post Vanessa Kaiser (PN",
-      "categorias": [
-        "Partidos políticos",
-        "Senadores"
-      ],
-      "fecha": "2026-11-26T12:38:46+00:00"
     }
   ]
 }
