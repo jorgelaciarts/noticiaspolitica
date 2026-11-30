@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T05:16:30.813506+00:00",
+  "actualizado": "2026-11-30T05:31:20.612242+00:00",
   "total": 500,
   "items": [
     {
@@ -13,6 +13,18 @@
         "Diputados"
       ],
       "fecha": "2026-11-30T04:47:28+00:00"
+    },
+    {
+      "titulo": "Partido de la Gente da libertad de acción a sus diputados y favorece el escenario de Rabat - El Observatodo",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM1lRX2NsYmw4NVA4MHpQWXZXY3B1cmIwMVBZd0lFcTRjXzVuTkpHd0lfU1NGVzZoY3JOcHBsQThLdkR4U2Vlb0FNSEJVRzlZMDNwejdVOFBDRHRsMERYUUQwQU1yOHJqS1ZVeXdmT1lsUmRpdU9hd1RIMTZDRVpyTmFNUTlGRXRGX1EteWo3bEdTYmRwNEVDTUVsUTE1Q3NEOFJGQ1ItS0psNkltMV83ZWxfOHp2T1ctVDZBVnZDS0w0blNMMEt1YQ?oc=5",
+      "fuente": "El Observatodo (La Serena, vía Google News)",
+      "region": "Coquimbo",
+      "resumen": "Partido de la Gente da libertad de acción a sus diputados y favorece el escenario de Rabat&nbsp;&nbsp;El Observatodo",
+      "categorias": [
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-11-30T04:45:07+00:00"
     },
     {
       "titulo": "Eduardo Frei evita evaluar al Gobierno de Kast, pero califica los últimos 10 años de Chile como un período “muy flojo”",
@@ -5624,20 +5636,6 @@
         "Diputados"
       ],
       "fecha": "2026-11-25T18:03:42+00:00"
-    },
-    {
-      "titulo": "Caso Firmas: Fiscalía investiga a los senadores Castro y Vodanovic como imputados",
-      "link": "https://www.cooperativa.cl/noticias/pais/politica/senado/caso-firmas-fiscalia-investiga-a-los-senadores-castro-y-vodanovic-como/2026-11-25/150312.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "La Fiscalía de Valparaíso confirmó que los senadores socialistas Juan Luis Castro y Paulina Vodanovic tienen la calidad de imputados en el denominado \"caso firmas\". La investigación busca esclarecer cómo se incorporaron las firmas de los senadores Ximena Órdenes y Fidel Espinoza a una solicitud para retirar sus permisos constitucionales mientras ambos acompañaban al Presidente José Antonio Kast en",
-      "categorias": [
-        "Presidente",
-        "Partidos políticos",
-        "Senadores",
-        "Diputados"
-      ],
-      "fecha": "2026-11-25T18:03:12+00:00"
     }
   ]
 }
