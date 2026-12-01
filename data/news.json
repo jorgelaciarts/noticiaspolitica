@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T18:16:16.429185+00:00",
+  "actualizado": "2026-12-01T18:31:36.319988+00:00",
   "total": 500,
   "items": [
     {
@@ -12,6 +12,19 @@
         "Presidente"
       ],
       "fecha": "2026-12-01T18:00:00+00:00"
+    },
+    {
+      "titulo": "Kast estima que la AC contra Rabat fue una pérdida de tiempo",
+      "link": "https://www.cooperativa.cl/noticias/pais/presidente-kast/kast-estima-que-la-ac-contra-rabat-fue-una-perdida-de-tiempo/2026-12-01/145920.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El Presidente José Antonio Kast abordó este martes el rechazo en la Cámara Baja de la acusación constitucional contra el ministro de Justicia, Fernando Rabat, por la rebaja de sentencias a condenados por abuso y violación de menores de edad.\nEl Mandatario fustigó directamente a la oposición por haber impulsado el juicio político: \"¿Qué le pedimos al Congreso? Que no sigamos discutiendo respecto de",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-01T17:59:20+00:00"
     },
     {
       "titulo": "Encuesta CEP: desaprobación de Kast marca récord de 69%, la más alta desde el estallido social de Piñera - El Desconcierto",
@@ -5645,17 +5658,6 @@
         "Diputados"
       ],
       "fecha": "2026-11-27T21:36:09+00:00"
-    },
-    {
-      "titulo": "Diputado Jaime Araya pide citar al presidente de Codelco por posible cierre de Chuquicamata en 2028 - El Desconcierto",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMzY4ZWlaVWU4NklncmFTakxpWlhCcmtZU0YxdzVCZnJmT3YwaGlNZ2lxN3hYd1hFWmp2LWl4NVIwc3dycmhfYXQtdlhfZXNmaVM1ODZ4aFhWZFBHNWFXWUE5elJDdzdWUW5TM1FZd0hhUk12YjZMdmNrRmxPelc4ZmpjZWtETFdOYVo1bnJrekNLcVNoMEFGUS1VaUFES1ozVElOQ2FvbE53NzV5SmVYSDJxUnprZ244VHduamxmMFQ1cWxjRzlKSk5fZjY?oc=5",
-      "fuente": "El Desconcierto (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Diputado Jaime Araya pide citar al presidente de Codelco por posible cierre de Chuquicamata en 2028&nbsp;&nbsp;El Desconcierto",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-11-27T21:35:54+00:00"
     }
   ]
 }
