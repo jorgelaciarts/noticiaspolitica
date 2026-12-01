@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T03:16:18.210714+00:00",
+  "actualizado": "2026-12-01T03:31:34.875793+00:00",
   "total": 500,
   "items": [
     {
@@ -57,6 +57,19 @@
         "Diputados"
       ],
       "fecha": "2026-12-01T01:47:10+00:00"
+    },
+    {
+      "titulo": "Timonel PPD tildó de \"imperdonable\" ausencia de Jaime Mulet tras rechazo de AC contra Rabat",
+      "link": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/timonel-ppd-tildo-de-imperdonable-ausencia-de-jaime-mulet-tras-rechazo/2026-11-30/224615.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El diputado y timonel del Partido por la Democracia (PPD), Raúl Soto, calificó de \"imperdonable\" la ausencia de su par Jaime Mulet, de la Federación Regionalista Verde Social (FRVS), durante la votación de la acusación constitucional (AC) contra el ministro de Justicia, Fernando Rabat, que fracasó por un estrecho margen.\nLa iniciativa obtuvo 75 votos a favor, 69 en contra y nueve abstenciones en l",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-01T01:46:15+00:00"
     },
     {
       "titulo": "Cómo votaron la Acusación contra Rabat, los/as diputados/as por los que usted sufragó hace un año. Vea la lista completa donde el PDG jugó un rol decisivo",
@@ -5633,17 +5646,6 @@
         "Diputados"
       ],
       "fecha": "2026-11-27T01:50:00+00:00"
-    },
-    {
-      "titulo": "“Una invitación a invertir, a contratar y a jugársela por Chile”: El mensaje del Presidente Kast a los empresarios en el Encuentro Anual de la Sofofa",
-      "link": "https://www.theclinic.cl/2026/11/26/una-invitacion-a-invertir-a-contratar-y-a-jugarsela-por-chile-el-mensaje-del-presidente-kast-a-los-empresarios-en-el-encuentro-anual-de-la-sofofa/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "En su exposición, que se extendió por cerca de media hora, el jefe de Estado pidió que contraten más personal, argumentando que en los ochos meses de su administración se han impulsados proyectos, como la Ley de Reconstrucción, que permiten las condiciones para hacerlo. \nThe post &#8220;Una invitación a invertir, a contratar y a jugársela por Chile&#8221;: El mensaje del Presidente Kast a los empr",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-11-27T01:47:49+00:00"
     }
   ]
 }
