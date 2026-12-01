@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-01T21:31:33.270237+00:00",
+  "actualizado": "2026-12-01T21:46:13.392594+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Senador Bianchi arremete contra el PDG: “Debiera cambiarse de nombre al Partido de Gobierno” - El Observatodo",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVnE0OFp3cWJSOE5zbXBwN0tJQ205WDVBVV93enc4TTBVaTUxR1FGWjZ4TnRuNjhkdWlNQlhoZVpCeUJmSDIxVHJXNzdmZ3VnX0g0UEdUU011MC1wMElYcHd2X3R5bFpPb0dEN25NZ29BLTNuR3ZXbXFuOWpjekcyYzZBODZOaTdKeHlPWldWaGRTQVVybE1wOVliZEtaYTNsT0gwOEtSLVFZMGZCN3NHVGR0Q3lSYktLU1F0dE0yc3NuU0VBb3Bpdg?oc=5",
+      "fuente": "El Observatodo (La Serena, vía Google News)",
+      "region": "Coquimbo",
+      "resumen": "Senador Bianchi arremete contra el PDG: “Debiera cambiarse de nombre al Partido de Gobierno”&nbsp;&nbsp;El Observatodo",
+      "categorias": [
+        "Partidos políticos",
+        "Senadores"
+      ],
+      "fecha": "2026-12-01T21:22:12+00:00"
+    },
     {
       "titulo": "Rossana Costa renuncia a la presidencia del Banco Central: se hará efectiva en febrero de 2027",
       "link": "https://www.theclinic.cl/2026/12/01/rossana-costa-renuncia-a-la-presidencia-del-banco-central-se-hara-efectiva-en-febrero-de-2027/",
@@ -734,6 +746,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-01T15:17:49+00:00"
+    },
+    {
+      "titulo": "Parisi descarta quiebre en el PDG por votación en acusación contra Rabat: \"No estamos en una secta\" - BioBioChile",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOWRQOVNNQzViOWZQbHVjRjE2V0cwanRSM3RfTFBncUxBQ0NtMlExREtVNzRtN2JQYVczQkJmM2xqRFBYQlRTWnI0clJ3RXhBMjBEMWRiYkJjN0V3WGh6RDhuSUVDQS1PVkpzdXd6N0RBRE02WFk1TExXUXVTd2w3TXlEdTVCcHNUVWpGbDN1amtURFdPTjV5YmkxZUpxVGY0SHlnQjFwSk12eFVsdGc1Ql80Q2FYZnhZX0s3OVNmOXByVHBTZndSTW9ZU2ZGMkE2SlA4UmwyN1NMUU1wdjV1OHBsS1ctN2c1RUNNTDlwaGFBazZ5QkZn?oc=5",
+      "fuente": "BioBioChile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Parisi descarta quiebre en el PDG por votación en acusación contra Rabat: \"No estamos en una secta\"&nbsp;&nbsp;BioBioChile",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-01T15:04:24+00:00"
     },
     {
       "titulo": "Kast pide a los diputados no seguir discutiendo sobre la AC: “No le va a cambiar la vida a ninguna de las víctimas”",
@@ -3504,6 +3527,18 @@
       "fecha": "2026-11-30T14:28:07+00:00"
     },
     {
+      "titulo": "Diputado Araya (ind.-PPD): \"Castro es al Socialismo Democrático lo mismo que Rabat al presidente Kast\" - BioBioChile",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbElqcVhIWFRoZU5lTU0zZ3Z6RnR1aWhQTmw5WHMzVDBEcGRMSE82c3V5dGtTSHN2bEZfQWhCSFpwOU4ySmtsTkRZTlhLZWYxR2hSOHBrZHYzLUVrSHlYcW1ZSEdxb29TZ05aMnlLSlc3aTB3a0x0ZzlVVmRzLVZKSmFWS0JvNjljTmxBWDBnZUtzWHNFVHVMelJPaFdabGFWMlRVNXdSWXdhYWtxSjZOMkhDLVJRWm1fQUVKZTRvVmJSYi1ZODhyUU91TWVSaUg3Q05KRHBjYTc4dFF4WkozSk1tbFZkZnM3OGNzT3RvT1pzOVIxWldR?oc=5",
+      "fuente": "BioBioChile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Diputado Araya (ind.-PPD): \"Castro es al Socialismo Democrático lo mismo que Rabat al presidente Kast\"&nbsp;&nbsp;BioBioChile",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-11-30T14:27:57+00:00"
+    },
+    {
       "titulo": "Hombre se quema a lo bonzo en el exterior de La Moneda: quería conversar con el presidente Kast - BioBioChile",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQU2l4OXlSbDBfU0VReEJMU3B0eDNYLWs0eGtkNkQ1V3VLb1RQR2FtZkxHQjVmNVlsRE1ndzNocXU4SHcwUkszdnNhVGF1V0pNQVVHb3ZnNFNCdEZRSFVxaGlfLTZuNWtRMDllWWtkUDBTZHpRRldjcFgza3QyOHBGUGhtSHJ5NnVZaWp6NTNKdlJBZXN2TXAycnZ0WmtYT0VIM2pidVFXZzZ1VXdsOVZPM1g5YVdQMGlERjdyLUtyaV9BdVhxNzJSenlOZC02S3dUWTdoTjBncUdQd2hLX1hnVA?oc=5",
       "fuente": "BioBioChile (vía Google News)",
@@ -5629,39 +5664,6 @@
         "Presidente"
       ],
       "fecha": "2026-11-28T08:10:47+00:00"
-    },
-    {
-      "titulo": "Kast felicitó los viajes del expresidente Frei a Asia que antes criticaba duramente: \"Ya le pedí disculpas\"",
-      "link": "https://cambio21.cl/pais/kast-felicito-los-viajes-del-expresidente-frei-a-asia-que-antes-criticaba-duramente-ya-le-pedi-disculpas-6b0a5c3cec004001df3c2bd3",
-      "fuente": "Cambio21",
-      "region": "Nacional",
-      "resumen": "",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-11-28T04:48:10+00:00"
-    },
-    {
-      "titulo": "Del dolor de muela a una investigación de fiscalía: La trama del certificado de la diputada Parisi - Emol",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY19nLTB1TEhxMGRXbTJUelZvUzZiWFVCRTBWUlg5MGNCY0xXd3FrSXd2eC1OSmFPRnI1Nm5SblVQYVExUEhwTFpDaHR3WFg1VmRtbTQ1dFpwN1JnMDhZUUpqNjdDTHNjZmZsN1VrYm9vSzJvNUZRWlR0SFJjUWt3dVJYYUpDdk45SFRMc09oeHhLcG0tWFJSSS1YMmI?oc=5",
-      "fuente": "El Mercurio (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Del dolor de muela a una investigación de fiscalía: La trama del certificado de la diputada Parisi&nbsp;&nbsp;Emol",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-11-28T03:31:00+00:00"
-    },
-    {
-      "titulo": "Presidente Kast sobre dichos de Rau por desempleo: \"El sueño de encontrar trabajo se empieza a recuperar\" - 24horas",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaWVCS2dZOUZZUGp0Q2FvYkJfNS1yT3pfTWVaV0FoT3FrX2J0SXE2Sk42cHpFWl9TM2o2c1pDM2R0Q0dUYkVoRmNDaE5KUjAweng2emNlRFdXTnR0d2lzZVczbEx2WUhKMmVfc3c3RzRxYkFmR2ZVQ3JBcUtBcFZIeU5QLXRQWjNtaTlvZ19oNENQVTFub2pzZjYzNE95Q1M4UXRCbWJiNA?oc=5",
-      "fuente": "24Horas (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Presidente Kast sobre dichos de Rau por desempleo: \"El sueño de encontrar trabajo se empieza a recuperar\"&nbsp;&nbsp;24horas",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-11-28T03:05:00+00:00"
     }
   ]
 }
