@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T15:16:24.144066+00:00",
+  "actualizado": "2026-12-01T15:31:17.566495+00:00",
   "total": 500,
   "items": [
     {
@@ -13,6 +13,20 @@
         "Diputados"
       ],
       "fecha": "2026-12-01T15:02:35+00:00"
+    },
+    {
+      "titulo": "Republicanos defiende a Quiroz tras la CEP: \"Es el adulto responsable que llega a poner orden\"",
+      "link": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/republicanos-defiende-a-quiroz-tras-la-cep-es-el-adulto-responsable/2026-12-01/120132.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El diputado republicano Stephan Schubert defendió en El Primer Café la labor del ministro de Hacienda, Jorge Quiroz, pese a su esquiva valoración ciudadana.\nLa encuesta del Centro de Estudios Públicos conocida este martes señala al jefe de la billetera fiscal como el personaje político con mayor evaluación negativa (64 por ciento); seguido por el Presidente José Antonio Kast (56 por ciento) y por ",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Senadores",
+        "Diputados"
+      ],
+      "fecha": "2026-12-01T15:01:32+00:00"
     },
     {
       "titulo": "Michelle Bachelet, Tomás Vodanovic y Gabriel Boric suben sus bonos y CEP los posiciona como políticos mejor evaluados - El Desconcierto",
@@ -5642,17 +5656,6 @@
         "Presidente"
       ],
       "fecha": "2026-11-27T16:35:39+00:00"
-    },
-    {
-      "titulo": "Caso Firmas: PS intenta blindar a Paulina Vodanovic en medio de apuesta por salir de una de sus peores crisis - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV0xoWUxXWmlNZjg2WDBZY283X2d6a1ZPWk5iN01rdXhKTnlDTzdhZGE0S3hlemhRd3pERFdWX1ZWZ1p2X3ZTT05aSmR3cHRCdHo3ZEk4cmNqbWdaLUtseDRaZk1hQVJUT19zZk1UdnQzOFJkdGhqM2ZqazQxd3NWUmhxOEhTOUM0YVlYR0ZPXzVteUxDUFd1R3djMC1hRXRmdjhmdjNvYllYWnlrX2pHNE82cFFyNzU1M3fSAdsBQVVfeXFMTm5FSlZOTzVHSVczeHlkdHVmTU9CVUZaM2xTTldwcGpjZHg3aEt4VExQSktPcTdueEtIcWRSQXhkY083OE5EQU9YbEYzNnRSVkktNFhHVXJIeUNVcEZ3QkdzUVdQWXVIMmZqQ2M3RTFaY0hkaGJzc2hxbkFjRzUwa0hXalJVXzVENmRxdkdUYVppWjFUZ0h6LVRHZXFMa0Z5QU1iSnhQRGdJMXBXUlN2RGltYnduRERmZi0tTUFTbFQwUEhKbXFlZWY3QTVMUmoyWDVOWDFIQzN4TU0w?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Caso Firmas: PS intenta blindar a Paulina Vodanovic en medio de apuesta por salir de una de sus peores crisis&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-11-27T16:30:00+00:00"
     }
   ]
 }
