@@ -1,7 +1,40 @@
 {
-  "actualizado": "2026-12-01T13:16:21.199343+00:00",
+  "actualizado": "2026-12-01T13:31:20.501532+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Chillán ha retirado 22 autos abandonados y 11 motos de las calles en las últimas semanas",
+      "link": "https://ladiscusion.cl/chillan-ha-retirado-22-vehiculos-abandonados-y-11-motos-de-las-calles-en-las-ultimas-semanas/",
+      "fuente": "La Discusión (Chillán)",
+      "region": "Ñuble",
+      "resumen": "La Municipalidad de Chillán, a través de su Dirección de Seguridad Pública, ha intensificado el retiro de vehículos abandonados desde la vía pública junto a carabineros, logrando a la fecha el traslado de 33 vehículos y motocicletas al corralón municipal. Ese fue uno de los temas abordados este lunes 30 de noviembre durante la reunión [&#8230;]",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-01T13:23:36+00:00"
+    },
+    {
+      "titulo": "Encuesta CEP: aprobación de Kast se desploma 13 puntos y llega al 21% - Radio Agricultura",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZGlfVlgySFFLVk5BSlBuNG9kQjVpUHQ1dXNGZDJfUmhIT1BTZkZrNEtOWkxiWWpjbkFNTGoyNFVjampJSFJqU1k2R2VWRVd3eDlvQ3dCTGYteURhbVV1UjBKZE1EamE0SXpRSDFGak56NHduaS1oRFFCeUp1NDFYN0QyaHloRU16WXk1WjllcEhkYVYxRXdhZGZPcVZaYnBydF9CMlJMV3JNekFUNmo0bnlCRkJQSURHbDdFMTRxaHNiUHE2Mmc?oc=5",
+      "fuente": "Radio Agricultura (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Encuesta CEP: aprobación de Kast se desploma 13 puntos y llega al 21%&nbsp;&nbsp;Radio Agricultura",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-01T13:16:42+00:00"
+    },
+    {
+      "titulo": "Desaprobación del Gobierno de Kast llega a 69% en encuesta CEP: es la cifra más alta desde Sebastián Piñera en 2019 - ADN Radio",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMjkwZTN3bjNfVm5oaE9sbE55MV9sUWtOcjlBNzlxY2pGOXl0QU96QVY3cm1QdEtqZklsV0E3X1ZJR0Jxd2FnX0xqM1FscnFEemN4REYxZEdJMWtrVENnTi12M2kyd00wdkJxeUtTMnZfR3l4WkdoODlyM3VsMlpJTmtSakw3a3VNaTdqOTh4VFBQTTloa1BSdWluUEpzUEUxTEdBZnZjWTFMYXRPWUk1OGF2SEI5VkVseE1WQVIwdGU3YTBHUmVjQ1RVVGlZWmw5UTllZWtpbjJFMkZPb05BOUdDRdIB9wFBVV95cUxQeHdjV2FmQ2M3WHJZV0NNb0JtZEhZX2VzNF9QMHp5aG1hd3VueVdjX3l4NG1rQU1ycmtDVExIZXZDcG91VFQwcHNEQTkyVDF0RWh1U3pPT1ZpOWRxQ1VqeWxWR1BGemJLbDFBbXZmSDVzNWtLeEVTMkRUbGVMck5FcWd3Q0o5aEV6NHgyUFdGRkFRMVJ1RVJ3ZG56dkE3emtJc0pCcFl3bzhYWk15WTJKYzI0bDlxQTZJRkRkdElHQUZvQXJGQVU5REthZG0ySVpZMTV0N0NZQi1na3h6bEZ1czRJY0l2WFZFR3pwMHI0Qks2MFE4WWJJ?oc=5",
+      "fuente": "ADN Radio (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Desaprobación del Gobierno de Kast llega a 69% en encuesta CEP: es la cifra más alta desde Sebastián Piñera en 2019&nbsp;&nbsp;ADN Radio",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-01T13:16:11+00:00"
+    },
     {
       "titulo": "Sánchez deja la dirección del PSOE tras derrota electoral",
       "link": "https://ladiscusion.cl/sanchez-deja-la-direccion-del-psoe-tras-derrota-electoral/",
@@ -214,6 +247,17 @@
         "Senadores"
       ],
       "fecha": "2026-12-01T11:57:13+00:00"
+    },
+    {
+      "titulo": "Economía sigue en retroceso bajo el Gobierno de Kast: Imacec de octubre cae 1,7% - El Mostrador",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM04yazFkV3VIY2I1bmJVemtkUDlzbDJyU2g3ZG5nRVYybk1aTWxMNTN6QmlTdERraXlKUHZaZXVZUmNvc2g0YjlwN0FWdTZ1Ym5scXhnNk5GRlRjV0Y4WV9zVk1QbHk4ZGFhSDZVTkQtRnNwWDZvcHpPWUc0UjF2SmNadTZjTzlxVzE0anpNb3hmUmc0ejgtUWxYU1ZhNDZJS1hGdlB5cTlucFA4SGJzV0JSeE5VUnhuSDFqTnNld1o2d28?oc=5",
+      "fuente": "El Mostrador (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Economía sigue en retroceso bajo el Gobierno de Kast: Imacec de octubre cae 1,7%&nbsp;&nbsp;El Mostrador",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-01T11:46:51+00:00"
     },
     {
       "titulo": "Desaprobación del Gobierno de Kast aumenta 17 puntos en seis meses y llega al 69%, según encuesta CEP - CNN Chile",
@@ -3173,6 +3217,17 @@
       "fecha": "2026-11-29T18:11:29+00:00"
     },
     {
+      "titulo": "Hube candidata UDI presidenta - La Segunda - La Segunda",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORTdKYlJOWm8wcVFHOFZLWFhaWHVQZEpBMjNNN19OX2lXU1YzQnJORnE1dUY4Mkt2dzh0Y1JNWll6SHVyWE9IekxpR2o5YlQ4SHFxTFhBb0I2ZWJ2LXlpYlZpUDFWcWNMOW1aZG43dlNhNXdGakJTV1V2NG8tY0k0OU4yQWZBV0IzVDdJUm1zQjl4RzFw?oc=5",
+      "fuente": "La Segunda (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Hube candidata UDI presidenta - La Segunda&nbsp;&nbsp;La Segunda",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-11-29T17:52:24+00:00"
+    },
+    {
       "titulo": "Diputada Betancurt presenta proyecto para impedir bloqueos en redes sociales de autoridades - Radio Agricultura",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZnJ0Unk0T3VncDE4ZC1HUm02SEZWMHBqT2d1STgtMUpxUGNZOTcwN0hHMkZ2aDVTNlc4S0FXN3QzaENBRjI2V2xOWTZmLVFEWmljY2JlOElQUklLeEdlQjBPQW5vOU1mSm9lbzF4Ri1FWW94ZEI1QUZSQVB2akZxOHJLRUFGM3ZVQVR1R2trbWtPSzg3eVEweHpuN1VuTXdjSnZDVVM3ZHNDM2FKMFJDeGlJcV84Y0NKUk1SY25qTE5BUQ?oc=5",
       "fuente": "Radio Agricultura (vía Google News)",
@@ -5592,63 +5647,6 @@
         "Presidente"
       ],
       "fecha": "2026-11-27T12:46:47+00:00"
-    },
-    {
-      "titulo": "Zandra Parisi en aprietos: Odontólogo que no la atendió el día del certificado denuncia que usaron su firma sin autorización",
-      "link": "https://www.elciudadano.com/actualidad/zandra-parisi-en-aprietos-odontologo-que-no-la-atendio-el-dia-del-certificado-denuncia-que-usaron-su-firma-sin-autorizacion/11/27/",
-      "fuente": "El Ciudadano",
-      "region": "Nacional",
-      "resumen": "El Ciudadano\n\"Denunciaré estos hechos ante el Ministerio Público para que se determine quién confeccionó el certificado, dónde se utilizó y con qué finalidad\", indicó el odontólogo Francisco Valdés Pérez, quien aparece sindicado en el certificado presentado por Parisi, y anunció que ejercerá las \"acciones legales que correspondan contra quienes resulten responsables\".\nLa entrada Zandra Parisi en a",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-11-27T12:39:54+00:00"
-    },
-    {
-      "titulo": "PNL acusa al Gobierno de Kast de dar señales de continuidad tras aprobación del Presupuesto 2027 - UCV radio",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOGJPTnNfbzJ6TFRpRl9xMFFKdm1BLXhqVThZLVJRckNjeUdKNXpoOTgwdEFkdTJGVy10cGNCcFVGMkxtd2JSb1VVMlJuM2dqTXV4QjBITmdlSWtQdGxHZHhJUXNJNmE4Qk5wc25kQTBwekFkeUJKem5HODFkZDIzUnBZZ2tOTXZleWRpUWo4b1lkNkFSVXlOd0dRamFtRjlIZHNOcExEdG5lZGgya18wdkhQN0xMNGVTcDNHYWF3VQ?oc=5",
-      "fuente": "UCV Radio (Valparaíso, vía Google News)",
-      "region": "Valparaíso",
-      "resumen": "PNL acusa al Gobierno de Kast de dar señales de continuidad tras aprobación del Presupuesto 2027&nbsp;&nbsp;UCV radio",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-11-27T12:35:10+00:00"
-    },
-    {
-      "titulo": "Caso Firmas \"fue una torpeza y un error que tiene consecuencias políticas\", dice timonel PPD",
-      "link": "https://www.cooperativa.cl/noticias/pais/politica/senado/caso-firmas-fue-una-torpeza-y-un-error-que-tiene-consecuencias/2026-11-27/093134.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "El presidente del PPD, diputado Raúl Soto, advirtió este viernes el costo y la magnitud de la crisis provocada por el denominado \"caso Firmas\" en el Senado, admitiendo que las anomalías detectadas en las votaciones parlamentarias constituyen \"una torpeza y un error grave que tiene consecuencias políticas\" para la oposición.\nEn entrevista con El Diario de Cooperativa, el timonel partidario abordó l",
-      "categorias": [
-        "Partidos políticos",
-        "Senadores",
-        "Diputados"
-      ],
-      "fecha": "2026-11-27T12:31:34+00:00"
-    },
-    {
-      "titulo": "Kast llama a los empresarios a invertir en Chile: “Lo mejor de Chile no quedó atrás. Lo mejor de Chile está por delante” - El Observatodo",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaXNBVzZaMUJmc0I2b0h3WkdSM0NiamhuSzJYUjNUN0ZJcXpaWkJ6dnFqR1JabzJ3WVlFaHdQemVjVm1VUVpOMFhSYjc4UTVUejhEazRibmZtdGUtaS0zLWxxUGIwd19xVTYtVHdxUFFSN1B3bDRjbU5YUWRlTks0Mk9rNDJpSkU0MHRHdHY4RTA5cnZOcDZIbVI5NzZIckxoT2NreHViLU9abnAxcFhmX3daaEQzSkxnMzZPNW1XdmxHUGREQ1hNUw?oc=5",
-      "fuente": "El Observatodo (La Serena, vía Google News)",
-      "region": "Coquimbo",
-      "resumen": "Kast llama a los empresarios a invertir en Chile: “Lo mejor de Chile no quedó atrás. Lo mejor de Chile está por delante”&nbsp;&nbsp;El Observatodo",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-11-27T12:30:37+00:00"
-    },
-    {
-      "titulo": "Desempleo llega al 10% bajo el Gobierno de Kast: la cifra más alta en cinco años - El Mostrador",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUEtrdGZqVkNUMzZnV0pxVG9POG52OWRad2M5NkNWN2lsdDB1T0pNWGFhaTFkbW9MNzl4enUtTDhrOXZpV1VFVjhLTm1IMFhRdWV0TUp2X0hoMk1DR0dYMDdFdW5pVmRXc3c0TEtuWDZySERDeG0xak5Xc19jTWxCS1RkWHd6Vl93RE0wSTJZbGF0T3dpNHVKYWw4U1ktem5pX1pvOTFBR2NZRTY1WUExMWlIWjdnOW9jbnZUZ3hQb25LMWFL?oc=5",
-      "fuente": "El Mostrador (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Desempleo llega al 10% bajo el Gobierno de Kast: la cifra más alta en cinco años&nbsp;&nbsp;El Mostrador",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-11-27T12:21:13+00:00"
     }
   ]
 }
