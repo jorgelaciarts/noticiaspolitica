@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T17:16:28.552126+00:00",
+  "actualizado": "2026-12-01T17:31:21.596200+00:00",
   "total": 500,
   "items": [
     {
@@ -12,6 +12,17 @@
         "Senadores"
       ],
       "fecha": "2026-12-01T17:11:03+00:00"
+    },
+    {
+      "titulo": "Caso Firmas: senador Juan Luis Castro (PS) declaró en calidad de imputado ante Fiscalía - Universidad de Chile",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZExUUUlvUENVaXZ0NGxnbnNsU3NFbGxkZ1FiZXRrZXpYNXhLVTJqYXlsYjJOc1JwTC02a2prblBoSmNjVDEzWHJhbXVCOWJxOVItUkdvalhTRHhUdE1RSVZXREVGbWZmWjQxQjhFOThvbTRyWFd0dHNRckdJTlMxclluN29XOUpDNHNXc25RZWVNZTV1Nk85M29zdHB6MGlpNDAwZHktNU5TZUxwQUh5OGJqTkxJc1RHTEV0NQ?oc=5",
+      "fuente": "Radio Universidad de Chile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Caso Firmas: senador Juan Luis Castro (PS) declaró en calidad de imputado ante Fiscalía&nbsp;&nbsp;Universidad de Chile",
+      "categorias": [
+        "Senadores"
+      ],
+      "fecha": "2026-12-01T17:03:02+00:00"
     },
     {
       "titulo": "El “test de lealtad” que rindió el oficialismo en la acusación contra Rabat y las fisuras que expusieron los partidos",
@@ -381,6 +392,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-01T14:51:05+00:00"
+    },
+    {
+      "titulo": "Kast tras fallida AC contra Rabat: “No le va a cambiar la vida a ninguna de las víctimas” - El Mostrador",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcW5SaGhyOXh1VjNBaXRhelhiNXhiRHBWV1NNdnlvRHpSZFE2dTE0VjF2ZXptbTZkX2UxaGlSV2U4RDhJb3lBMzVEZlRCelV0bkZoLXgwQTFQNFhyQVVkdkVrWm5FcUV2WmdPY1FBbkJ5eU82ZnhIUm41UjRRdnJoZ3p0cl9kaTN2Zk1kSGhqTU8tSnJIT1BoZzZIU1ZTYS1idjZyUHpjbDB2Y2hmUnMtZHAwXzY2WTFRSlJjendwRlhGUnQ4SzBaS1VkMzZlSDU1c1p0REJ3?oc=5",
+      "fuente": "El Mostrador (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Kast tras fallida AC contra Rabat: “No le va a cambiar la vida a ninguna de las víctimas”&nbsp;&nbsp;El Mostrador",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-01T14:46:01+00:00"
     },
     {
       "titulo": "Presidente Kast cuestiona discusión de AC contra Rabat: “No le va a cambiar la vida a ninguna de las víctimas” - ADN Radio",
@@ -5634,29 +5656,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-11-27T20:36:49+00:00"
-    },
-    {
-      "titulo": "Diputada Zandra Parisi (PDG) se encuentra hospitalizada y bajo observación médica - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWWlKa0N4S2phX0hLekRMOHV0NWtuZjZLYlB2bzhTSXhiR2pPR1ZBQWU3V3dncDljbEIwZVptVTNpMDNPSW04ZGRpQmtKcjZLdlZZbTdZanVYWkxEZ1oxZlBPVENBaUN4WWl3Sm9RdEVDUHkyc29OZ1lHVzFXLUNJUU84c2hzdHlXc1dSLWUyWTdMQlVUekFLa0k0QmU2NXRHVmFDdWk1VTJUMnpydkJZ?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Diputada Zandra Parisi (PDG) se encuentra hospitalizada y bajo observación médica&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-11-27T20:32:12+00:00"
-    },
-    {
-      "titulo": "Diputada Parisi fue internada de urgencia tras complicación médica por extracción dental - 24horas",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTzI2a254MWJadFR4Z1Z1VlFYU3g1RVpfVlpraFB6SXJkTWpZWlVGUHE1SkVvdHF0NkVhV0w0OHcxeTNreUExZ01sZmtVdmdxdGluWGNoeC1fWFdOdVIzMXFud21GLTdaVVIwc0FvMWlIV1U3MHVsa2dmRjAwWjlMcTd0V1pBdUVtYldzVVdJUDFPcDM4M3JPLWNnUXBBZnlPNWJXb2VxbGRESEZRQ3NWRW5vNjBPaXPSAbwBQVVfeXFMTjlZMzZWeUxsZ25uUXFhX0FvaTVJVjBZVFhpSGxtTUx1M1NSdXV5QTU1bzllbnJjOTNGczVjVXBUUnJBMXdBQmlTMFFVWDdoVERGZ1FEelhURFByNFRwM3E4dWo5X3dNX1BQNHdIUy1DYjBfRjlSM1pTOVVmSWQyR0RjaHEzTmNiSk9EVXpqal9EcEZwcHQ1czhCSVlfU3JNbWlOQk5iRWh5NmxXMWlRZ2hGeFRWRzkyc2VtS0E?oc=5",
-      "fuente": "24Horas (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Diputada Parisi fue internada de urgencia tras complicación médica por extracción dental&nbsp;&nbsp;24horas",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-11-27T20:24:00+00:00"
     }
   ]
 }
