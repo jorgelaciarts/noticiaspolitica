@@ -1,7 +1,41 @@
 {
-  "actualizado": "2026-12-01T11:01:27.179770+00:00",
+  "actualizado": "2026-12-01T11:16:08.998011+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Proponen ampliar a dos jornadas el evento Asado Más Grande",
+      "link": "https://laprensaaustral.cl/2026/12/01/proponen-ampliar-a-dos-jornadas-el-evento-asado-mas-grande/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "En sesión ordinaria del Concejo Municipal de Porvenir del martes 17, el concejal Javier Nancuante Levicoy, le propuso al alcalde Gabriel Parada, extender a dos jornadas el Asado Más Grande de Tierra del Fuego, para potenciar uno de los eventos emblemáticos de la comuna. Sugirió el primer día dedicarlo a la gastronomía local, muestras de...",
+      "categorias": [
+        "Concejales",
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-01T11:16:04+00:00"
+    },
+    {
+      "titulo": "Alcalde Parada enumera los proyectos de adelanto  a ejecutarse en el corto plazo en Porvenir",
+      "link": "https://laprensaaustral.cl/2026/12/01/alcalde-parada-enumera-los-proyectos-de-adelanto-a-ejecutarse-en-el-corto-plazo-en-porvenir/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "El jefe comunal salió al paso de cuestionamientos que sostienen que la actual administración municipal no tendrá materializada ni una sola iniciativa para mostrar en 2026. En realación a algunos cuestionamientos respecto de proyectos de adelanto ejecutados durante el presente año en Porvenir, el alcalde Gabriel Parada respondió: “Hay varios proyectos que se van a...",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-01T11:06:37+00:00"
+    },
+    {
+      "titulo": "Jinetes pasean frente a Fiscalía",
+      "link": "https://laprensaaustral.cl/2026/12/01/jinetes-pasean-frente-a-fiscalia/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "Este par de cabalgaduras fueguinas paseando para provechar el buen tiempo por el centro de Porvenir, es una imagen característica de la comuna insular, aunque el alcalde Gabriel Parada anunció que se estudia una nueva ordenanza para terminar con la presencia de caballos u otros animales en la vía pública, con un punto de detención...",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-01T11:04:54+00:00"
+    },
     {
       "titulo": "«El gobierno de los delincuentes»: Emilia Schneider fustiga a Kast tras rechazo de acusación contra Rabat",
       "link": "https://www.elciudadano.com/politica/el-gobierno-de-los-delincuentes-emilia-schneider-fustiga-a-kast-tras-rechazo-de-acusacion-contra-rabat/12/01/",
@@ -5612,42 +5646,6 @@
         "Diputados"
       ],
       "fecha": "2026-11-27T04:05:19+00:00"
-    },
-    {
-      "titulo": "Doctor denunció uso no autorizado de su firma en licencia médica de Zandra Parisi",
-      "link": "https://www.cooperativa.cl/noticias/pais/politica/pdg/doctor-denuncio-uso-no-autorizado-de-su-firma-en-licencia-medica-de/2026-11-27/003549.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "Una grave arista sumó este jueves por la noche la licencia médica presentada por la diputada Zandra Parisi (Partido de la Gente), justificada por una intervención odontológica de urgencia tras una infección asociada a un implante dental instalado el 30 de octubre.\nEl caso adquirió alta relevancia política porque el reposo, extendido por 14 días, la marginará de sus funciones presenciales justo cua",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-11-27T03:35:49+00:00"
-    },
-    {
-      "titulo": "Todo por la votación a favor o en contra de Rabat. Dentista denuncia falsificación de certificado de diputada Zandra Parisi del PDG: \"Mi firma fue incorporada sin mi conocimiento\"",
-      "link": "https://cambio21.cl/pais/todo-por-la-votacion-a-favor-o-en-contra-de-rabat-dentista-denuncia-falsificacion-de-certificado-de-diputada-zandra-parisi-del-pdg-mi-firma-fue-incorporada-sin-mi-conocimiento-6b08f91031ab9962326f7bf3",
-      "fuente": "Cambio21",
-      "region": "Nacional",
-      "resumen": "",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-11-27T03:35:32+00:00"
-    },
-    {
-      "titulo": "Dentista denuncia falsificación de certificado de diputada Zandra Parisi del PDG: \"Mi firma fue incorporada sin mi conocimiento\"",
-      "link": "https://cambio21.cl/pais/dentista-denuncia-falsificacion-de-certificado-de-diputada-zandra-parisi-del-pdg-mi-firma-fue-incorporada-sin-mi-conocimiento-6b08f91031ab9962326f7bf3",
-      "fuente": "Cambio21",
-      "region": "Nacional",
-      "resumen": "",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-11-27T03:35:32+00:00"
     }
   ]
 }
