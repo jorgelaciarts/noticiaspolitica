@@ -1,7 +1,21 @@
 {
-  "actualizado": "2026-12-02T19:16:47.600762+00:00",
+  "actualizado": "2026-12-02T19:31:34.666285+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Presidentes de la Cámara y Senado proponer disolver Consejo de Asignaciones Parlamentarias",
+      "link": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/presidentes-de-la-camara-y-senado-proponer-disolver-consejo-de/2026-12-02/161429.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Los presidentes de ambas cámaras del Congreso propusieron este miércoles disolver el Consejo Resolutivo de Asignaciones Parlamentarias, en medio de la polémica por el uso de bencina por parte de los diputados y senadores.\nEste ítem tiene un costo de 1.200 millones de pesos anuales para el Estado y los parlamentarios apuntan a traspasar sus funciones a la Comisión para la Fijación de Remuneraciones",
+      "categorias": [
+        "Partidos políticos",
+        "Senadores",
+        "Diputados",
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-02T19:14:29+00:00"
+    },
     {
       "titulo": "Fin del consejo de asignaciones y más fiscalización: La propuesta de Nuñez (RN) y Alessandri (UDI) - Emol",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT2U2dkZZRlhsYVRKVUhkbk8ycE54Q0RvZzUwMF9fTzJyb3V2aVNYRFUyMVp6elBxeHNUUDFPd1FKWUtjc3Nsdnp3ZnI3SURaN1lQN2Jib0hpMmVEamdzMmRET0p4MV80b3BReDQ2QmVuYklFWnRiM0xXSEN3VFNuQy1abGh2N1VIdXdQYmZ2UTNwNHlaenlsLVJlNEsxZGdiOGNiVUMwTmdfVTNPZkJZ?oc=5",
@@ -48,6 +62,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-02T18:58:51+00:00"
+    },
+    {
+      "titulo": "Salió del riesgo vital: médicos actualizan estado de salud del hombre que sufrió quemaduras frente a La Moneda - Radio Pauta 100.5",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMURpTEFlcUpMRGYybkE2VjloSk4wYzRLRTltbWJqU0NlSlE1THZ1cHRFSVRCUVYyV0tzRzNCWHNoVlhUMnFmTTlsLUQ0QnNUZG5WcmZCdTlpTl82UzB6NVhzcU4wUnFTU0oyWnRGaXVwdGNzRnoyWl9xNzhGeDMxeGN6Vm5EYWpRMG9feU5YRVl5czlZX0lzSkJiMjBwaE40UnpoWmFMdHJ3bGIyeTc5cjRPS3IwZjlvYjBmX2tVanBhXzZDYkZvTWFYYTFKVGtMclVDcXR4ZXhzRC1rbjlKSUZEckFURU4wWVBtek5B?oc=5",
+      "fuente": "Pauta.cl (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Salió del riesgo vital: médicos actualizan estado de salud del hombre que sufrió quemaduras frente a La Moneda&nbsp;&nbsp;Radio Pauta 100.5",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-02T18:47:34+00:00"
     },
     {
       "titulo": "\"Tiene derecho a ser escuchada\": Bancada del PDG aborda demanda contra diputado Álex Nahuelquín - 24horas",
@@ -5661,28 +5686,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-11-30T13:40:53+00:00"
-    },
-    {
-      "titulo": "A 25 años del caso de Eduardo Miño: hombre se quema a lo bonzo frente a La Moneda - El Mostrador",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUm5uMlZoeU5JbFA4WnYxYjB2U0pOVFpoaDh6U1IxYmhZT1VWVTdEbWl4TWFaMi1LMWVPOXczQTNyVkdnSnhYY2xrOVplakdHS3JqeElKSWVrR1pURURxN19UNFJwWVBkd3RLdjNXNGtEdDNCNnAxMjR3Q1o1dFRobmJ5S3VNSDRSUnZsRnlOemNMbHdUa2hJcU81eHFaVFZXZHRiY2FUajFSSmc4eC1DN3A1YTFDTmpGekVzZFFXNkVpOG9vNm9WQWF5US0zNEJiVXFtQw?oc=5",
-      "fuente": "El Mostrador (vía Google News)",
-      "region": "Nacional",
-      "resumen": "A 25 años del caso de Eduardo Miño: hombre se quema a lo bonzo frente a La Moneda&nbsp;&nbsp;El Mostrador",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-11-30T13:39:34+00:00"
-    },
-    {
-      "titulo": "Hombre intenta atentar contra su vida frente a La Moneda: Buscaba conversar con el Presidente Kast - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTTRiYXVyb0Y1NnNyVWtQeHhmZTJEaWxHY3NPREpQRk1rNHRCdDNQU0h4SVh1ZE42eU4zQXhEY0VqNHkzQTBjeUNjVlBPcVQ5RWxRUzF2V2VNSTZmcnM3WVBKbS1MSmhxY0ZRVGxVbUFzeWlsNFVWMWpQUFpnZkhmeE1tOVg?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Hombre intenta atentar contra su vida frente a La Moneda: Buscaba conversar con el Presidente Kast&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-11-30T13:36:58+00:00"
     }
   ]
 }
