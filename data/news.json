@@ -1,7 +1,40 @@
 {
-  "actualizado": "2026-12-02T12:46:20.767558+00:00",
+  "actualizado": "2026-12-02T13:01:20.737316+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "EN VIVO: Presidente Kast entrega balance del Operativo Nacional de Control de Motocicletas - Emol TV",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeVhaTGE1dXR2dnFjdVlNbEFpa1ZHWW56azBROHRyVGczZVVZU0pfSTRUM0RxdzdMZnE5QjVfNThLbFVkT0lBWmU5aTlDem53U1hZLW1qOC16SWE1UnBVR2Z3MzhLTXFhOEx0Ym42c1ZDSVg4cjhLUXFrSnJPYkl3SktUNklETmxveFd5TFQ2eDQ2WHp4ZEpIWk5LbkJfUHI3dEx4NnUyR0VKWnhrRHhMLVV1TkJ3c3FjQXUtQkFxQ2RkRDdaaTNpSGZBYnZPY1E?oc=5",
+      "fuente": "Emol - Nacional (vía Google News)",
+      "region": "Nacional",
+      "resumen": "EN VIVO: Presidente Kast entrega balance del Operativo Nacional de Control de Motocicletas&nbsp;&nbsp;Emol TV",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-02T12:50:07+00:00"
+    },
+    {
+      "titulo": "Presidente Kast pide las \"máximas sanciones\" contra detenido por muerte de carabinero - Teletrece",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVmNNWk9UMzFPQWpvM0psWHZ6WUZ4anUyaUM5M1F6b2d4bEZVcXh2M2hrQm5XVXFDX3FzUDhoM0RWVmdEYkNNb3lnR1hSaFNLVTRtVlR4VDZBOFVWd09PLURmQ0pQMHhkcDRuMnc2eFVnOWYtZmdrajk4N2MyS1JKZGI4U3UwcFdjb2ZHSm9tYzlWOGNXMUV2eG5HQXVOWmRYcVBkNE5FNXN4dDA5ZU5IajhfWHA4ZkVjLXRqaEhNMExWZjdU?oc=5",
+      "fuente": "T13 (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Presidente Kast pide las \"máximas sanciones\" contra detenido por muerte de carabinero&nbsp;&nbsp;Teletrece",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-02T12:50:00+00:00"
+    },
+    {
+      "titulo": "Canciller peruano: El Escudo de las Américas no implica compromisos vinculantes",
+      "link": "https://www.cooperativa.cl/noticias/mundo/peru/canciller-peruano-el-escudo-de-las-americas-no-implica-compromisos/2026-12-02/094649.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El canciller de Perú, Carlos Espá, afirmó que el Escudo de las Américas, la alianza contra el crimen organizado transnacional promovida por Donald Trump, no implica compromisos vinculantes y que su país se unió a él para complementar sus esfuerzos de lucha contra la inseguridad.\n\"La disposición de este instrumento no es vinculante. Manifiesta intenciones de cooperación y orientaciones generales, p",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-02T12:46:49+00:00"
+    },
     {
       "titulo": "Gasto público: priorizar a quienes menos ganan también es gestionar",
       "link": "https://ladiscusion.cl/gasto-publico-priorizar-a-quienes-menos-ganan-tambien-es-gestionar/",
@@ -5635,39 +5668,6 @@
         "Presidente"
       ],
       "fecha": "2026-11-29T13:46:55+00:00"
-    },
-    {
-      "titulo": "Encuesta Criteria: Kast sube en aprobación, pero sigue sin superar el 30% - El Observatodo",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVURmbDJvZEN0Q2Y4cWdzTm1tbm9KamNEY25EVjJyZnJHekI1X0ROQi02OHJPN1BvMzFraERhWGNqbTRiRnFWT0VTbmd0MDBiZTZQZ2daNWZYTUs3Y0stXzVBTGNYNVhkMDhDa3Y3NUhYMy1WYlJycXRYWFlleXdKdndzWF85WDM0U1R4SFNTS0xfcndPUUNZYmp2ZnI2NnlzcmJmOTUtNktxVVNENnVVeXkyN2xPbkE?oc=5",
-      "fuente": "El Observatodo (La Serena, vía Google News)",
-      "region": "Coquimbo",
-      "resumen": "Encuesta Criteria: Kast sube en aprobación, pero sigue sin superar el 30%&nbsp;&nbsp;El Observatodo",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-11-29T13:44:36+00:00"
-    },
-    {
-      "titulo": "\"Salió mucho mejor de lo que entró\": Senadora Provoste destaca acuerdos alcanzados en el Presupuesto 2027 - Teletrece",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOTZWNmZ1ZjFkajE5LW9sb1g3VnViV1dRNnF3QWdnaTJBSGRJSC1sR1hKaHFpYUZJZmRaSlE5NHRWVmtZc3lxdDE2ZDZuUVB5eklKTUVMRUpXcTYwaGVtdndJVnZmUzFZLXRFX3B0MWZzd3NGVml0d0VvUWtTTEx6WWtIUUlFbnpQNE5pYTdqdUptS1NJWm1mQkh3S0RzbW1iU2tYMDNRanZXOVpUSWgzdXVuYkNEdXM2dHJwRFpUaVQ3bTZ4?oc=5",
-      "fuente": "T13 (vía Google News)",
-      "region": "Nacional",
-      "resumen": "\"Salió mucho mejor de lo que entró\": Senadora Provoste destaca acuerdos alcanzados en el Presupuesto 2027&nbsp;&nbsp;Teletrece",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-11-29T13:43:27+00:00"
-    },
-    {
-      "titulo": "Columna de Kike Mujica: Le derechota se lanza",
-      "link": "https://www.theclinic.cl/2026/11/29/columna-de-kike-mujica-le-derechota-se-lanza/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "En su columna, Kike Mujica analiza cómo el regreso de Pablo Longueira a la primera línea del gremialismo abrió una disputa con Constanza Hube que va más allá de la presidencia del partido.\nThe post Columna de Kike Mujica: Le derechota se lanza appeared first on The Clinic.",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-11-29T13:36:41+00:00"
     }
   ]
 }
