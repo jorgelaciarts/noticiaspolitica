@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T03:46:42.614438+00:00",
+  "actualizado": "2026-12-02T04:01:25.996333+00:00",
   "total": 500,
   "items": [
     {
@@ -35,6 +35,18 @@
         "Diputados"
       ],
       "fecha": "2026-12-02T01:54:18+00:00"
+    },
+    {
+      "titulo": "Puerto de Valparaíso ingresó a evaluación ambiental proyecto de ampliación por US$642 millones",
+      "link": "https://www.cooperativa.cl/noticias/pais/ciudades/valparaiso/puerto-de-valparaiso-ingreso-a-evaluacion-ambiental-proyecto-de/2026-12-01/225242.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Al Sistema de Evaluación de Impacto Ambiental ingresó el estudio del proyecto de ampliación del puerto de Valparaíso, iniciativa que contempla una inversión de 642 millones de dólares y tres obras principales: un muelle preferente para cruceros, la extensión del frente de atraque del Terminal 1 y la habilitación de un área de respaldo logístico en el sector de San Mateo.\nEl proyecto busca duplicar",
+      "categorias": [
+        "Gobernadores regionales",
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-02T01:52:42+00:00"
     },
     {
       "titulo": "Las heridas que dejó el rechazo a la AC contra Rabat: Recriminaciones al PDG, críticas a Mulet y desmarque en la UDI - Emol",
@@ -5652,19 +5664,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-11-28T23:33:41+00:00"
-    },
-    {
-      "titulo": "La última súplica de la oposición antes de la votación de la AC: \"Abstenerse significa salvar a Rabat\"",
-      "link": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/la-ultima-suplica-de-la-oposicion-antes-de-la-votacion-de-la-ac/2026-11-28/192444.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "A 48 horas de la votación de la acusación constitucional (AC) contra el ministro de Justicia, Fernando Rabat, en la Cámara de Diputadas y Diputados, las bancadas de la oposición hicieron este sábado un nuevo llamado a aprobar el líbelo el lunes 30 de noviembre.\nEl juicio político aborda las rebajas de condena otorgadas a pederastas, beneficios concedidos a condenados por crímenes de lesa humanidad",
-      "categorias": [
-        "Presidente",
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-11-28T22:24:44+00:00"
     }
   ]
 }
