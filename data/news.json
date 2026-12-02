@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-02T11:46:26.648882+00:00",
+  "actualizado": "2026-12-02T12:01:44.478879+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "EN VIVO: Diputado Mulet (FRVS) analiza la contingencia política y nacional - Emol TV",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT0V3aVJEYmFmWmMwdlNPX3BFeVZjZGJ4VnpJbGVMYkRrbjFRVHJ4NHNkeUtITnJjbkFiYTdFRUNXejA1dmh2Q2xMR1ZXWGNTdlhkQklOazQ5VndyOGNxS2RMdjk2MmVKQlY0TWZRakJIQllkR2gzTklVeGVuMFFqRkRaakctZy1RWGx1Z3JwOG1iaEhiOEp5cmxsWUlMRlVYc3FPZ0Y2R1NaVU41QzhjMUNBWnZ4Tzg?oc=5",
+      "fuente": "Emol - Nacional (vía Google News)",
+      "region": "Nacional",
+      "resumen": "EN VIVO: Diputado Mulet (FRVS) analiza la contingencia política y nacional&nbsp;&nbsp;Emol TV",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-02T11:52:34+00:00"
+    },
     {
       "titulo": "Con Kast en La Moneda, la derecha pierde terreno: identificación con el sector cae al 17% mientras la izquierda sube al 26%, según CEP",
       "link": "https://www.elciudadano.com/politica/con-kast-en-la-moneda-la-derecha-pierde-terreno-identificacion-con-el-sector-cae-al-17-mientras-la-izquierda-sube-al-26-segun-cep/12/02/",
@@ -82,6 +93,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-02T08:48:00+00:00"
+    },
+    {
+      "titulo": "Oposición alista batería de fiscalización a Rabat y en RN persisten los llamados a que deje el cargo - El Mostrador",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbFZYYjhGWXhqTFpHZEZrM01xdVpOY19hcTdzSGxZS05PYVNrZjFXVEluX0M1ZEszaXlQTVhKbVA5OFVEVmlqNnlxSXRzT3B6ZWlsNjVuY3FYeGZOTC1ncjJGWllYazVIU3Y2Tk1IX1RCdm01MWtNUGNYTEdGbmZOVEVob0kyRE5FX054UjdYVV9uRDc3Skc2M1ItUXdTZjlsYUdCTWpFN1IyTzVsN1F0ZjJNS1lCVU5DeVBPaXN6OHZwZjM1MHAwTEc4dU9xTlhvZFJHelE5THhmUVZlYlVMQW83VDlJaFBw?oc=5",
+      "fuente": "El Mostrador (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Oposición alista batería de fiscalización a Rabat y en RN persisten los llamados a que deje el cargo&nbsp;&nbsp;El Mostrador",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-02T08:08:55+00:00"
     },
     {
       "titulo": "ANFP paga totalidad de lo adeudado a Municipalidad de Peñalolén: debía 173 millones de pesos",
@@ -5642,28 +5664,6 @@
         "Partidos políticos"
       ],
       "fecha": "2026-11-29T11:01:06+00:00"
-    },
-    {
-      "titulo": "Alcalde de Cabo de Hornos: “En el  gobierno no se habla de Puerto Williams”",
-      "link": "https://laprensaaustral.cl/2026/11/29/alcalde-de-cabo-de-hornos-en-el-gobierno-no-se-habla-de-puerto-williams/",
-      "fuente": "La Prensa Austral (Punta Arenas)",
-      "region": "Magallanes",
-      "resumen": "&#8211; El edil advirtió que el muelle multipropósito no quedará completo cuando termine su etapa actual y planteó problemas objetivos para el crecimiento poblacional, como la falta de viviendas, la carestía de los servicios básicos y las falencias en salud. El alcalde de Cabo de Hornos, Patricio Fernández, advirtió que el muelle multipropósito de Puerto...",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-11-29T11:00:55+00:00"
-    },
-    {
-      "titulo": "Fidel Espinoza, senador PS: “La bancada socialista se transformó en una verdadera jauría, donde cada cual se defiende por sí solo”",
-      "link": "https://www.theclinic.cl/2026/11/29/fidel-espinoza-senador-ps-la-bancada-socialista-se-transformo-en-una-verdadera-jauria-donde-cada-cual-se-defiende-por-si-solo/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "El senador socialista aborda la crisis que desató el caso firmas al interior de su partido, cuestiona el actuar de sus compañeros de bancada y defiende la continuidad de Juan Luis Castro como jefe de comité. “Aquí, en una semana, hemos metido cinco o seis autogoles que nos han situado a nosotros en el centro del huracán”, sostiene. Asimismo, acusa al PPD de aprovechar la polémica para adelantar un",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-11-29T11:00:00+00:00"
     }
   ]
 }
