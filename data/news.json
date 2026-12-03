@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-03T20:46:23.119708+00:00",
+  "actualizado": "2026-12-03T21:01:35.092459+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Presión por nuevo hospital regional aumenta ante sobrecarga asistencial del Herminda Martín",
+      "link": "https://ladiscusion.cl/presion-por-nuevo-hospital-regional-aumenta-ante-sobrecarga-asistencial-del-herminda-martin/",
+      "fuente": "La Discusión (Chillán)",
+      "region": "Ñuble",
+      "resumen": "Crece la presión por la pronta inauguración del hospital regional de Ñuble en medio de los cuestionamientos hacia las brechas de infraestructura y la capacidad asistencial local. A inicio de noviembre el alcalde de Chillán, Camilo Benavente, expuso la necesidad de avanzar en mejores condiciones de atención en vista del incremento de la demanda por [&#8230;]",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-03T20:53:26+00:00"
+    },
+    {
+      "titulo": "CONAF habilita plataforma para conocer las comunas con mayor riesgo de incendios forestales",
+      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/conaf-habilita-plataforma-para-conocer-las-comunas-con-mayor-riesgo-de/2026-12-03/174318.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "La Corporación Nacional Forestal (CONAF) habilitó el nuevo Visor Comunal, una plataforma pública que permite identificar las zonas con mayor riesgo de incendios forestales, revisar registros de temporadas anteriores y conocer las medidas de prevención de cada comuna.\nActualmente, 300 de las 345 comunas del país cuentan con sus planes preventivos publicados, con cobertura completa en diez regiones.",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-03T20:43:18+00:00"
+    },
     {
       "titulo": "Chomalí aborda con diputados cambios a programa sobre identidad y PNL da \"plazo fatal\" para que zanje hormonización - Emol",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2RVYnpNQmo1ZFNtWmRCWjc5YnNiOUhnVzV6eW43M2lmMmZhekppbkdfLXhFd1EtcUhBR2p3N09EX2xaRVhPRXNJcGhvM3BLWkxsZ1BubWtWYkhYamVBQnRISk9TbjFLa3BLUVN0VENOWU1fN09TX215SmVYc2VNWjN4NzVrMzlEd0xoYkpxTW96UGdpQkE?oc=5",
@@ -5657,31 +5679,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-01T11:41:00+00:00"
-    },
-    {
-      "titulo": "Aprobación de Kast cayó 13 puntos y llegó al 21%, según encuesta CEP",
-      "link": "https://www.cooperativa.cl/noticias/pais/politica/encuestas/aprobacion-de-kast-cayo-13-puntos-y-llego-al-21-segun-encuesta-cep/2026-12-01/083820.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "La aprobación del Presidente José Antonio Kast cayó 13 puntos porcentuales y llegó al 21%, según la encuesta N°97 del Centro de Estudios Públicos (CEP), correspondiente a octubre y noviembre de 2026.\nEn la medición de abril y mayo, un 34% aprobaba la forma en que el Mandatario conducía su Gobierno.\nLa desaprobación subió del 52% al 69% en el mismo periodo, un alza de 17 puntos porcentuales.\nAsí, l",
-      "categorias": [
-        "Presidente",
-        "Partidos políticos",
-        "Diputados",
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-01T11:38:20+00:00"
-    },
-    {
-      "titulo": "Encuesta CEP: 62% califica como mala la economía en Chile y preocupación por el empleo se duplica",
-      "link": "https://www.cooperativa.cl/noticias/pais/trabajo/encuesta-cep-62-califica-como-mala-la-economia-en-chile-y-preocupacion/2026-12-01/083646.html",
-      "fuente": "Cooperativa - Política",
-      "region": "Nacional",
-      "resumen": "La última encuesta del Centro de Estudios Públicos (CEP), realizada entre octubre y noviembre de 2026, constató un deterioro en la mirada de los chilenos sobre el estado financiero del país, acompañado de un ascenso de la demanda laboral entre las principales prioridades para la acción gubernamental.\nEn el desglose macroeconómico, el sondeo reveló que un 62% de la ciudadanía considera que la situa",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-01T11:36:46+00:00"
     }
   ]
 }
