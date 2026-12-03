@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-03T23:31:29.941219+00:00",
+  "actualizado": "2026-12-03T23:46:18.956749+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Boric, durante charla en México: \"Los tratados de libre comercio no son intocables\" - Ex-ante",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LQ3NiaFl4QXpsQktaell2TDM2SVhJU0tIZjBpdzRHLWpsUlpkcjlVRzNpdHdoMk43VzlaNXNuai1DT3p6SENKU05Qc3ZpTTFHX2lWZFdpTUdnWVZ5ZEctR0wwbkg4dWhXT1hDMC1sNDZYRi1NRWVqSQ?oc=5",
+      "fuente": "Ex-Ante (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Boric, durante charla en México: \"Los tratados de libre comercio no son intocables\"&nbsp;&nbsp;Ex-ante",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-03T23:35:46+00:00"
+    },
     {
       "titulo": "Diputado Ramírez (UDI): \"En el caso del Danstar y el famoso permiso (…) yo estoy convencido de que aquí hay una mano negra\" - 24horas",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQblNReTlrS3lTR0ZZRDZiSVFCbVBkOXdoZzYyVzRuX2lpb0FLVDFURG9CZ2poWFgwTnEwX1hhdnVtd1F6eFFzRkRLaHRfSWc2QzdudWhDRGVFNHdKQjFKTENOQUlLeVFpSUNDNXJ2MWpQdURmS28tUUJSS1pzc3hUakM4NWhwUFpwYk9qd2tRdFU3YzFISWVLVXZaVGctRnY2?oc=5",
@@ -5668,18 +5679,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-01T13:05:12+00:00"
-    },
-    {
-      "titulo": "Casos policiales aumentaron 13% en los primeros siete meses del Gobierno de Kast",
-      "link": "https://ladiscusion.cl/casos-policiales-aumentaron-13-en-los-primeros-siete-meses-del-gobierno-de-kast/",
-      "fuente": "La Discusión (Chillán)",
-      "region": "Ñuble",
-      "resumen": "Un aumento de 13,2% en la tasa de casos policiales registró Chile durante los primeros siete meses del Gobierno del Presidente José Antonio Kast, en comparación con igual período del inicio de la administración de Gabriel Boric. Así lo revela un análisis de las estadísticas del Centro de Estudios y Análisis del Delito (CEAD), dependiente [&#8230;]",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-01T13:02:39+00:00"
     }
   ]
 }
