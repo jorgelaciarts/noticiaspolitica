@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-03T19:46:29.942381+00:00",
+  "actualizado": "2026-12-03T20:01:23.174361+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Tierras raras: Ofensiva de alcalde ex-UDI y ONG a proyecto - Ex-ante",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONXlVNUh2Ukg2dE9MaGhpdDVIWUJTTUlEelpXSldEU081UmROdGo2TUNnX1BRUXdOR0RaaG5NN1pVZ1dDYXpaamJLNWZiVHdhTUtFb2VYV0dFWmNTZUh1UzVTRE0xWXNQQUsxWG5uWXUyb29mcXJVdW05Ym1HQUlIZA?oc=5",
+      "fuente": "Ex-Ante (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Tierras raras: Ofensiva de alcalde ex-UDI y ONG a proyecto&nbsp;&nbsp;Ex-ante",
+      "categorias": [
+        "Partidos políticos",
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-03T19:54:51+00:00"
+    },
     {
       "titulo": "Tras diferencias por caso Rabat: PDG acuerda votar en bloque próximas acusaciones constitucionales - Emol",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUmZjUTFCTGt4V1JSeVREcVpzVUc3eEk0QnVnU2Fld0VPWGFFUXRwSmZOZFQ1U2JfbnRUYzhPbHVZRi1iZm5PaGtmcjBVcG1oSmFsS0hjUHQzMWRuT05LOV9IWmtyQzREQjlWVENwN0NPTUM4LWswc1J6bGFQTk5yUlNzVWRXcGlqLXgyNlVsNA?oc=5",
@@ -23,6 +35,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-03T19:31:10+00:00"
+    },
+    {
+      "titulo": "Elizalde a Kast: Era candidato y decía tener todas las respuestas; ahora parece solamente excusas - BioBioChile",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVlI0OXhybW1DNHVRZEdlaURnX3AyTjhaZ3NxT0ZWT3N6SWNWUDlPTWdRaG1YMUdTMXdsanlHMGRaSi1Qa3UtckY3TmQxZWN1aWtoMlFNSG8xSXR0U1lXZk9BVGVBMUw0bmdkLVNDYW9XV0ltX0M2SWVlNGQ1RndpNGxESFFjNzJUQUtwbkM0SWVOWTRyS1Y5NHJfd0FLZi1YbERnbWtGeEJ1X2xMaUlIaGZJRnhRVE9uRzFGMzE4ck9xbktINW43NFVaZDVnVlgycFZZWUt3UXpGU3JhWWY4anZBX3NlUWJWSm5zc1FTWXBxa3JLSWc?oc=5",
+      "fuente": "BioBioChile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Elizalde a Kast: Era candidato y decía tener todas las respuestas; ahora parece solamente excusas&nbsp;&nbsp;BioBioChile",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-03T19:29:04+00:00"
     },
     {
       "titulo": "RN respalda cambios al programa de identidad de género y pide acelerar proyecto sobre menores de edad - Radio Agricultura",
@@ -5660,29 +5683,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-01T11:23:31+00:00"
-    },
-    {
-      "titulo": "Araya apunta al PDG tras rechazo de acusación constitucional: “Tendrán que darle explicaciones a sus propias bases” - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeF9aa2FSTnpWcEZaT3ZOVklpcW1pV09xcUF3MnhWY3dEQkVNM3Y5S3M4YVd2QnF5UkJSNllCN1JXaGJza09aaGVBdUdCQ1ZHTkNWZ1ItTEpMemI5ZXlRZHFXdkFZUFUwMnU4YVEwNFBWTjRTZnUzTTQ0LUcxVl9qZ0VTOG1TdnNqbmJrNk9SdlA1NlU?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Araya apunta al PDG tras rechazo de acusación constitucional: “Tendrán que darle explicaciones a sus propias bases”&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-01T11:16:45+00:00"
-    },
-    {
-      "titulo": "Proponen ampliar a dos jornadas el evento Asado Más Grande",
-      "link": "https://laprensaaustral.cl/2026/12/01/proponen-ampliar-a-dos-jornadas-el-evento-asado-mas-grande/",
-      "fuente": "La Prensa Austral (Punta Arenas)",
-      "region": "Magallanes",
-      "resumen": "En sesión ordinaria del Concejo Municipal de Porvenir del martes 17, el concejal Javier Nancuante Levicoy, le propuso al alcalde Gabriel Parada, extender a dos jornadas el Asado Más Grande de Tierra del Fuego, para potenciar uno de los eventos emblemáticos de la comuna. Sugirió el primer día dedicarlo a la gastronomía local, muestras de...",
-      "categorias": [
-        "Concejales",
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-01T11:16:04+00:00"
     }
   ]
 }
