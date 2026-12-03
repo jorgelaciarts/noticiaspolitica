@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T01:01:33.633908+00:00",
+  "actualizado": "2026-12-03T01:16:10.115232+00:00",
   "total": 500,
   "items": [
     {
@@ -37,6 +37,17 @@
       "fecha": "2026-12-03T00:47:49+00:00"
     },
     {
+      "titulo": "Comercio y turismo de Valparaíso, en alerta por banda juvenil \"La jauría\"",
+      "link": "https://www.cooperativa.cl/noticias/pais/policial/robos/comercio-y-turismo-de-valparaiso-en-alerta-por-banda-juvenil-la-jauria/2026-12-02/213721.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Los gremios del comercio y el turismo de Valparaíso se mantienen en estado de alerta ante el actuar de \"La jauría\", agrupación delictual integrada principalmente por menores de edad, a la que se le atribuyen hurtos y robos con violencia contra transeúntes y locatarios en el centro de la ciudad.\nDesde el sector advierten que los hechos delictivos están afectando tanto la actividad comercial como la",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-03T00:37:21+00:00"
+    },
+    {
       "titulo": "Presidente Kast encabezó encendido de árbol navideño frente a La Moneda",
       "link": "https://www.cooperativa.cl/noticias/pais/presidente-kast/presidente-kast-encabezo-encendido-de-arbol-navideno-frente-a-la-moneda/2026-12-02/212803.html",
       "fuente": "Cooperativa - País",
@@ -46,6 +57,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-03T00:28:03+00:00"
+    },
+    {
+      "titulo": "Diputado Luis Cuello y bancada PC proponen crear IFE de tres meses para personas desempleadas - UCV radio",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV0NHU3l5ZU5DNTZoV3UxMUs5MUotMHZPY3VPTXpYamNDSGtCemlCN1RFb2huODJWVlVPeHFUeHJKS09mOUdqN3BRaFdrcTJRRzNhSXRnUHpNUEJSMzd1SUktNWRVR3FVMWltT1VSTEE2YjhhUDdwZTM3RmZiNElRZzhDR2ltOXFuQ0VvQmNVNXlsSzlTVmYyZUdLR1NQUmVvenRpMnBnTTMwTGltOVVQQkc4SHpjUUo4UU9z?oc=5",
+      "fuente": "UCV Radio (Valparaíso, vía Google News)",
+      "region": "Valparaíso",
+      "resumen": "Diputado Luis Cuello y bancada PC proponen crear IFE de tres meses para personas desempleadas&nbsp;&nbsp;UCV radio",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-03T00:05:47+00:00"
     },
     {
       "titulo": "Diputado Cuello y PC presentan indicación de IFE para desempleados en proyecto de reajuste del sector público 2027",
@@ -5658,30 +5680,6 @@
         "Presidente"
       ],
       "fecha": "2026-11-30T16:02:37+00:00"
-    },
-    {
-      "titulo": "En vivo: Cámara de Diputados revisa la acusación constitucional contra el ministro Rabat - Meganoticias",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcUtpb2dsbG5mM21OMHdNeEx0ajMxblVmbWdmR1hPVVluN09BTk1QdVd0Vm90T1hRYWswY2RHdDFJS25hZ3V0ZktscHYycm5JeVJnbEdzVUNHSmNzX29vMmE5MDZWSXE3LURFb0dVZ2JKbGExVkh5X0EtbkJkTE53dk1ad2lwMU5YTm5yZ1p4MUpqLXlBV1Rza2gzNl84RzRvbmR6SUh6N1FvREZTbHV5OE1mbjRrVEliOF9oLUphZEfSAcYBQVVfeXFMTkVPYy01TEY1RVAwR2VjdnJaUUg2NUhwVnJ1Y2pWUF9JTGYzdEJoUllXS1lTVl9FVV9NeWhfTExqbUhOeVAzelNpT3M2SG02WV9FY3VLRUZPblEtOTJKYkdoZmw1STF4Y3dLYkNWX2hJUXZsUy0xbFFVLVhfRFQ0Z1k3R2N1NDl6eDR6WkRMa01mcUk4UW1xaXRWSDdzeV9hTlZKdW9VLVFkUkFJV3JMazdFZFdTYWJZdU5Ia1dMMlNhcVBLcEZ3?oc=5",
-      "fuente": "Meganoticias (vía Google News)",
-      "region": "Nacional",
-      "resumen": "En vivo: Cámara de Diputados revisa la acusación constitucional contra el ministro Rabat&nbsp;&nbsp;Meganoticias",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-11-30T16:02:00+00:00"
-    },
-    {
-      "titulo": "Las últimas y desesperadas gestiones opositoras para sumar al PDG a la acusación contra Rabat y evitar nuevo triunfo de La Moneda",
-      "link": "https://www.theclinic.cl/2026/11/30/las-ultimas-y-desesperadas-gestiones-opositoras-para-sumar-al-pdg-a-la-acusacion-contra-rabat-y-evitar-nuevo-triunfo-de-la-moneda/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "Acercamientos de dirigentes opositores con Franco Parisi, diálogos reservados con diputados del PDG y una presión pública sobre quienes han anunciado su abstención han marcado las horas previas a la votación de la acusación constitucional contra el ministro de Justicia. Los cálculos preliminares de la oposición apuntan a que les faltan cuatro votos y, ante un eventual rechazo del libelo, en el sec",
-      "categorias": [
-        "Presidente",
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-11-30T15:57:08+00:00"
     }
   ]
 }
