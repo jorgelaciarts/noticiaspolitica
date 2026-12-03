@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-03T16:46:24.186856+00:00",
+  "actualizado": "2026-12-03T17:01:38.214145+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Kast toma el liderazgo de la ofensiva por revocar pensiones de gracia y apuesta por reconectar con su base",
+      "link": "https://www.theclinic.cl/2026/12/03/kast-toma-el-liderazgo-de-la-ofensiva-por-revocar-pensiones-de-gracia-y-apuesta-por-reconectar-con-su-base/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "El mandatario defendió este miércoles la revocación de pensiones de gracia, en una señal con la que La Moneda busca mantener el control de la agenda tras el traspié de la acusación constitucional contra el ministro Rabat. La ofensiva se suma a las acciones contra Vlado Mirosevic en el Senado y se produce en medio de una fuerte caída en las encuestas y de señales de debilitamiento de la base de apo",
+      "categorias": [
+        "Presidente",
+        "Senadores"
+      ],
+      "fecha": "2026-12-03T16:54:48+00:00"
+    },
     {
       "titulo": "El giro ciudadano de Ximena Lincolao para dejar atrás la crisis en el Ministerio de Ciencia",
       "link": "https://www.theclinic.cl/2026/12/03/el-giro-ciudadano-de-ximena-lincolao-para-dejar-atras-la-crisis-en-el-ministerio-de-ciencia/",
@@ -458,6 +470,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-03T13:20:38+00:00"
+    },
+    {
+      "titulo": "Boric desde México: “No se puede construir país sin minorías” y cuestiona actual Constitución - El Mostrador",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRkR6LXYyTU5ad0VKYnpFcEM4Rll3aXhoWE9HWHZQdWNTX3RVLTk5OWhjdU9tLTd4b1d3c0RlWWp4dW4zZDdqeS0wZWJ3S1Q3WXQ3UWJJQlVQQnlpQWx1cldNY2FyRDdVU1kzVEp4SlczLWNteTFVd045MUxsSDhfN0dWcW1BdUp5dzF4MXRaenRrTkxVYWZDdHZKN1BYLW5aazllS1E4Z2RsVXhncnppT1ZnVnl6VFFmTkQ0X1BPZHZ4ZzZVVUswem5LYTUtQXJFU1lONTh3aXM2OVU?oc=5",
+      "fuente": "El Mostrador (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Boric desde México: “No se puede construir país sin minorías” y cuestiona actual Constitución&nbsp;&nbsp;El Mostrador",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-03T13:19:54+00:00"
     },
     {
       "titulo": "Ante presiones oficialistas, Minsal revisará normas sobre tratamientos hormonales a menores trans",
@@ -5644,30 +5667,6 @@
     {
       "titulo": "Cómo votaron la Acusación contra Rabat, los/as diputados/as por los que usted sufragó hace un año. Vea la lista completa donde el PDG jugó un rol decisivo",
       "link": "https://cambio21.cl/cambio21/como-votaron-la-acusacion-contra-rabat-los-as-diputados-as-por-los-que-usted-sufrago-hace-un-ano-vea-la-lista-completa-donde-el-pdg-jugo-un-rol-decisivo-6b0e1307579e3523a3084b33",
-      "fuente": "Cambio21",
-      "region": "Nacional",
-      "resumen": "",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-01T01:26:02+00:00"
-    },
-    {
-      "titulo": "Cómo votaron la Acusación contra Rabat, los/as diputados/as por los que usted sufragó hace un año. Vea la lista completa donde el PDG jugó un rol decisivo",
-      "link": "https://cambio21.cl/politica/como-votaron-la-acusacion-contra-rabat-los-as-diputados-as-por-los-que-usted-sufrago-hace-un-ano-vea-la-lista-completa-donde-el-pdg-jugo-un-rol-decisivo-6b0e1307579e3523a3084b33",
-      "fuente": "Cambio21",
-      "region": "Nacional",
-      "resumen": "",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-01T01:26:02+00:00"
-    },
-    {
-      "titulo": "Cómo votaron la AC contra Rabat, los/as diputados/as por los que usted sufragó hace un año. Vea la lista completa donde el PDG jugó un rol decisivo",
-      "link": "https://cambio21.cl/politica/como-votaron-la-ac-contra-rabat-los-as-diputados-as-por-los-que-usted-sufrago-hace-un-ano-vea-la-lista-completa-donde-el-pdg-jugo-un-rol-decisivo-6b0e1307579e3523a3084b33",
       "fuente": "Cambio21",
       "region": "Nacional",
       "resumen": "",
