@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-03T21:01:35.092459+00:00",
+  "actualizado": "2026-12-03T21:16:28.043322+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Boric asegura que la Constitución está desactualizada y encuentra reparos incluso en la oposición - BioBioChile",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNT1ZLTnJ6TW1fUk5hdjB5UnZ0Q3hsRWZRd0dpOURwUzVLQmdRLWlOQUVQSXJjQ2dTQlFiS2s0MVlmOEtBOXRmZVFyYXg2NFFWb1ZXb3JDZWVhaS1sbzM0ZkFoQlhUa05xQ0tpV1diMnZES0hFdXB0T2Ezbi1tUnRuVnY0UHpNVDVJNjgzOHVqZmRPNHFTOUxVclVIZVNOcFdMbmlzUl9IdTRHNDlJbzBXUnpkOC1ZVTByTmpIeWx2UDdFbTByVW1sOElENWQ1cG5DaTNheFNxcXpzS1M1WWx1WTdDdUN6b3FhT3daelEyYkJDX19tUXBVVw?oc=5",
+      "fuente": "BioBioChile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Boric asegura que la Constitución está desactualizada y encuentra reparos incluso en la oposición&nbsp;&nbsp;BioBioChile",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-03T21:02:43+00:00"
+    },
     {
       "titulo": "Presión por nuevo hospital regional aumenta ante sobrecarga asistencial del Herminda Martín",
       "link": "https://ladiscusion.cl/presion-por-nuevo-hospital-regional-aumenta-ante-sobrecarga-asistencial-del-herminda-martin/",
@@ -57,6 +68,17 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-03T19:54:51+00:00"
+    },
+    {
+      "titulo": "\"Fallé\": Parisi hace mea culpa por crisis en el PDG y asume responsabilidad por falta de cohesión - BioBioChile",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWWpBU3lRS1Vsa2s1NzVWWjU5ODFpQV9ZR0Z4YXM3ZjVzZ2dsQWpnZ1J5RURTTndwYW5RMTB1R0U1dEdLVndXS2dRRjJ5NjgwQ04ybU5BcG9oYXlneGE2TG5HdG5kajU0MkNVMXNmTmFuNHgxcE4tSzhMbGtxR3hXbDhpNlI2UHFQNHotb2o4RmVTNS11eC1Td0Q3Y1k3cUFsUURVS3JWdnl5cGNUVENzUThpcFRTYTZfQTRubGotR1hJWW9wZEU3cjFwbzdEa214bnRQWXFDME9GSldELUNIalFsNEJuNG0wUDR1ei1NRnE3ME9k?oc=5",
+      "fuente": "BioBioChile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "\"Fallé\": Parisi hace mea culpa por crisis en el PDG y asume responsabilidad por falta de cohesión&nbsp;&nbsp;BioBioChile",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-03T19:38:26+00:00"
     },
     {
       "titulo": "Tras diferencias por caso Rabat: PDG acuerda votar en bloque próximas acusaciones constitucionales - Emol",
@@ -5656,29 +5678,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-01T11:45:30+00:00"
-    },
-    {
-      "titulo": "Encuesta CEP: Desaprobación al Presidente Kast llega al 69% - Teletrece",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEtxaWxXRzJrOVRhLU9KUTdyR1JJQ19WZW9GZHZaTWdsTWNwa1h1ZF90di1xZ2xGbU01cmZ4SWZBQ3dxUEh6T0ZKM1VodmU5dEE0OG1rVFJfQ3FMZGRERHRPNkFUdVdfeGJ1TFhSZUVmUnlTMXNNQWFETDJTYkJOd3Y0TmljeU9XbHBZbER6N1g5TzY3dGk5a0pWRmlDTW5vTkd6MkhqTUJvQlVBV0l1SWVlMm9feHl1WjBTZA?oc=5",
-      "fuente": "T13 (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Encuesta CEP: Desaprobación al Presidente Kast llega al 69%&nbsp;&nbsp;Teletrece",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-01T11:45:00+00:00"
-    },
-    {
-      "titulo": "Fabián Ossandón (PDG) reconoce que “hay molestia” al interior de la bancada por votación dividida en AC contra Rabat - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc0wtUjUtanFlanFKSl8xYnRnTEh2cFFqYnJyLWZpLU8tQzcyd2ZpNGVjTjNuY01QV0ZQVmR4RkZ2V1lLd2RqV2F1M1JtRS0wQ3dRSlFVVW5FMWYwWUlvRVJDRmFEZVU0X1BVeERzUFQ2aWdSYjQ3ZjItVWdsMm1FNmRfV3BFRTd4akZQWUdQQ1Jld2g3NGotVkJFWXhLbkMyY1JvVXJyQ29ZWTVEcUliLWpyaXV4Z0NMX3ZLMHJ2MFZjam5FRWpPQ1pyc1loNEhERUx1MEVPeUdMUTB0Uk5tbUF6TW9XbHdtOHJFMdIBjgJBVV95cUxOWERHbDJEc0x3RHMtWmhNUEFCTDZzc2lGUkdSVTZZS2JuZkhiYVg0d1BHRmpGT2paNzRqWGdGOFBKVkNFVDM0NVhpM29vWVE4aksxOV9lTkpPUUhuUWgwT2VVS0RwZTRHdlpyUG5fTFc5TTNSODl4M0lfc2wzcUhrU0tBYi1leHRNTE04bzJrY3pCdUdvT3VkdmNpRjlDLU5UcnpOcll1dzhxbkJOZmx3U0xWaV9zQm1DZDlvLUppLU56aG5GbFNERGliQVVPdEx0ZHpOcTV0TGRpZ1A3ck9tWmktWkFDUDFRUG05SGl6ZTYwSmpFWUVkQy1UOVUzMmVMVkJPOEdtbHVhZ2xIWlE?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Fabián Ossandón (PDG) reconoce que “hay molestia” al interior de la bancada por votación dividida en AC contra Rabat&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-01T11:41:00+00:00"
     }
   ]
 }
