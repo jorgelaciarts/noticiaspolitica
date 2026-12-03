@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T18:31:17.760135+00:00",
+  "actualizado": "2026-12-03T18:46:16.369437+00:00",
   "total": 500,
   "items": [
     {
@@ -72,6 +72,20 @@
         "Presidente"
       ],
       "fecha": "2026-12-03T17:21:01+00:00"
+    },
+    {
+      "titulo": "\"Obstruccionismo\": Republicanos advierte que PS podría quedar sin la presidencia del Senado",
+      "link": "https://www.cooperativa.cl/noticias/pais/politica/obstruccionismo-republicanos-advierte-que-ps-podria-quedar-sin-la/2026-12-03/141326.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "En medio de la disputa por la agenda de seguridad, el diputado republicano Luis Sánchez advirtió que el Partido Socialista podría quedar sin la presidencia del Senado en 2027 si la oposición no colabora con los proyectos del Gobierno.\nSus declaraciones apuntan al acuerdo administrativo que contempla que el PS encabece la Cámara Alta el próximo año, y se producen tras los cuestionamientos del Presi",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Senadores",
+        "Diputados"
+      ],
+      "fecha": "2026-12-03T17:13:26+00:00"
     },
     {
       "titulo": "Senador Ibáñez tras rechazo de ministro Quiroz a IFE para cesantes: \"Él es parte del problema\" - Teletrece",
@@ -5666,17 +5680,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-01T09:00:00+00:00"
-    },
-    {
-      "titulo": "La crisis de credibilidad de Kast que amenaza su poder - El Mostrador",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVlILVJfTFdkcWtHRGtOdE5hel9jWXNNWExXVzk3TmlSR0NWNWsxYjctTjdFS0o3V1E0LXhpWHU2R1A2U1hTbDN5WFpjMUFfSG9vdmQxaXUxTDNPZUlNVTdjLWxvS1FGUXhyRzg0bHdYZ3pzVWpHX3U0UkRqWWJ5aV9wdkRWdklvYnhDYm1hek83akFJODZ2MGhHWGw5bjFrRXd6REFFZjM0U28?oc=5",
-      "fuente": "El Mostrador (vía Google News)",
-      "region": "Nacional",
-      "resumen": "La crisis de credibilidad de Kast que amenaza su poder&nbsp;&nbsp;El Mostrador",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-01T08:08:53+00:00"
     }
   ]
 }
