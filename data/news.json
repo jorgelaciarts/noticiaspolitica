@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-03T21:31:30.997551+00:00",
+  "actualizado": "2026-12-03T21:46:25.036315+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Quiénes son el alcalde y ONG que se oponen a proyecto minero - Ex-ante",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9UYkVDdmJQUTJaMXhqSVVrU0otZnliYkI1YUQ0S0RRaVdJcjEzVy1KTlY1aUx4b3R5YXRraDlPVERaR1pTOVJkMlhETURpcXVZWWtHbWs3SE8yU1R3U0VBWWRyc1BWMjRucHRPVkduemJ5Vm9kM1h4bVhNT0M?oc=5",
+      "fuente": "Ex-Ante (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Quiénes son el alcalde y ONG que se oponen a proyecto minero&nbsp;&nbsp;Ex-ante",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-03T21:40:47+00:00"
+    },
     {
       "titulo": "Senadora Campillai es ovacionada de pie en el Parlamento de Uruguay tras denunciar la impunidad en su caso",
       "link": "https://www.elciudadano.com/chile/senadora-campillai-es-ovacionada-de-pie-en-el-parlamento-de-uruguay-tras-denunciar-la-impunidad-en-su-caso/12/03/",
@@ -227,6 +238,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-03T18:49:00+00:00"
+    },
+    {
+      "titulo": "Datavoz: Rabat casi duplica sus menciones negativas y Kast registra peor saldo en cinco mediciones - El Mostrador",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNekxfd19SS2VCdUF5bTZTeWFXQ2pNN29vcXFvLTBtUnF4MWM4TXRkZ1ZwSGh2TVVydjZjd3psS092eEZjazhjem1wbUh2aV9iOXNreDBfZXpMZ19PajZEMzVMV0tCWFl6UzhTcG12a3A3aWNnQ0pESEt3d2hSOFFpVGRvWlhkV3F4eUo1bWY5RXJqWFgtZFplelN0WG8yOFk2V3dvYkdYVU9UQm9Vcl9BLWpFMFNVNmw3d2doTFZOTjdkczJhUGJfZlN0bjJpMWt1YW02YlJYaEQ0M2YtN2x0R0hNZ1g?oc=5",
+      "fuente": "El Mostrador (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Datavoz: Rabat casi duplica sus menciones negativas y Kast registra peor saldo en cinco mediciones&nbsp;&nbsp;El Mostrador",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-03T18:21:25+00:00"
     },
     {
       "titulo": "Diputado de Antofagasta cuestiona a concesionaria del hospital tras nuevas filtraciones: \"¿Hasta cuándo hacen lo que quieren?\" - El Nortero",
@@ -5656,28 +5678,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-01T12:08:28+00:00"
-    },
-    {
-      "titulo": "CNC tras llamado del Presidente Kast: \"Necesitamos más y mejores condiciones\" - Universidad de Chile",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTERZRTBVdXlQQUNLenBiT0dvUHNyQ1JHT2Q3VUhIMXNpYUZscXdDb00weEpHMEdzVllJLU1TWTZIbnZGY1F6YzN1LW11VWVoSUd1dXZ0YVY1TFlSeTVQVTNUUjIwNUhxNm9IaC1yWXBKMERMQzFreVRadTN6eWJJXzQtTFdUSVl3MHIzemZyMERyaW5IUWhWYmxfNGJLcXNGU055YjNqT0NHRE85ZU1Z?oc=5",
-      "fuente": "Radio Universidad de Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "CNC tras llamado del Presidente Kast: \"Necesitamos más y mejores condiciones\"&nbsp;&nbsp;Universidad de Chile",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-01T12:08:00+00:00"
-    },
-    {
-      "titulo": "CEP: aprobación de Kast se desploma al 21% y desaprobación alcanza un histórico 69% - El Mostrador",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM0JLenYyaWVzbW5TMFFuM0ZueGlycmRDWUVza1Nybk9BU0J3TU1JXzdrWDNJdjZQYjhlVWtac2VGcEN6U2xpbWZYa0ZpYW4yZFNkcC1maFk1MVU1RFNhT1RfZGZKMGpLbDZBTTRfZVprMUdvSllvNndvQzZXUUY4bmlOS2xtNjlISDJwZThuQzhlSEwtQUtEaFZoZ3ZpQzMtTDlKci1oNXAwUjhXbzJ3OHJ6MjBGeF9EVzQyTV9mWnoyN3Zjd1hlbUVEQUR3UQ?oc=5",
-      "fuente": "El Mostrador (vía Google News)",
-      "region": "Nacional",
-      "resumen": "CEP: aprobación de Kast se desploma al 21% y desaprobación alcanza un histórico 69%&nbsp;&nbsp;El Mostrador",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-01T12:07:16+00:00"
     }
   ]
 }
