@@ -1,7 +1,20 @@
 {
-  "actualizado": "2026-12-04T13:31:31.035862+00:00",
+  "actualizado": "2026-12-04T13:46:31.718476+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Gobierno ratifica a Juan Pablo Mellado como nuevo delegado regional del Biobío",
+      "link": "https://www.cooperativa.cl/noticias/pais/region-del-biobio/gobierno-ratifica-a-juan-pablo-mellado-como-nuevo-delegado-regional-del/2026-12-04/103653.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Después de 35 días como subrogante, el Presidente José Antonio Kast ratificó este viernes como delegado regional del Biobío a Juan Pablo Mellado (Partido Republicano), quien desde hoy reemplaza formalmente a su antecesor, Julio Anativia (ex-RN).\nAntes de asumir en ese cargo, Mellado encabezó -desde el 11 de marzo- la Delegación Provincial del Biobío, por lo que ahora el Gobierno está en busca de q",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-04T13:36:53+00:00"
+    },
     {
       "titulo": "Un asesor trabaja con dos diputados republicanos y mantiene contrato con INDAP: registros suman $6,2 millones mensuales",
       "link": "https://www.elciudadano.com/actualidad/asesor-diputados-republicanos-indap-62-millones/12/04/",
@@ -5657,18 +5670,6 @@
         "Senadores"
       ],
       "fecha": "2026-12-01T15:37:48+00:00"
-    },
-    {
-      "titulo": "El análisis interno del Frente Amplio al ocaso de Podemos, el partido español que era su principal referente",
-      "link": "https://www.theclinic.cl/2026/12/01/el-analisis-interno-del-frente-amplio-al-ocaso-de-podemos-el-partido-espanol-que-era-su-principal-referente/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "El desastroso resultado de la colectividad fundada por Pablo Iglesias, que no logró ningún escaño en las recientes elecciones, provocó una amplia reflexión dentro del partido del expresidente Gabriel Boric, un estrecho aliado del dirigente español en la última década. En el FA afirman que el declive de Podemos responde a un \"caudillismo\" en personalismos y a la intención de dividir a la izquierda.",
-      "categorias": [
-        "Presidente",
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-01T15:36:46+00:00"
     }
   ]
 }
