@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-04T19:16:23.883227+00:00",
+  "actualizado": "2026-12-04T19:31:12.864376+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Cabo 1° Camilo Jara fue ascendido a suboficial mayor de manera póstuma",
+      "link": "https://www.lanacion.cl/cabo-1-camilo-jara-fue-ascendido-a-suboficial-mayor-de-manera-postuma/",
+      "fuente": "La Nación",
+      "region": "Nacional",
+      "resumen": "El Presidente José Antonio Kast asistió este viernes a un culto por el cabo primero de Carabineros, Camilo Jara Dinamarca, ceremonia en la que también participaron el ministro de Seguridad Pública, Martín Arrau, y el general director Marcelo Araya. El funcionario policial, de dotación de la 59° Comisaría de Lampa, perdió la vida mientras participaba [&#8230;]\nThe post Cabo 1° Camilo Jara fue ascen",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-04T19:19:45+00:00"
+    },
     {
       "titulo": "Gobierno responde a llamado de la UDI y PNL a defender la soberanía ante Argentina - Teletrece",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVHhMd0xkb2NrbldJTTdTeTRETU8zTWpob1pIbTNra1RFamlqTnRHUkhpd2ZPWFFjcUxNUzA1RUJCRjkxX05mWnZXZWswMHlqTGNHd2ttSThERHBvU0hWdUh0UHVSdGtnVVdsRFl3SWtQWkV5QWlmdnVFRWFJUmV1WUJRbGtpWkJJSUNlQ0JSQnpJNVRiMjRyTVdPd2pMWEZGMU5SUFMyRmVUalBXU3NUNlNJbFRUWUtqYmc?oc=5",
@@ -5646,17 +5658,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-01T20:54:59+00:00"
-    },
-    {
-      "titulo": "Boric en la FIL de Guadalajara: “El conocimiento que necesita una sociedad abierta no se descarga de Internet ni se le pide a una máquina”",
-      "link": "https://www.theclinic.cl/2026/12/01/boric-en-la-fil-de-guadalajara-el-conocimiento-que-necesita-una-sociedad-abierta-no-se-descarga-de-internet-ni-se-le-pide-a-una-maquina/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "El expresidente Gabriel Boric fue parte este lunes de la Feria Internacional del Libro de Guadalajara.\nEn un auditorio que celebró sus intervenciones, el exjefe de Estado se refirió a su administración y fallidas apuestas, como la reforma tributaria o la condonación del CAE. \nAdemás, Boric tuvo mensajes para Donald Trump y recuerdos a Salvador Allende.\nSobre el final, en cierta línea con lo que pl",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-01T20:28:59+00:00"
     }
   ]
 }
