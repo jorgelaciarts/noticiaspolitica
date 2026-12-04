@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-04T19:31:12.864376+00:00",
+  "actualizado": "2026-12-04T19:46:08.168433+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "79 despidos en 15 servicios: Asociaciones de funcionarios protestaron en Valparaíso contra recortes del sector público",
+      "link": "https://www.elciudadano.com/chile/79-despidos-en-15-servicios-asociaciones-de-funcionarios-protestaron-en-valparaiso-contra-recortes-del-sector-publico/12/04/",
+      "fuente": "El Ciudadano",
+      "region": "Nacional",
+      "resumen": "El Ciudadano\nCon la consigna «No más despidos», la ANEF Regional, la CUT de Valparaíso, dirigentes de asociaciones de funcionarios de la Dirección del Trabajo, el Ministerio de las Culturas, municipios y Salud, junto al diputado del distrito, Luis Cuello (PC), realizaron una manifestación en el frontis de la Delegación Presidencial Regional. Las y los dirigentes piden [&#8230;]\nLa entrada 79 despi",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-04T19:42:33+00:00"
+    },
     {
       "titulo": "Cabo 1° Camilo Jara fue ascendido a suboficial mayor de manera póstuma",
       "link": "https://www.lanacion.cl/cabo-1-camilo-jara-fue-ascendido-a-suboficial-mayor-de-manera-postuma/",
@@ -13,6 +24,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-04T19:19:45+00:00"
+    },
+    {
+      "titulo": "Caso Rabat: diputado Manoucheri (PS) recurre al Consejo para la Transparencia por negativa de Justicia a entregar correos sobre rebajas de condenas - Diario Financiero",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTGR2ZXZkYjd6VkJYOGpsS2Y4M2Q2VkIxZERBdkM2VFpMMWFxdVBNV1N3WWNFZFp4Q0ZmeDdWQUVVXzQxU2JVOHhIRE13eGI2VTBQNF8wbVF4OGEtNzI1eXM5R0RLTVY0V0kwRmpNdGxQRXhsTmhubktmN0R4czhMR3F6dUl2RHVac1o1LUg2bWgwazJ2ZkJ5SHJVNHhsUzZRLVZFblBSaWs2WWc?oc=5",
+      "fuente": "Diario Financiero (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Caso Rabat: diputado Manoucheri (PS) recurre al Consejo para la Transparencia por negativa de Justicia a entregar correos sobre rebajas de condenas&nbsp;&nbsp;Diario Financiero",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-04T19:00:00+00:00"
     },
     {
       "titulo": "Gobierno responde a llamado de la UDI y PNL a defender la soberanía ante Argentina - Teletrece",
@@ -5636,28 +5658,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-01T21:00:04+00:00"
-    },
-    {
-      "titulo": "“Caso muelas” suma nueva arista: presentan querella contra Zandra Parisi por falsificación y uso malicioso de certificado odontológico",
-      "link": "https://www.theclinic.cl/2026/12/01/caso-muelas-suma-nueva-arista-presentan-querella-contra-zandra-parisi-por-falsificacion-y-uso-malicioso-de-certificado-odontologico/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "La acción judicial fue presentada por el abogado Gabriel Salinas ante el Cuarto Juzgado de Garantía de Santiago y apunta a esclarecer la elaboración y uso del documento con el que la diputada justificó un reposo de 14 días. Entre las diligencias solicitadas está realizar un peritaje para determinar la autenticidad de la firma del odontólogo Francisco Valdés.\nThe post &#8220;Caso muelas&#8221; suma",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-01T20:55:04+00:00"
-    },
-    {
-      "titulo": "¿Valió la pena la AC contra Rabat? Presidente Kast y oposición mantienen disputa tras rechazo del libelo - Universidad de Chile",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd2hIRU9wSUdXMmtrM3daUzdac202UXd2MENLSldLLVJoZWdLeGk2M0sySkNGN2lPYmpxdDdLYmVzLWp6N091Y2FPZnNaTFJBcjlwQVB3em0xODRCcU01VEtGY3ZkdFNiblZvSnhlY0h1b2R4LWU4ZnlNVlJTZXdpS0hJYjJEYmhCTEI3MGl2YVc4T3EyTjlFZnZXSW51azFKanU2WWpFVEVRdFdSdWE3cTdOZFRLMHduOEc1dW05cUZWX2VEZ3k3NVVldGdPakh6cVczVA?oc=5",
-      "fuente": "Radio Universidad de Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "¿Valió la pena la AC contra Rabat? Presidente Kast y oposición mantienen disputa tras rechazo del libelo&nbsp;&nbsp;Universidad de Chile",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-01T20:54:59+00:00"
     }
   ]
 }
