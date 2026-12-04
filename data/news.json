@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-04T10:46:08.173199+00:00",
+  "actualizado": "2026-12-04T11:01:28.425962+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Presentan Pisano, la nueva plataforma digital para  la gestión ganadera y ambiental de Magallanes",
+      "link": "https://laprensaaustral.cl/2026/12/04/presentan-pisano-la-nueva-plataforma-digital-para-la-gestion-ganadera-y-ambiental-de-magallanes/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "El Instituto de Investigaciones Agropecuarias (Inia) lanzó oficialmente la herramienta web Pisano, un desarrollo tecnológico diseñado para fortalecer la planificación territorial, el seguimiento ecológico y el desarrollo del sector ganadero regional. La presentación se realizó en el edificio del Agro de Punta Arenas y contó con la participación del gobernador regional de Magallanes y de...",
+      "categorias": [
+        "Gobernadores regionales"
+      ],
+      "fecha": "2026-12-04T11:00:39+00:00"
+    },
     {
       "titulo": "Concejo Municipal extiende por un mes contrato  de operación del vertedero de Leñadura",
       "link": "https://laprensaaustral.cl/2026/12/04/concejo-municipal-extiende-por-un-mes-contrato-de-operacion-del-vertedero-de-lenadura/",
@@ -5663,17 +5674,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-01T14:45:13+00:00"
-    },
-    {
-      "titulo": "Santiago dio inicio a programa navideño con encendido de árbol: Habrá más de 20 panoramas gratuitos",
-      "link": "https://www.lanacion.cl/santiago-dio-inicio-a-programa-navideno-con-encendido-de-arbol-habra-mas-de-20-panoramas-gratuitos/",
-      "fuente": "La Nación",
-      "region": "Nacional",
-      "resumen": "La Municipalidad de Santiago dio inicio este lunes al programa “La Navidad Brilla en Santiago”, luego del encendido de luces de un gran árbol navideño instalado en la Plaza de Armas. Dicho árbol consta de 26 metros de altura y 35.000 luces LED, y la ceremonia fue encabezada por el alcalde de la comuna, Mario [&#8230;]\nThe post Santiago dio inicio a programa navideño con encendido de árbol: Habrá m",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-01T14:40:44+00:00"
     }
   ]
 }
