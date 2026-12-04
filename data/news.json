@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-04T13:16:28.952189+00:00",
+  "actualizado": "2026-12-04T13:31:31.035862+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Un asesor trabaja con dos diputados republicanos y mantiene contrato con INDAP: registros suman $6,2 millones mensuales",
+      "link": "https://www.elciudadano.com/actualidad/asesor-diputados-republicanos-indap-62-millones/12/04/",
+      "fuente": "El Ciudadano",
+      "region": "Nacional",
+      "resumen": "El Ciudadano\nUn asesor, dos diputados republicanos y un contrato paralelo con un organismo del Estado. Francisco Andrés Yáñez Gula figura simultáneamente en los registros de personal de apoyo parlamentario de Chiara Barchiesi y Sebastián Zamora, así como en las nóminas de honorarios del Instituto de Desarrollo Agropecuario (INDAP), según antecedentes de transparencia examinados por El Ciudadano. [",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-04T13:16:14+00:00"
+    },
     {
       "titulo": "Coordinan plan de seguridad y cortes de tránsito para la Caravana Navideña de Coca-Cola en Chillán",
       "link": "https://ladiscusion.cl/coordinan-plan-de-seguridad-y-cortes-de-transito-para-la-caravana-navidena-de-coca-cola-en-chillan/",
@@ -5658,17 +5669,6 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-01T15:36:46+00:00"
-    },
-    {
-      "titulo": "«Tengo fotos»: esposa de diputado Sulantay advierte sobre presuntas irregularidades de autoridades - El Día",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOTc4Q2xUWU9Lc1NDTVhxcmM3by1PN0NOalRVaU1WNjFNR2dha3pyUWFaT1BpZUVIMWFmMmc1cVVULTZMUjdzTlVWX1M5UXNfeHdZaG4tcS1mYUFIOE5rUUo5UnVIanE1ZkVia24xUmVnVXlLR0otQkxFbktvOVJiMnZsLWdHSC1icDBOZ2J2VGNrUTAtdmpYWjNzMEQ5RXMzRXF1cGI5Mk1JWlBvNndMMmVxa0tzdXdoR1E2MmZXWlB4NWVmMXZZODJ0anpSelMxbkYtVkpTTTNLMHBFQ3pJa2ZQcw?oc=5",
-      "fuente": "El Día (La Serena, vía Google News)",
-      "region": "Coquimbo",
-      "resumen": "«Tengo fotos»: esposa de diputado Sulantay advierte sobre presuntas irregularidades de autoridades&nbsp;&nbsp;El Día",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-01T15:31:41+00:00"
     }
   ]
 }
