@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T09:16:29.766321+00:00",
+  "actualizado": "2026-12-04T09:31:31.455583+00:00",
   "total": 500,
   "items": [
     {
@@ -447,6 +447,18 @@
         "Presidente"
       ],
       "fecha": "2026-12-03T21:02:43+00:00"
+    },
+    {
+      "titulo": "PDG cambia las reglas del juego para sus diputados tras última crisis por descoordinación en AC - BioBioChile",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ1lPZGJSQmlmb2NiWGY1TDh1SjNkNC1aMWxZWWRieHY3ci1xYlZxaHlQWUNTVjMxVGhVUjBmRlBiVkc2V3poMmRkUmJkRXZUQVVhNU9iQTRsRU1EZzUxMGRCeVF0ZkRBRUhITWh3X2RXQ1ZfM1BueVBSN1hxaEh5MzJtRzZiYTlUbUNpb0FvSTMwNi03WG1WYVVfMjV0MzJUVzl3MkFEUV83bXFhSVk3dDY0QVRVZW40U1pOV0JpSXhzakdDRWs0NlBjbk1DVkViOTJ5aGdiQ09sWnBTVkZoNlNCbHFnbWlMSTkzRFhETFFpQjd0UEE?oc=5",
+      "fuente": "BioBioChile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "PDG cambia las reglas del juego para sus diputados tras última crisis por descoordinación en AC&nbsp;&nbsp;BioBioChile",
+      "categorias": [
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-03T21:02:05+00:00"
     },
     {
       "titulo": "Presión por nuevo hospital regional aumenta ante sobrecarga asistencial del Herminda Martín",
@@ -5665,18 +5677,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-01T14:40:00+00:00"
-    },
-    {
-      "titulo": "Diputado Mulet denuncia amenazas de muerte a través de redes sociales",
-      "link": "https://www.lanacion.cl/diputado-mulet-denuncia-amenazas-de-muerte-a-traves-de-redes-sociales/",
-      "fuente": "La Nación",
-      "region": "Nacional",
-      "resumen": "El diputado Jaime Mulet (FRVS) denunció haber recibido amenazas de muerte a través de redes sociales. Responsabilizó al presidente de la Cámara, Raúl Soto (PPD), al diputado Daniel Manouchehri (PS) y a la secretaria general del Partido Socialista, Karina Delfino, por las consecuencias que pudieran tener las declaraciones en su contra, en medio de las [&#8230;]\nThe post Diputado Mulet denuncia amen",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-01T14:30:59+00:00"
     }
   ]
 }
