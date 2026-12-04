@@ -1,7 +1,30 @@
 {
-  "actualizado": "2026-12-04T15:01:33.801744+00:00",
+  "actualizado": "2026-12-04T15:16:30.136413+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Kast nombra a Juan Pablo Mellado como delegado presidencial regional del Biobío",
+      "link": "https://www.lanacion.cl/kast-nombra-a-juan-pablo-mellado-como-delegado-presidencial-regional-del-biobio/",
+      "fuente": "La Nación",
+      "region": "Nacional",
+      "resumen": "El Presidente José Antonio Kast designó a Juan Pablo Mellado Urrutia, hasta ahora delegado presidencial provincial del Biobío, como nuevo delegado presidencial regional del Biobío.Nacido en Los Ángeles y técnico agrícola de profesión, Mellado ha desarrollado una extensa trayectoria de trabajo territorial en la Región del Biobío. Con un estrecho vínculo con el mundo productivo [&#8230;]\nThe post Ka",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-04T15:07:25+00:00"
+    },
+    {
+      "titulo": "“Adóptenlos y se acaba esta historia”: Los perros rescatados del Mapocho que enfrentan a rescatistas con la Municipalidad de Santiago",
+      "link": "https://www.theclinic.cl/2026/12/04/adoptenlos-y-se-acaba-esta-historia-los-perros-del-mapocho-que-enfrentan-a-rescatistas-con-la-municipalidad-de-santiago/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "A casi dos meses del rescate de Morocho desde el río Mapocho, su situación sigue sin resolverse. La Municipalidad de Santiago mantiene su cuidado y amplió una querella por el supuesto robo de Lulú, mientras rescatistas y agrupaciones animalistas cuestionan la gestión del municipio y reclaman una salida coordinada para ambos perros.\nThe post &#8220;Adóptenlos y se acaba esta historia&#8221;: Los pe",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-04T15:03:28+00:00"
+    },
     {
       "titulo": "Director del Servel advierte que el Consejo Directivo pone «en riesgo la autonomía» del organismo e intenta intervenir en sus decisiones",
       "link": "https://www.elciudadano.com/actualidad/director-del-servel-advierte-que-el-consejo-directivo-pone-en-riesgo-la-autonomia-del-organismo-e-intenta-intervenir-en-sus-decisiones/12/04/",
@@ -644,6 +667,17 @@
         "Concejales"
       ],
       "fecha": "2026-12-04T00:07:33+00:00"
+    },
+    {
+      "titulo": "Dos agrupaciones de funcionarios municipales respaldan postura del alcalde Gatica - El Divisadero",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLUhGUEJfZUM0UjBQNWpiUDdrTi0yYmxEY1dPVHptcVVmREg4RndESkxOQk53NHJUcmZnd1RLN0R4M283cnZ1RmI5UHNGSUpmWC0zNy1mVjVnMlFqSUs1aThrbDlVTVNBbWE4QkUyVUdNZlJRU1o4QlRkdlN5Z2ZkQTQ1SjhGa1ZIcl8zV1dHT1A0dXlzRVBveFFlSHNhcEdpeGF5M2ozOGFQQm9RdF9VUW9VQ3RyXzVJZHBEUWlxWEM2dUZ2ZGc?oc=5",
+      "fuente": "El Divisadero (Coyhaique, vía Google News)",
+      "region": "Aysén",
+      "resumen": "Dos agrupaciones de funcionarios municipales respaldan postura del alcalde Gatica&nbsp;&nbsp;El Divisadero",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-03T23:56:49+00:00"
     },
     {
       "titulo": "Dos agrupaciones de funcionarios municipales respaldan postura del alcalde Gatica - El Divisadero",
@@ -5494,6 +5528,17 @@
       "fecha": "2026-12-01T17:18:17+00:00"
     },
     {
+      "titulo": "Kast presenta balance del Plan Chile Despega que busca generar más de 100 mil empleos - El Observatodo",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRXRsaHlYbV9SY2luYWZ6SGJrRlVJRTBwcVc4OEplYzJlOVVFY1RwOGV4aWJYLU9QeXlRckRjWHRDdDNnSEthQncxc2JFSXZ3eXFJbUhLbDB4YmRCcHhzWDAwVDFhbm9nSkNjVVpkVjZBRTlLVUdaN1FIWmxaUWQwUkFEbTFla1lHNTBlNTdocURsTnV3UjJScEZiVjZFdDZZeklVcVFKd2paRVlpVU52dkN2aXljaEhndHBVMnFoZzBfZnhSeXRDNQ?oc=5",
+      "fuente": "El Observatodo (La Serena, vía Google News)",
+      "region": "Coquimbo",
+      "resumen": "Kast presenta balance del Plan Chile Despega que busca generar más de 100 mil empleos&nbsp;&nbsp;El Observatodo",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-01T17:15:07+00:00"
+    },
+    {
       "titulo": "Senador Castro declaró ante fiscal que indaga presunta falsificación de firmas",
       "link": "https://www.lanacion.cl/senador-castro-declaro-ante-fiscal-que-indaga-presunta-falsificacion-de-firmas/",
       "fuente": "La Nación",
@@ -5617,52 +5662,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-01T16:31:14+00:00"
-    },
-    {
-      "titulo": "UDI pide renuncia de la diputada Ximena Naranjo a su bancada tras votar a favor de la AC contra el ministro Rabat - ADN Radio",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVkkzTzNCMWIxSkk3Q3RDLVI2YnkzS3d6b2l2M3JwNERpcTQ5WVQyWUkyOUdocHlLTUlhaEYxZ0d2RnRGSEl5YkFLUXo3NTZESldBcG1rYWNxQWNpeEVMcS12SlRVSXk5YjlQQTlIYTVkSnQ2VW05S0hTUkt3WHUzbTNBeUdaVzJEa1V2ampNMmFKdEhTaDVxRURWZC1HU240aWJuXzF2VDRSd1U0dXBUZ3pCWXNBNGN1RWR0aFRPYjBXeVVBc0VPNWU5WXVLdGxROWpYVHRYSW9qLUJhZnA2bV9Ic2psdTjSAfsBQVVfeXFMUFZZaW1TVjJvdGZXbEh5YnEwek1CbVNPZFRXbUdrbE9KWVU2eThMRThsX1R4ZE5qQVNOREczcXh6LW1QdUtQNXBkMVlWZUtlQmhqaGczTFh5LWNieTNLLVVNZE1icDh5cnZHU1dHSEFPNUw0bzBZT1Z5WWMyV1lGbGtLVHJuOGFNUDBtekZhSzZwMmVQOXdpX1VxdWVLNWg0YWszaklaNDF1UGhCUGxyRndvaENrVnkyRC01YnZVeExXVEdUSWttRGs4d1ZiQWRmN3dGVlRaaktFaGpUN0t1SlVGdVhEczdobkc3LXE2Tk9qOGZ3WF9ZRHVaMUU?oc=5",
-      "fuente": "ADN Radio (vía Google News)",
-      "region": "Nacional",
-      "resumen": "UDI pide renuncia de la diputada Ximena Naranjo a su bancada tras votar a favor de la AC contra el ministro Rabat&nbsp;&nbsp;ADN Radio",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-01T16:29:54+00:00"
-    },
-    {
-      "titulo": "Esquirlas de la AC en la derecha: lealtad UDI en jaque, RN intenta capitalizar y REP reafirma distancia con una coalición - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNN1JwaXVXYjZ4NWFCcXg3UzRheFNLa0pZZUlEODh3djJzNGdfT0lockJuVW5Idjk1RTdXX1hwNGw3V3V6RDZmRnlneExFdkJfTnJwVmVtOVZpVHpFZFVNbmUwY0Q4MktSdndoamQxekVYSmN6d2VMQlFzaWdwZGliaXdKX1hsd3dsYUpURGRJMjJic3lVMGZWUDVtQk56U3ljem40U1RmdWQ1blZuNC1RSmJVa0dEelE4V2JjUnBDNjhKa19oY0VYVGg0djR1Zy1MVUZjbjhzMEk1cjQybjVBbTVZOExhWlgzZkRXaXNpSFZ4M3JVY2fSAZcCQVVfeXFMT3RQcHNLbDNNRFZGMXBHcHNFYlJERGowai0tSHAzcjZld09VTHFrNmttcDJydC1Sd1NNcWhKZ3FGOEJJSnlfdnZBZ2JMZDYxNG0xaHJWV0FIejVRUm93SFFfNlItbmVQUlRyVnVNaUM2RHJmTWZGelduUU1GbGNlemV4VFkzX3hVSjlfLVZ1SEtlR3VrMlB6S2RxY0FvSVZ0R29IanRuRE9Ba3BxLXhaWnQ0Q2lEaUVfWG9XMWxSaHJmRTVqYVRIM3lNWG1pMTRpSTdMVlNGTkxKSkVmUkMwRGlNWW5MTVB0QU5wc2FscmFJMnJmazEtN0xxZTM3LThabnlVU2Z5SWdjcGFQUUF5ZWVNdWR3blNz?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Esquirlas de la AC en la derecha: lealtad UDI en jaque, RN intenta capitalizar y REP reafirma distancia con una coalición&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-01T16:29:00+00:00"
-    },
-    {
-      "titulo": "UDI pide la renuncia de diputada Naranjo a la bancada tras respaldar AC contra el ministro Rabat",
-      "link": "https://cambio21.cl/politica/udi-pide-la-renuncia-de-diputada-naranjo-a-la-bancada-tras-respaldar-ac-contra-el-ministro-rabat-6b0ef432dfcfa95640017013",
-      "fuente": "Cambio21",
-      "region": "Nacional",
-      "resumen": "",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-01T16:25:42+00:00"
-    },
-    {
-      "titulo": "Oposición evita autocrítica ante fracaso de AC e insiste en el factor PDG y Mulet - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONzJZQVQ5SHRIUUxyRzJVdkxXREFCR1dWWThGWnBQamF6dGV5UVVqTkJFQjFIZDUtaXdpNENITHFmaWkwZjV2ZjNfQVpkWEhBYzMyVVo2ZFVRX0J3cGl1OUVaTHZlT2l6Ty1ybGwxdGtJaVM3QUJIMlpFOVlUaURDMzZmMG9FekNvWFVjUjFab0t5V2tMay1CM3dfSDN3RXhXbUppMGN5V3ZkUkhkN185M2ZKaXhFSjd3eFVXYnA4bmtNVGfSAeQBQVVfeXFMUEhxbFVtcHViX0cxVFVtMjdjRWtkQmlzenhxSm1jbkFrLU9yLVJuem1xdWF4ajV6R3pucFBiTFl3RDdQX21WRDNqalpfaUlxc0FZeDRTOTRnd0N1bXU3X0wwVS1YNHRlLURQZllKU0pnSHM0TWltTlhwSHg4THpnMTBuaXgxcE9GU0laVThUWG44S3JXcTJCLTZMSDd6Rm53Z3gzMVFvUHhxTmd0b0V4cnItRDJfWHlOQU1NbUYzQy1DTzhEMHpka3pIbEVrUEtmMEh1T3ZDelFEYnRuVElhekxNa3Qt?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Oposición evita autocrítica ante fracaso de AC e insiste en el factor PDG y Mulet&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-01T16:25:00+00:00"
     }
   ]
 }
