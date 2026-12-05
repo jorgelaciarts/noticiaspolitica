@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T17:31:39.974158+00:00",
+  "actualizado": "2026-12-05T17:46:26.240670+00:00",
   "total": 500,
   "items": [
     {
@@ -12,6 +12,17 @@
         "Elecciones"
       ],
       "fecha": "2026-12-05T17:28:40+00:00"
+    },
+    {
+      "titulo": "Kast y la promesa de un cambio radical. Por Cristián Bofill - Ex-ante",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ScXQ3SXljS1JTeTMxQjQ1UUt6ajcxdTM5WFl0amVTRWhDSnVXQ3hLVUR6RUpCSUtmUDlxTm1wZTZSdWpwTVRaN2ZWQmxWRHZhWmtlMVZiSER3ZDNwV0RqMTZKekprZjV4TjhjekVqc3BCbG15ZkdVX3dlN09MZkE?oc=5",
+      "fuente": "Ex-Ante (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Kast y la promesa de un cambio radical. Por Cristián Bofill&nbsp;&nbsp;Ex-ante",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-05T17:27:13+00:00"
     },
     {
       "titulo": "Boric llama a priorizar las necesidades de la ciudadanía y asegura: \"No da lo mismo quien gobierne\" - BioBioChile",
@@ -223,6 +234,17 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-05T13:46:10+00:00"
+    },
+    {
+      "titulo": "¿Por qué sacaron a Iván Poduje? Las razones detrás de la salida del ministro de Vivienda del Gobierno de Kast - El Nortero",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSERLRnY4cjBSMml4X2poSHBUUXVURFBLOTZjakc1Vi1QdHowcGVhaERsbkxKanZheHdXWGtKbmZTdldNOE9JUGF1bzBwa0hBLWxZS1BKOE1fT1dtMlNGRGtBSUxnVl9rOHZRYTFlYUhTeDVWY0tfU1EzX2RGMm1DdUNtNTQ4dEhqTUJJT3hwRTJLODlEV3lpajlmVHZkWGZyRGcweXMzY1ZLemJtZUVfS0lTSlRNZXFZNkZJdHAxUzJtZUE?oc=5",
+      "fuente": "El Nortero (Antofagasta, vía Google News)",
+      "region": "Antofagasta",
+      "resumen": "¿Por qué sacaron a Iván Poduje? Las razones detrás de la salida del ministro de Vivienda del Gobierno de Kast&nbsp;&nbsp;El Nortero",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-05T13:44:52+00:00"
     },
     {
       "titulo": "Cuenta Pública 2025 · Servel - Servicio Electoral de Chile (Servel)",
@@ -5607,29 +5629,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-02T16:16:16+00:00"
-    },
-    {
-      "titulo": "\"Sorprende la ignorancia del senador\": Arenas responde a Mirosevic en medio de discusión por retraso en agenda de seguridad - Teletrece",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWDBWSVotd215WEQ3dC1NNnhpQ1lUcy1ILXBYT2FDZ2dtYU9zdHR1WGhuS2FtR0paOGpYQ05hWFdJSl9zU3lWejBoamxrWWdCSGRMMjFKUmhPeVdILUFla0Z1R2N5a2U0dDVPTWR0UkF1NnB2UmxvT1Y3VXY0dmRYajBnTUl5WmRQb25BMnZSWWYtZkx4WjRpcGlBMU9NWVdnN3ptZzBERHlUN2s?oc=5",
-      "fuente": "T13 (vía Google News)",
-      "region": "Nacional",
-      "resumen": "\"Sorprende la ignorancia del senador\": Arenas responde a Mirosevic en medio de discusión por retraso en agenda de seguridad&nbsp;&nbsp;Teletrece",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-02T16:10:37+00:00"
-    },
-    {
-      "titulo": "Los 12 proyectos que el oficialismo acusa a Mirosevic de mantener paralizados en la comisión de Constitución",
-      "link": "https://www.theclinic.cl/2026/12/02/los-12-proyectos-que-el-oficialismo-acusa-a-mirosevic-de-mantener-paralizados-en-la-comision-de-constitucion/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "Tras la fallida acusación constitucional en contra del ministro Fernando Rabat (Justicia), en La Moneda apostaron por retomar la agenda de seguridad y emplazar a la oposición a terminar con la \"obstrucción política\". Así, el sector salió el bloque a cuestionar el rol de Vlado Mirosevic (PL) al mando de la comisión de Constitución del Senado y desplegaron una serie de iniciativas que estarían frena",
-      "categorias": [
-        "Presidente",
-        "Senadores"
-      ],
-      "fecha": "2026-12-02T16:07:48+00:00"
     }
   ]
 }
