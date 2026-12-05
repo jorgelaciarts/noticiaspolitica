@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T18:01:31.174479+00:00",
+  "actualizado": "2026-12-05T18:16:32.808695+00:00",
   "total": 500,
   "items": [
     {
@@ -23,6 +23,20 @@
         "Presidente"
       ],
       "fecha": "2026-12-05T17:27:13+00:00"
+    },
+    {
+      "titulo": "Gobierno tras salida de Poduje: A los ministros se les evalúa en función de su gestión, no de la opinión pública",
+      "link": "https://www.cooperativa.cl/noticias/pais/gobierno/gobierno-tras-salida-de-poduje-a-los-ministros-se-les-evalua-en-funcion/2026-12-05/141438.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El Gobierno respondió a las críticas políticas transversales que se originaron luego de que el Presidente Kast destituyera a Iván Poduje como ministro de Vivienda, y enfatizó que a los secretarios de Estado \"no se les evalúa en función de lo que piense la opinión pública, sino que en capacidades de gestión\".\nPoduje fue removido del cargo el viernes después que, en una entrevista con El Mercurio, c",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Diputados",
+        "Gobernadores regionales"
+      ],
+      "fecha": "2026-12-05T17:14:38+00:00"
     },
     {
       "titulo": "Boric llama a priorizar las necesidades de la ciudadanía y asegura: \"No da lo mismo quien gobierne\" - BioBioChile",
@@ -5618,17 +5632,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-02T16:19:51+00:00"
-    },
-    {
-      "titulo": "Zoom a los números de Kast, Bachelet, Boric y otras figuras políticas en la última encuesta CEP - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa29rb2VjQjNUWVRKR0o3c0hFeTRvWGJ0ZnJabW1HUmtLZ0sxMmlBMW84QXNDckpmVnJ1dUVOcmZtMFNjM28tZm5OdGJkS080RWNwUnJRUmw5R2tpUDBiNWJkZkRfMUhNWEtGY1RCbEloR1paMDg5ZXZOZmFqeHhBanp2M2pMMDBvM2J0TWJscHY3RmlOM0RXZ3AzVE5rZXN6VXFTelN4bnhpM0JuRlpVVVEtc0Ftb0xYcmJJUks3cWU0Rloza09wNnZ3d2V1cFk2Qm130gH0AUFVX3lxTFBHazg3a0dRZm11YnFjX3djNkRJc18xWXhTanRkSDZSZDVnSk81dy1MbHE1cGs3SHRPejJZMG40cjVDa0ZHRmJMUXQ0RnBNLXdXMjg0Nm9CSFFmWC1lRWFIal9KSGx5ajI1dnhZRXJzVmdwYVZ5azREUnBMbGZqc210MWhONTFoRHBXRDljbXhJZ2E3SEIyaVhvQmRUUnVWWVN1UjF6MU5mbUtTNTUxcEUzUUJGYUZrdy1vLV8xMjZwNm5LZFJBaldMU2NHVWJWUHpKWXlnQWZ4dUZkUzhGUzE1Wml2Tm5fVUN6U1JyZ2VhOW45OEM?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Zoom a los números de Kast, Bachelet, Boric y otras figuras políticas en la última encuesta CEP&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-02T16:16:16+00:00"
     }
   ]
 }
