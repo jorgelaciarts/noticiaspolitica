@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-06T11:46:19.773849+00:00",
+  "actualizado": "2026-12-06T12:01:38.695323+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "La esperanza que incomodó a La Moneda",
+      "link": "https://laprensaaustral.cl/2026/12/06/la-esperanza-que-incomodo-a-la-moneda/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "La salida de Iván Poduje es bastante más que un cambio de gabinete. Es una señal sobre la manera en que se ejerce el poder y, sobre todo, sobre las dificultades que enfrenta quien pretende hacer política fuera de los códigos habituales de la burocracia, las intrigas de palacio y los poderes fácticos que rodean...",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-06T11:52:59+00:00"
+    },
+    {
+      "titulo": "Entretelones del encuentro empresarial",
+      "link": "https://laprensaaustral.cl/2026/12/06/entretelones-del-encuentro-empresarial/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "El segundo Encuentro Empresarial de Magallanes, organizado por Andrés Montero y la Municipalidad de Punta Arenas, dejó un sinnúmero de anécdotas, desde la búsqueda incansable por parte de los funcionarios municipales, durante varios minutos, de una bandera chilena para sacar la foto oficial del evento, pasando por el chapuzón empresarial y terminando con las salidas...",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-06T11:48:48+00:00"
+    },
     {
       "titulo": "Boric dice que “no basta con criticar al gobierno”  y llama a la oposición a ofrecer “alternativa”",
       "link": "https://laprensaaustral.cl/2026/12/06/boric-dice-que-no-basta-con-criticar-al-gobierno-y-llama-a-la-oposicion-a-ofrecer-alternativa/",
@@ -5604,29 +5626,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-02T19:46:31+00:00"
-    },
-    {
-      "titulo": "Entre la desinformación y la información errónea: las explicaciones de Vallejo por el caso Baquedano que reabrieron la polémica con la derecha",
-      "link": "https://www.theclinic.cl/2026/12/02/entre-la-desinformacion-y-la-informacion-erronea-las-explicaciones-de-vallejo-por-el-caso-baquedano-que-reabrieron-la-polemica-con-la-derecha/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "En su última aparición, la exministra Camila Vallejo fue consultada por sus declaraciones de 2019 a propósito de la denuncia sobre la existencia de un supuesto centro de tortura en la estación de Metro Baquedano. La exvocera abordó el episodio a partir de la distinción entre desinformación e información errónea y reflexionó sobre la necesidad de chequear antecedentes en contextos de alta polarizac",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-02T19:44:33+00:00"
-    },
-    {
-      "titulo": "Kast critica liberación de reos tras muerte de carabinero: «Uno se pregunta por qué están en la calle»",
-      "link": "https://www.elciudadano.com/actualidad/kast-critica-liberacion-de-reos-tras-muerte-de-carabinero-uno-se-pregunta-por-que-estan-en-la-calle/12/02/",
-      "fuente": "El Ciudadano",
-      "region": "Nacional",
-      "resumen": "El Ciudadano\nEl presidente José Antonio Kast se refirió este miércoles a la muerte de Camilo Jara Dinamarca, el carabinero que falleció tras ser impactado por un camión robado durante una persecución en la Ruta 5 Norte. Durante una actividad en la comuna de Quilicura, el mandatario participó en un minuto de silencio que se realizó en [&#8230;]\nLa entrada Kast critica liberación de reos tras muerte",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-02T19:39:48+00:00"
     }
   ]
 }
