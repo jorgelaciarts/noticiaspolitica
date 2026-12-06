@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-06T03:50:10.981389+00:00",
+  "actualizado": "2026-12-06T04:01:39.275018+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Boric dice que \"no basta con criticar al Gobierno\" y que el deber de la oposición es \"ofrecer un proyecto alternativo\"",
+      "link": "https://cambio21.cl/politica/boric-dice-que-no-basta-con-criticar-al-gobierno-y-que-el-deber-de-la-oposicion-es-ofrecer-un-proyecto-alternativo-6b14dc8228afe55be514cfd3",
+      "fuente": "Cambio21",
+      "region": "Nacional",
+      "resumen": "",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-06T03:56:55+00:00"
+    },
     {
       "titulo": "De la salida del Minvu a La Moneda: Camaño ve en la remoción de Poduje una oportunidad Presidencial",
       "link": "https://ladiscusion.cl/de-la-salida-del-minvu-a-la-moneda-camano-ve-en-la-remocion-de-poduje-una-oportunidad-presidencial/",
@@ -72,6 +83,17 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-05T23:42:05+00:00"
+    },
+    {
+      "titulo": "'Controlar a través del miedo': Matthei arremete contra el Presidente Kast tras la salida de Poduje y la permanencia de Rabat - Meganoticias",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNXdsWTUwdktrS2dxdVFpY1ZGTE1VdmtoUVlDSzlVajdoam9nOGpiLVdJZzAwRDQ5UEg4Unl1c1JKaFNNY1RzbjlvQXd0TmhfVTFMOXJ5dDM5SDBrNGZKUlhQUmJnd0pkY1FZeW9ITHUxajdMbU9kOGE1WTJ4cWIwS0VxNVJ0bFNUSFJtWF94Ujc4YmpyZmxLcUhpMFZlWF9oUmxaR1pmLUc1aEVZcEYzeXhYV1VWZkpTc0FSXzQ5ZDJBMGFVcEV6Q09xN2hHYkJNQlFYZVp4NnJYS2diNU01TUFoYjZZcG1GWE1TWS0wak1FaUJrNHlqTdIB_gFBVV95cUxOUmR0N1kzODZSdUtpdkFjam1HRUc0cXUxRTJTQnRoaE1tR011WUtZMnNiZHBqQ09keVMyS0Z2S20yTE5kYUZ2R2piN1VJX2t2dFM1cUtMM3FLWHFQcWFqZWVfdmtsbVQ2RVdmdUtXeTRDMzRzdTVwX3JTV0xkZDVRWnVIQ013QXExUmhKR3cwSks4c2tvX2hWYlFLWWtYcmE2RHFmU1hvTGdJaXlWSGZQVnJhY2Nhdm1sQWhlVmFEWDdHWFBSWXpMWWJWMV9FMjMtX1hVV3QtRlU1WE1raVJwbllYcHBSR1Fqa1dURnM1RS03LVBXNktIYXF6MFdLdw?oc=5",
+      "fuente": "Meganoticias (vía Google News)",
+      "region": "Nacional",
+      "resumen": "'Controlar a través del miedo': Matthei arremete contra el Presidente Kast tras la salida de Poduje y la permanencia de Rabat&nbsp;&nbsp;Meganoticias",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-05T23:00:00+00:00"
     },
     {
       "titulo": "\"Disciplina por sobre el talento\" y \"nueva ley\" para el gabinete: Las señales que deja Kast con la remoción de Poduje - Emol",
@@ -5611,29 +5633,6 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-02T18:19:16+00:00"
-    },
-    {
-      "titulo": "Hombre que intentó quemarse a lo bonzo frente a La Moneda permanece grave, pero está fuera de riesgo vital - La Tribuna",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNa3N3M0d0SXg4RVF6d1JUYXhaWWc0MS1HVlplTkJ3NkRwNndxTm5idHAtbHJ4Y19OZENzbWxqNDNtUmlYVmhVSXRWRXl6cW1xYlBQYW9KOWg4RE5zTGY0dkt2Si1iRGVzYjd2UGliMGdaSW5abnUtOGZlclFKS2Z5M0MzUWxKbV9YM196a3Q2VVVlQ0tLU1RvXy03TnVnbW5qXzFmMGRXYkNBYWVBNEJHUDVXMldSVGxpYjAtQldoX0RkQ3dRRlI4TmxLbng4UENHTlNKYmRFcWVKYV9JTjJtMEdqY292cXIzQzkw0gHzAUFVX3lxTFB1QUlLMUtPQVJxVlVSTW9mTWtxQnRmRExoeGJPclZtRkk0cUZJdDRKbUxUS0U0VE1oT0U3ZGtYZlpIem43RnBWUjIxTENoejBESUpRWExzaHc0LVJ1NTJwNWJ1OHl3aDg1RGVMbUtuaEZDZGRtazI0bUlCdUVTZzhwWTR1TmZtYm9RalBpYmhPa3d2QUlOU0R4NjVuZ2Q4MmxNVUlHNnU5bWh6T3BFYlUwV3UtMGhSY1hRT01fYW9fenBSbkxSMWl3ekZXN3NZUzlPME1mV1FmSlpscVJxNFo1dVRPN0NMUmlmYm0xSnFRMkNxaw?oc=5",
-      "fuente": "La Tribuna (Los Ángeles, vía Google News)",
-      "region": "Biobío",
-      "resumen": "Hombre que intentó quemarse a lo bonzo frente a La Moneda permanece grave, pero está fuera de riesgo vital&nbsp;&nbsp;La Tribuna",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-02T18:06:05+00:00"
-    },
-    {
-      "titulo": "Terremoto en el PDG: Diputado Nahuelquín suspende su militancia tras revelarse denuncia de acoso sexual en su contra",
-      "link": "https://www.elciudadano.com/actualidad/terremoto-en-el-pdg-diputado-nahuelquin-suspende-su-militancia-tras-revelarse-denuncia-de-acoso-sexual-en-su-contra/12/02/",
-      "fuente": "El Ciudadano",
-      "region": "Nacional",
-      "resumen": "El Ciudadano\nEl diputado Álex Nahuelquín suspendió este miércoles su militancia en el Partido de la Gente tras revelarse una denuncia en su contra por presunto acoso sexual, la cual fue interpuesta por su exasesora parlamentaria. Los hechos denunciados se remontan a la campaña parlamentaria del 2025. En aquella época, la denunciante, una trabajadora social identificada con [&#8230;]\nLa entrada Ter",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-02T18:01:02+00:00"
     }
   ]
 }
