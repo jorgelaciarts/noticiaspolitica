@@ -1,7 +1,20 @@
 {
-  "actualizado": "2026-12-06T20:01:37.310625+00:00",
+  "actualizado": "2026-12-06T20:16:25.056687+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Pedro Araya  (PPD) se suma a las críticas de Kast contra Mirosevic (PL): “Creo que efectivamente la agenda de seguridad está trancada”",
+      "link": "https://www.theclinic.cl/2026/12/06/pedro-araya-ppd-se-suma-a-las-criticas-de-kast-contra-mirosevic-pl-creo-que-efectivamente-la-agenda-de-seguridad-esta-trancada/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "El senador PPD, quien en octubre pasado fue reemplazado por Vlado Mirosevic en la presidencia de la Comisión de Constitución del Senado, acusó que desde su salida no se han cumplido los plazos de tramitación legislativa acordados con el Ejecutivo. El parlamentario también abordó las tensiones al interior del Socialismo Democrático y puso en duda la continuidad de la alianza entre el PPD y el Parti",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Senadores"
+      ],
+      "fecha": "2026-12-06T20:10:44+00:00"
+    },
     {
       "titulo": "«Salmones de sangre de la Patagonia»: El análisis que expone el fracaso de la política exterior chilena y el trabajo forzado en la industria",
       "link": "https://www.elciudadano.com/actualidad/salmones-de-sangre-de-la-patagonia-el-analisis-que-expone-el-fracaso-de-la-politica-exterior-chilena-y-el-trabajo-forzado-en-la-industria/12/06/",
@@ -5618,17 +5631,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-03T02:40:49+00:00"
-    },
-    {
-      "titulo": "Oposición emplaza al Gobierno de Kast por cifras de desempleo y afirman que “Chile no puede esperar más” - Radio Agricultura",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcFFoS2NJVVRXa3pGTnF4clFGcTJ2OFR2VkVtR3V4UTg1RXdEQmNoWkw4N2JlNFBMUVhTNmJNU0RTWnp0N2hoN0FiajZ0WENTSzlxSWRzb21xWXJvdnFVUDlRQVlHazduSFl6Mk96Z3pkRlA2OEdTd0RtU0lfZkI2ZGJNRV9YcjNUbGhnSFBobjhTdC1tcVFfWjRuYWVsVWl3OE5rLTN5SFpjdjItTFNobmZMaXk0Z25GV3JBdVE2N0NMdm5NdzFJeU1Zd0FqNmxOUXBJSzlhRjlKd0o0TTg5VlFxaVpuWmFvMDJGUHZ2UWc0WjFG?oc=5",
-      "fuente": "Radio Agricultura (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Oposición emplaza al Gobierno de Kast por cifras de desempleo y afirman que “Chile no puede esperar más”&nbsp;&nbsp;Radio Agricultura",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-03T02:33:38+00:00"
     }
   ]
 }
