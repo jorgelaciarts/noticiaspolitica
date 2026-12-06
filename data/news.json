@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T14:31:37.773268+00:00",
+  "actualizado": "2026-12-06T14:46:37.910194+00:00",
   "total": 500,
   "items": [
     {
@@ -23,6 +23,28 @@
         "Presidente"
       ],
       "fecha": "2026-12-06T14:13:31+00:00"
+    },
+    {
+      "titulo": "Criteria: aprobación del Presidente Kast llega a 22% y desaprobación se ubica en 70% - La Tercera",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeWp3TEhqb0o3WmM4RUM5RFpWeWdqVkZUekZRQi1RcWRReGxzRGNZdjFoRTZwYzZYNEhEdGx1ckd5QjNWQVVsOTlEYTZueUYyMU42MVRkODlTT2VtQy0xYllDVUs0aUJ5TG1ZQnJwXzAxTk82T1Rlb0o1NnY3UHNmaWxEUmZfWWlqRDYwa2hRZG52blZGZmhvRzJHSTVHNi1jQWU3N3JOdDQtU0R5RVpld3ktWFkzdWVrQ3VOSERMZFpWSzjSAeQBQVVfeXFMT0daLWU1ai0wMlkyVDNqUnNtVVNiTk9JS0tPLUFMT2hkU1FlM19ZSU8zbEhZLTYyNGtpVU5BQ25VeWFSRF9UNUhmOFFQWmVtekRCNW9mOEV3SUZqSjAyNTNJSEJoVHJsU2NJSjJuSks0OGZ3UF9qLUI0UWFjZjhncXFkcmZFRGk3ZnBqU2VFdFZuWlYyN0lfMHptUXpIczl2Q3lNUF9weDQ4WXBxcDVieUNYZTN2ODV0UGg2eEpMM0VJRkJDbUE1SE5hVS1CZ1NFY0h1VVVLR0x2Q1oxbm5UUWFJRHUt?oc=5",
+      "fuente": "La Tercera (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Criteria: aprobación del Presidente Kast llega a 22% y desaprobación se ubica en 70%&nbsp;&nbsp;La Tercera",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-06T14:11:46+00:00"
+    },
+    {
+      "titulo": "¿PDG, PNL o candidato? Cómo se perfila el futuro de Poduje tras su salida del Gobierno - Emol",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHh5ZVJKN3c1ZUNZWU4yNzZsRHk3X1lKVTdZWFlCWjhDSl9WdG1xZDRJTUVoSjBJcHMzRGpoVGZ5VlJudzZjZEFkdUtqT2lISU1Edno1cW5YWDd3R3h4d0prRzJ2enhtOHpvZDA4UHk2MVpGQzh4UUVlMVNWNko5MmJraWFLQ05tY0daY2JtaTA5OGE2OWg2QVRTaw?oc=5",
+      "fuente": "El Mercurio (vía Google News)",
+      "region": "Nacional",
+      "resumen": "¿PDG, PNL o candidato? Cómo se perfila el futuro de Poduje tras su salida del Gobierno&nbsp;&nbsp;Emol",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-06T14:09:00+00:00"
     },
     {
       "titulo": "«Ustedes son el rostro del Estado»: Bachelet y Boric respaldan la nueva Red de Municipios Progresistas para enfrentar la desafección ciudadana",
@@ -5600,29 +5622,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-02T21:35:00+00:00"
-    },
-    {
-      "titulo": "Mirosevic responde a acusación del diputado Kast: \"No sigan mintiendo\" - Teletrece",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPblVyWFZSZnhzcjZSUDRYOFBiTkZQT2sxOWoxdERmNnhxMXlqSlNxUTN3aFYwQ2k0MFpnNVhtS18xNzhHZWZ1RHVELXRZeF9acHNMMHVQTDk2UkM0bGlhZlJGaGtNNnZrZWpOc3dQU1JXWnJFdXlkZFdTQWpaMVZFcDUtVENhTGNXLXNLdDNUdkpkZllsd29od3VDY0htZ0JSZUg4bnVxc3FBUFdaLTNPSEJFV2w0RzhtWDhld3pTdVVDWHc?oc=5",
-      "fuente": "T13 (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Mirosevic responde a acusación del diputado Kast: \"No sigan mintiendo\"&nbsp;&nbsp;Teletrece",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-02T21:22:17+00:00"
-    },
-    {
-      "titulo": "Quiroz descarta IFE para desempleados y apunta al Frente Amplio por cifras de cesantía: “900 mil del millón se lo debemos al FA y a otras personas” - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMWU1ZUVxcjJzNG5IMV9DZlQzbFM3bG9zYVlQdkVPVkZIQmxxd1ZZYjdpVnRyLVBfUTZCbXlDOUpIS0ZOa0VNeGNTWk9jZThOSk13N09NcDVJMzN2c2lEZWliczdDcTFvZHlMLW5qMlhXUWJGYVo0eVZzYURwVjlsTndTVm1GMlo0OFB0SHZtZWVMS2cwZG51ZVFmTFJRN0doNFBNNjBJb1dRcEVwZFVQQ0dIOUJxT2pmeHVGSWtWVmdrYmRWQ1NrUF84SllTeWlTZWI5T1VsMW1TSXpyTjJneFNYcVJZTzh2cjhPS01OOGdtdFdMLW15NldxUVExVThzcHVwbndn?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Quiroz descarta IFE para desempleados y apunta al Frente Amplio por cifras de cesantía: “900 mil del millón se lo debemos al FA y a otras personas”&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-02T21:15:07+00:00"
     }
   ]
 }
