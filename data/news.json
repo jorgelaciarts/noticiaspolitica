@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T02:31:36.087930+00:00",
+  "actualizado": "2026-12-06T02:46:29.439170+00:00",
   "total": 500,
   "items": [
     {
@@ -13,6 +13,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-06T01:33:03+00:00"
+    },
+    {
+      "titulo": "Armada prohíbe el baño en playas de Zapallar y Papudo ante presencia de fragata portuguesa",
+      "link": "https://www.cooperativa.cl/noticias/pais/region-de-valparaiso/armada-prohibe-el-bano-en-playas-de-zapallar-y-papudo-ante-presencia-de/2026-12-05/221732.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "La Armada de Chile determinó este sábado la prohibición total de baño en las playas de Zapallar y en el sector de Playa Chica en Papudo, en la Región de Valparaíso, luego de detectarse una masiva presencia de ejemplares de fragata portuguesa, situación que ya deja dos personas lesionadas por picaduras en la zona.\nLa situación derivó en un despliegue de fiscalización coordinado entre los municipios",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-06T01:17:32+00:00"
     },
     {
       "titulo": "Diputadas piden urgencia para proyecto que busca combatir el robo de neumáticos y la venta de ruedas robadas - ADN Radio",
@@ -5623,17 +5634,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-02T18:01:02+00:00"
-    },
-    {
-      "titulo": "Frente Amplio propone IFE para cesantes: beneficiaría a hasta 190 mil personas desde 2027 - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaGRjckYzT2lWUHdNdjFiR1ZqWnd0UTZXVF9BUV8tNGl4b0s4cWJUckUyeGx5SWlDRTVpX1BUOEx5MDhWTUdmM2xzVld5UTFnV0FfN2hqRjdDdGwwaFp4bHVIVXlPN2xtbk1uRHg4eTZCNm5tSWRlazNlN2NPdC1nQy1uRTA5RU1DamNsWUREYnJsMkJUNTlUVlFfc3hmZnJKRjZNUlpTdUFXcEdLTm9pOGVid2thYnlhQ2Y4d1dJcWVmeVhmbzNQWG1oYkplUHVxN3VxSjBRbUgtaGRQc2libktYdGJBdjFuMWdaOQ?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Frente Amplio propone IFE para cesantes: beneficiaría a hasta 190 mil personas desde 2027&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-02T18:00:59+00:00"
     }
   ]
 }
