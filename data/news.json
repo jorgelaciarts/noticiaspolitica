@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-06T04:31:33.632333+00:00",
+  "actualizado": "2026-12-06T04:46:20.443141+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Gobernador Orrego emplaza a Kast a un cambio de gabinete más profundo tras salida de Poduje",
+      "link": "https://cambio21.cl/politica/gobernador-orrego-emplaza-a-kast-a-un-cambio-de-gabinete-mas-profundo-tras-salida-de-poduje-6b14e428f8650215c93eecc5",
+      "fuente": "Cambio21",
+      "region": "Nacional",
+      "resumen": "",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-06T04:30:20+00:00"
+    },
     {
       "titulo": "Boric dice que \"no basta con criticar al Gobierno\" y que el deber de la oposición es \"ofrecer un proyecto alternativo\"",
       "link": "https://cambio21.cl/politica/boric-dice-que-no-basta-con-criticar-al-gobierno-y-que-el-deber-de-la-oposicion-es-ofrecer-un-proyecto-alternativo-6b14dc8228afe55be514cfd3",
@@ -5622,17 +5633,6 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-02T18:23:26+00:00"
-    },
-    {
-      "titulo": "Frente Amplio propone un IFE para cesantes desde 2027 - www.diarioeldia.cl",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOREVmSGpsWjhfUm9ndFQ1Qjk0aElQOXRFT0V2WXdRSDlDdlhUc1pfVzdQeER4SDBwd0JKOThaWVpRS1BZWDhEYUx6ZWFFV3ZyVjRBTW5HVzhQNVpHT1QxNVJVc0ZrTmRKOUUtcEJFbG5XZFYwTjVHenZPdFQxZVR5MFM4OUk0R2hKZ3pWaWVFaDdHbDUtbkZqLUdPU1Vqc05DeW5BV0ppeHRObjg?oc=5",
-      "fuente": "El Día (La Serena, vía Google News)",
-      "region": "Coquimbo",
-      "resumen": "Frente Amplio propone un IFE para cesantes desde 2027&nbsp;&nbsp;www.diarioeldia.cl",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-02T18:19:16+00:00"
     }
   ]
 }
