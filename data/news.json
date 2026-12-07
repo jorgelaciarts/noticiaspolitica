@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T21:31:40.952374+00:00",
+  "actualizado": "2026-12-07T21:46:36.735048+00:00",
   "total": 500,
   "items": [
     {
@@ -12,6 +12,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-07T21:28:18+00:00"
+    },
+    {
+      "titulo": "Diputado Tapia pidió al Gobierno más inyección en la minería, \"ya que su retorno es muy potente\"",
+      "link": "https://www.cooperativa.cl/noticias/economia/sectores-productivos/mineria/diputado-tapia-pidio-al-gobierno-mas-inyeccion-en-la-mineria-ya-que-su/2026-12-07/181837.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-07T21:18:37+00:00"
     },
     {
       "titulo": "Jacob, Galleguillos, Acuña y Leyton: los otros alcaldes bajo investigación - www.diarioeldia.cl",
@@ -5620,17 +5631,6 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-03T16:48:04+00:00"
-    },
-    {
-      "titulo": "El giro ciudadano de Ximena Lincolao para dejar atrás la crisis en el Ministerio de Ciencia",
-      "link": "https://www.theclinic.cl/2026/12/03/el-giro-ciudadano-de-ximena-lincolao-para-dejar-atras-la-crisis-en-el-ministerio-de-ciencia/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "Un registro activo de sus actividades en terreno ha tenido la titular de Ciencia en las últimas semanas. Lo anterior responde a una  estrategia que ha rediseñado su equipo para sortear su mala evaluación en encuestas y alejar su nombre de las polémicas que han surgido en la cartera, en la que han renunciado dos subsecretarios en nueve meses. La protección a la ministra responde a que es la única a",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-03T16:42:26+00:00"
     }
   ]
 }
