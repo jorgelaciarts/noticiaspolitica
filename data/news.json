@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-07T16:16:34.298711+00:00",
+  "actualizado": "2026-12-07T16:31:35.592235+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Presidente Kast nombrará este miércoles nuevo ministro de Vivienda y descarta cirugía mayor en el gabinete",
+      "link": "https://www.theclinic.cl/2026/12/07/presidente-kast-nombrara-este-miercoles-nuevo-ministro-de-vivienda-y-descarta-cirugia-mayor-en-el-gabinete/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "La remoción del ministro mejor evaluado del gabinete del Presidente José Antonio Kast reactivó las demandas del oficialismo por un ajuste ministerial más profundo. La baja aprobación de algunos secretarios de Estado, la necesidad de dotar de mayor tonelaje político al equipo ministerial y la solicitud de contar con un titular dedicado exclusivamente a Obras Públicas son parte de las inquietudes de",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-07T16:24:47+00:00"
+    },
     {
       "titulo": "La diputada PDG que se desmarca de Parisi y apuesta por Poduje como candidato presidencial: “Reconocer una buena gestión no significa abandonar convicciones”",
       "link": "https://www.theclinic.cl/2026/12/07/la-diputada-pdg-que-se-desmarca-de-parisi-y-apuesta-por-poduje-como-candidato-presidencial-reconocer-una-buena-gestion-no-significa-abandonar-convicciones/",
@@ -5623,19 +5635,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-03T14:03:25+00:00"
-    },
-    {
-      "titulo": "Tohá apunta contra Kast por seguridad: “Nadie que se dedique a estos temas considera que sus proyectos aporten”",
-      "link": "https://www.lanacion.cl/toha-apunta-contra-kast-por-seguridad-nadie-que-se-dedique-a-estos-temas-considera-que-sus-proyectos-aporten/",
-      "fuente": "La Nación",
-      "region": "Nacional",
-      "resumen": "La exministra del Interior, Carolina Tohá, arremetió en contra de la agenda de seguridad del Gobierno, y aseguró que los proyectos impulsados por José Antonio Kast no aportan al país.&#160; Las declaraciones de Tohá se producen luego de las acusaciones del Presidente contra el senador Vlado Mirosevic (PL). El Mandatario planteó que el parlamentario, como [&#8230;]\nThe post Tohá apunta contra Kast ",
-      "categorias": [
-        "Presidente",
-        "Senadores",
-        "Diputados"
-      ],
-      "fecha": "2026-12-03T14:00:00+00:00"
     }
   ]
 }
