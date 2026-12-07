@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-07T11:04:49.193124+00:00",
+  "actualizado": "2026-12-07T11:16:11.938865+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "¿Nos roban o no nos roban? La pregunta de un diputado a las AFP",
+      "link": "https://laprensaaustral.cl/2026/12/07/nos-roban-o-no-nos-roban-la-pregunta-de-un-diputado-a-las-afp/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "Nuevamente se ha puesto en el tapete la situación de los cotizantes de las AFP ante los magros resultados que nos dejan con signos de interrogación y por supuesto, no tienen respuestas claras, tal como la Asociación de AFP, que en sus monocordes declaraciones intenta convencernos que no hemos perdido dinero, argumentando que la pérdida...",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-07T11:14:57+00:00"
+    },
     {
       "titulo": "Los posibles destinos políticos  de Iván Poduje  tras su caída",
       "link": "https://laprensaaustral.cl/2026/12/07/los-posibles-destinos-politicos-de-ivan-poduje-tras-su-caida/",
@@ -12,6 +23,17 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-07T11:00:59+00:00"
+    },
+    {
+      "titulo": "Bachelet y Boric se reunirán este viernes con la oposición para avanzar en rearticulación del sector - BioBioChile",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWFp0QXIxQ0RmbHp3UldMT3BodDRSanJRbG9rdFNWT3lpN2toY0J5clp2ZUl4OUZrZi1UeElneV9hdFpITEFGOXZXcnhVVHhUWVlWOXBEbXhEa0ZKTUo2RWRwdWVDa244VGdsenl1SDFQR0lpSEJheUVDdWItd1VEQjZIN1g4a1JGOE5EdV9pM05WWEt0TzI5WTR4dHBTR0Z3Nk9rXzRhNHlxZzRDMTVHdlc3QnFFTkluN25XQkU3aEstNHRPalNuZk9xRTlhSkdzbUNRYWQ1RlRPNGtzdFFIcGpYNHNLaDY5RTRpSDJQR0xhYlVhbWNmc1g2TW0?oc=5",
+      "fuente": "BioBioChile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Bachelet y Boric se reunirán este viernes con la oposición para avanzar en rearticulación del sector&nbsp;&nbsp;BioBioChile",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-07T10:54:15+00:00"
     },
     {
       "titulo": "El sinuoso camino de La Moneda para formar una coalición de gobierno - La Tercera",
@@ -5615,28 +5637,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-03T12:04:46+00:00"
-    },
-    {
-      "titulo": "Era profesor de inglés y trabajaba como auxiliar de buses: quién es el hombre que se quemó a lo bonzo frente a La Moneda - El Día",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPLUxtUDkzZFJnWDZ0aWE4NTNhTnBrM0dVWmgyUHpWYUJuRzJqVXY4WnJwUVNGZnFueHJrUEV3R0ZGQ2JkaVBxdEl3T0pfVlU1ZDhhU2RkVlZzajZmU2xTbWFtamhGR0YwU002Q0xCR1hWUmVjZ2FadExqTWdQenFOT2pFS21rYWZFbkNyYXA4eklOZHdTTGtaVl82X1RxR1RYcFNuR3FRSHF6N1FabEdPRHp1LWJBd0ptd2ZiUG5EQ2F3VmljaUs1QjExYjhfeEVFWElId0taTlZwOG5COXBoOWk3Si10aUNUTi1jbm9fOWl0SEJyMEVnbHBfOUNEWG1yek40?oc=5",
-      "fuente": "El Día (La Serena, vía Google News)",
-      "region": "Coquimbo",
-      "resumen": "Era profesor de inglés y trabajaba como auxiliar de buses: quién es el hombre que se quemó a lo bonzo frente a La Moneda&nbsp;&nbsp;El Día",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-03T12:01:00+00:00"
-    },
-    {
-      "titulo": "Jaime Mulet denuncia ataque a sede parlamentaria en Copiapó - Universidad de Chile",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc25ETGd3ZWhZS0stNktTUmhJRTc5ZDJkZHJEMTlyd1I2azFPWUtHaUNPSDJkZUwyU3dTcktUdm9ILXhKVF9zTmdtWjhpRFpLMTF4YXpzUWROeXpCaXdqSm9UbTAxZTBhVVAyR2stOEJVZVlJTTBVc0lwbDhEQUkzb2NlbVJqSDJTSHZ5ZDFEZUhsR1dGb0ppeG9PQQ?oc=5",
-      "fuente": "Radio Universidad de Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Jaime Mulet denuncia ataque a sede parlamentaria en Copiapó&nbsp;&nbsp;Universidad de Chile",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-03T12:00:34+00:00"
     }
   ]
 }
