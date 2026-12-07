@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-07T13:01:21.681668+00:00",
+  "actualizado": "2026-12-07T13:16:16.903859+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Suguen malas noticias para la dupla Kast-Quiroz y para los chilenos: IPC sube más de lo esperado en noviembre y la inflación anual alcanza su mayor nivel de 2026 cercano a 5%",
+      "link": "https://cambio21.cl/pais/suguen-malas-noticias-para-la-dupla-kast-quiroz-y-para-los-chilenos-ipc-sube-mas-de-lo-esperado-en-noviembre-y-la-inflacion-anual-alcanza-su-mayor-nivel-de-2026-cercano-a-5-6b16ae0659a9581c1a223a06",
+      "fuente": "Cambio21",
+      "region": "Nacional",
+      "resumen": "",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-07T13:04:21+00:00"
+    },
     {
       "titulo": "Patrullajes, animales sueltos y rucos son las solicitudes más comunes a Seguridad Municipal",
       "link": "https://ladiscusion.cl/patrullajes-animales-sueltos-y-rucos-son-las-solicitudes-mas-comunes-a-seguridad-municipal/",
@@ -12,6 +23,17 @@
         "Concejales"
       ],
       "fecha": "2026-12-07T12:57:03+00:00"
+    },
+    {
+      "titulo": "\"Dato mata relato\": Poduje reaparece y redobla críticas a la Dipres",
+      "link": "https://www.cooperativa.cl/noticias/economia/presupuesto/dato-mata-relato-poduje-reaparece-y-redobla-criticas-a-la-dipres/2026-12-07/095654.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El exministro de Vivienda y Urbanismo, Iván Poduje, redobló sus críticas a la Dirección de Presupuestos (Dipres), a solo días de haber dejado su puesto.\nA través de su cuenta de X, Poduje escribió en la mañana de este lunes: \"Hola. Esta es la ejecución presupuestaria del Minvu a Octubre 2027. Muy similar a otros años. Dato mata relato\", acompañado de un gráfico en el que se muestra que, a octubre ",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-07T12:56:54+00:00"
     },
     {
       "titulo": "IPC supera las expectativas y la inflación llega al 4,8% un día después de que vocero de Kast destacara cambios radicales para bien - El Desconcierto",
@@ -5613,28 +5635,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-03T12:26:57+00:00"
-    },
-    {
-      "titulo": "Kast defiende revocación de pensiones de gracia del estallido: “7 de cada 10 no correspondían” - El Mostrador",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeTVIUzlZWjRsRTRNdVhtc25XNlhkREVVbkNfR290NFQzYlJubkt4eHdmbTJpQmRJZW9vdUh5eTRKTFJsR0NqN3RubTN3RXp4WGE3cUtVbng2Z21tUXdPSGJScUE4enQzQ082UkxqZzdrU0hfb1hqLXpkT05XcS1vMjQ2N21XbEdpTzBSSTkwZFFNU3hPWmN0Szdqb1JZU0QtY0xjeXVlcllvWFpraGsyS0cwWWdUbTl3aGNWcEZHVllVLXdWYVZienNuekxrYTNxT05RR2JXdkR3VXF0?oc=5",
-      "fuente": "El Mostrador (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Kast defiende revocación de pensiones de gracia del estallido: “7 de cada 10 no correspondían”&nbsp;&nbsp;El Mostrador",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-03T12:26:53+00:00"
-    },
-    {
-      "titulo": "Diputado Schalper cuestiona a Mirosevic por agenda de seguridad: “No se están disponiendo todos los medios posibles” - Radio Agricultura",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQLTdjdUxoUlk3dVlfMEdyUUZjazlKQzdxem1SWG5Ta292MHJiT3JLVFpZTnRKbUdFendYdkJ1QmpuOUtRRjdyYXk2REdNU1hIZ1FQZjREOXdqdHh4V0o2dEd6Rjd3c3Q5eThPQ24wRmRWSzFTNnRUWjNDSGk4U3U1UVNaNEY1VTlOZUl1aVJ0QWpUM0tYOUdGN0RlUmJpX21NUmNEZzJkTE1VOHhsUHpIZHF1S19CQnItSUF1SWtGUjM3cnk1UDdIUGxkSnRzcUNCbGRnQW95WDhwcktjNktJS3hiNHdUbEVyUkdpRTdoLXBab0txTTQ0ZGFVOUZIUms5UXlF?oc=5",
-      "fuente": "Radio Agricultura (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Diputado Schalper cuestiona a Mirosevic por agenda de seguridad: “No se están disponiendo todos los medios posibles”&nbsp;&nbsp;Radio Agricultura",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-03T12:25:15+00:00"
     }
   ]
 }
