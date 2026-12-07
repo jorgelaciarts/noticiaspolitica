@@ -1,7 +1,53 @@
 {
-  "actualizado": "2026-12-07T19:01:33.132762+00:00",
+  "actualizado": "2026-12-07T19:34:55.118270+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Gobierno de Kast a la baja",
+      "link": "https://www.elciudadano.com/chile/gobierno-de-kast-a-la-baja/12/07/",
+      "fuente": "El Ciudadano",
+      "region": "Nacional",
+      "resumen": "El Ciudadano\nPor Leopoldo Lavín Mujica A 9 meses de asumir, el 11 de marzo de 2026, José Antonio Kast gobierna con el apoyo de 1 de cada 5 chilenos. La encuesta del Centro de Estudios Públicos (CEP), presencial y probabilística, le da 21% de aprobación y 69% de desaprobación: 13 puntos de caída en seis meses [&#8230;]\nLa entrada Gobierno de Kast a la baja se publicó primero en El Ciudadano.",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-07T19:20:54+00:00"
+    },
+    {
+      "titulo": "Tensiones PS-PPD sacuden a la oposición previo a encuentro con Boric y Bachelet",
+      "link": "https://www.theclinic.cl/2026/12/07/tensiones-ps-ppd-sacuden-a-la-oposicion-previo-a-encuentro-con-boric-y-bachelet/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "A días del encuentro progresista que contará con la presencia de los expresidentes Michelle Bachelet y Gabriel Boric, que se realizará este viernes, en la oposición hay preocupación por el estancamiento de las conversaciones del Socialismo Democrático tras el caso firmas. Mientras los senadores del PPD acusan una falta de definiciones respecto de la continuidad de Juan Luis Castro como jefe del co",
+      "categorias": [
+        "Presidente",
+        "Senadores"
+      ],
+      "fecha": "2026-12-07T19:15:00+00:00"
+    },
+    {
+      "titulo": "La división en el grupo de exconvencionales UDI de cara a la elección entre Hube y Alessandri - La Tercera",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ21zLWlJRnhKTldBbzdRZ1ZGX091ZmgxRF9uQ2ZWR1AxaEVkN29SYmlzN2diR1oyMHBhTlVyaVpETGZ6M1FTdHlERnVUQnNJal9NcExVUkIyeHAwdERQbnhuQWNYYk5LMXR3VGt3Z1M3SGYzWl92VDN5bHQ0Y20wZUxqdmxkMVpSeTJWcnVyNDZKekZ6d2xBZVZFcFYtUWFBM2J2bWFoSjVrMndpOEVWQzRpWWVESHdBMDdoSFRUdE9lYTByMVE1WTEwSEzSAe4BQVVfeXFMT0ZlajB2ZEZGT292MV9FTFFYdmpzLVVyYVN5a1QzcFhfa1NjV3RPeGlwQmVFeU9uSGtQc2NmalkwMXE2a2c4Vm9WcUFaeURIOHRNbEVxUThTbG1mb3FRTXRqTFBudDVuQXd5S1hBNVVqZUd4MlFTRGZtMV9iVUhKN0h0VkEwOTE4TVZsckwzVlBPbV9qeldVUmo1S19fbmhVT2Y3ZG10cW5iVTlZWFFTNGtCeGp4czRXQk91dGFZU0VmOTZNR1czN3FvM1h0dnFydHpZV3E5TnJwWVJ4eXFHRm1kck9wYnU2Tnl0aXFZUQ?oc=5",
+      "fuente": "La Tercera (vía Google News)",
+      "region": "Nacional",
+      "resumen": "La división en el grupo de exconvencionales UDI de cara a la elección entre Hube y Alessandri&nbsp;&nbsp;La Tercera",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-07T19:00:00+00:00"
+    },
+    {
+      "titulo": "Diputado Meza tras polémica salida de Poduje: \"Las diferencias se tienen que mantener en la interna\" - Teletrece",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOekV5Z0J0M09Yc2F2MjhSZ01uaVNwOF9vRzRmeUdSZ3ktXzltWG1xWEg0NWg4Z1dCa2V5X3dQbmpKSDVweHR4MFhRaEs4Si1neVBNM0h5ZDRJc05DOVJISDJkeDA2NTJheXBrRlpON0lZTVVYN2RXaHJsZFBrU1d5UmtuM0NxLWgzREtaOUdMOXR2WVFuTUxjN3ZxeHZFcExrem1sc3BQdUlqdXVVZ1VRUkVTWVE4MjlaOVdTbQ?oc=5",
+      "fuente": "T13 (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Diputado Meza tras polémica salida de Poduje: \"Las diferencias se tienen que mantener en la interna\"&nbsp;&nbsp;Teletrece",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-07T18:49:07+00:00"
+    },
     {
       "titulo": "Megarreforma de Kast salva de la caducidad a 48 concesiones salmoneras, 12 de ellas ubicadas en áreas protegidas",
       "link": "https://www.elciudadano.com/medio-ambiente/megarreforma-de-kast-salva-de-la-caducidad-a-48-concesiones-salmoneras-12-de-ellas-ubicadas-en-areas-protegidas/12/07/",
@@ -182,6 +228,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-07T16:32:35+00:00"
+    },
+    {
+      "titulo": "Kast define sucesor para Poduje sin abrir el gabinete a los partidos - La Tercera",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS2lUeVRLdlpsbVhtdTBvaVlTUjRiOEpCcFBKaWZFc2s5T1NLWEtocmxhdUx3d3Q3ZUFXNUQtTDFiMHExaGtaX2JITnVLVml4dEJRTnRuZGp6MS0xbFp1b2paUEJjYkFuNXl6S1ZUY2pIeVhnalhEVjBIZGM3SFFlTmRDUlBPY1VBYXd3azlVWk1mdlZrZm9hTkk1STJFdUozV2RCTjJwMV9CZHJXcWY1YThR?oc=5",
+      "fuente": "La Tercera (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Kast define sucesor para Poduje sin abrir el gabinete a los partidos&nbsp;&nbsp;La Tercera",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-07T16:30:00+00:00"
     },
     {
       "titulo": "Dirigentes PPD y PS se resisten al divorcio pese a flirteo socialista con el Frente Amplio - La Tercera",
@@ -5575,64 +5632,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-03T16:09:14+00:00"
-    },
-    {
-      "titulo": "Sin autocríticas: la reunión donde la oposición analizó su fracasada acusación contra Rabat y apostó al “desangre” del ministro",
-      "link": "https://www.theclinic.cl/2026/12/03/sin-autocriticas-la-reunion-donde-la-oposicion-analizo-su-fracasada-acusacion-contra-rabat-y-aposto-al-desangre-del-ministro/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "Pese a la derrota en su ofensiva contra el ministro de Justicia, los timoneles del bloque progresista sostuvieron anoche un encuentro en la sede del PS donde realizaron un balance positivo de la acción contra el Gobierno. Los dirigentes coincidieron en mantener al secretario de Estado como un interlocutor no válido y decidieron responsabilizar al PDG por la caída del libelo. En cuanto al diputado ",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-03T16:07:37+00:00"
-    },
-    {
-      "titulo": "Kast en día de personas con discapacidad: \"Nada peor que prometer algo que no se va a cumplir\" - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdmRSRGV1OUR5T19tU1hiYU9DOG1EV0xjWDVzeGw1Q01MLVdiTmw3QnhsZUt3bnBhdzlhVmYxaG9HcVRqUWJrMW1rb0dYVHJZamp6TUxGbUNCUEtLdThYaUM5Tmo5ek9LTkNxMWs2V3BWSXIxLTB1djQwM1J2YkFmMjVFNFNNVUE3Y0VXV3V3MzBZZDB4OHF1aTBZVmtSN1gyRkkyUENzMHhDU3BJb2h2b3ZGWG9WOWo2eGhQZ2w3X1BIT0d2VGVoWG1uMmRrZFhhVVAtelIzdkx5S0R2TzZYdS14SG93SU92ZVc3SWVjTmY?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Kast en día de personas con discapacidad: \"Nada peor que prometer algo que no se va a cumplir\"&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-03T15:56:33+00:00"
-    },
-    {
-      "titulo": "Kast firma Plan Nacional de Accesibilidad Universal - Teletrece",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMFZUZUNQNDE3TlZZdWt0ZWdYZ0o1am5HQnpwM3dXYjB4dHB2NjZUUkJBQ1l2OFRMSmlfWWhqNU5wajJ4UzJ1dm83QzRoVnFkOTg1UmRtX0h4THM1NWpJMUI3ZHYzVXV6eF9XWEFOT0ZzMkVlMmcwa0o5YV9WamR0Y0hmVm1tRTJwbkMtV1J3U0N5QURPaERIcGtXRUlYWWt6UUQwbEV6bDk3VUJZZUNTd1dqSjdLQQ?oc=5",
-      "fuente": "T13 (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Kast firma Plan Nacional de Accesibilidad Universal&nbsp;&nbsp;Teletrece",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-03T15:55:00+00:00"
-    },
-    {
-      "titulo": "En la antesala de la reforma tributaria PYME, bancada de RN se reúne con representantes de las microempresas para abordar sus propuestas - Diario Financiero",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeDdtbzkwTl9DdlItLTFvVmZMQ3g3WG4yamRTeXpNVTNZcVctRE56eHZBMEdKLVpacFdGZFRTbjNZRG9iLWExNUlvdGxOTWY4RzFYRmJaa19iOHg0UmxWckY1OVVtUTZraUhBOXM3RFJKYUU2TmJpdmpMdG94a2E2MXl1ZkFJUFdKbEhTQ25kakhLdk1mRURPU3RUcDktbldRN2dkSVNDcDhiNVVDWjJWczJENDR0OGM?oc=5",
-      "fuente": "Diario Financiero (vía Google News)",
-      "region": "Nacional",
-      "resumen": "En la antesala de la reforma tributaria PYME, bancada de RN se reúne con representantes de las microempresas para abordar sus propuestas&nbsp;&nbsp;Diario Financiero",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-03T15:37:00+00:00"
-    },
-    {
-      "titulo": "Ideas Republicanas estima \"pueril\" la propuesta PC-FA de un IFE para cesantes",
-      "link": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/ideas-republicanas-estima-pueril-la-propuesta-pc-fa-de-un-ife-para/2026-12-03/123539.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "La economista Natalia Aránguiz, directora de Estudios de Ideas Republicanas -centro vinculado con el Partido Republicano-, rechazó en El Primer Café una propuesta impulsada por el Partido Comunista y el Frente Amplio para entregar un Ingreso Familiar de Emergencia (IFE) a las personas que se encuentren cesantes.\nMediante una indicación al proyecto de ley de reajuste público, la bancada de diputado",
-      "categorias": [
-        "Presidente",
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-03T15:35:39+00:00"
     }
   ]
 }
