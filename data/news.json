@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-07T22:16:19.601771+00:00",
+  "actualizado": "2026-12-07T22:31:37.267136+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Esta semana el pleno del TC revisará los tres requerimientos al proyecto de ley de Presupuestos 2027",
+      "link": "https://www.theclinic.cl/2026/12/07/esta-semana-el-pleno-del-tc-revisara-los-tres-requerimientos-al-proyecto-de-ley-de-presupuestos-2027/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "El jueves, el Tribunal Constitucional analizará la admisibilidad de los requerimientos de diputados contra el financiamiento de los Gobiernos Regionales mediante los fondos espejo del Transantiago; la asignación al Instituto Nacional de Derechos Humanos, y la petición del Ejecutivo de declarar inconstitucional una veintena de glosas que fueron aprobadas en la tramitación legislativa.\nThe post Esta",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-07T22:30:00+00:00"
+    },
+    {
+      "titulo": "Guillermo Rolando: Quién es la carta de Kast para reemplazar a Poduje (y los candidatos que quedaron en el camino) - Ex-ante",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xZGlQd1Bib0xCVDB2eXpzMjU2ckhLQVJ3V1YzWUJNWUtsU0xWYUJNcjRhSGs0MEdicXFLQmhfcEVOcFJjTWt2Tmx0WXd3dWNaVFNrRWI1X2FKMkZHdHFwQlJobUlVdXdZd200b1c4Y0xsNkMwcGd3?oc=5",
+      "fuente": "Ex-Ante (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Guillermo Rolando: Quién es la carta de Kast para reemplazar a Poduje (y los candidatos que quedaron en el camino)&nbsp;&nbsp;Ex-ante",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-07T22:28:48+00:00"
+    },
     {
       "titulo": "Revelan que Comisión de Seguridad Ciudadana presidida por diputado republicano Cristián Araya no sesiona hace 3 semanas",
       "link": "https://www.elciudadano.com/chile/revelan-que-comision-de-seguridad-ciudadana-presidida-por-diputado-republicano-cristian-araya-no-sesiona-hace-3-semanas/12/07/",
@@ -13,6 +35,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-07T22:10:38+00:00"
+    },
+    {
+      "titulo": "Senador Espinoza (PS) respalda a Poduje tras su salida del Ministerio de Vivienda - Teletrece",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ000OVNCZ0U5bjhodllSMld3Sk00Rkd0UU9MdjlqVGdoQ3ZPVWFFMWlhdWQ1LTVBQkpBUUZiRm5lblU3LV8yczd3LVpZMVJmdUNsMndWc0hoenlsY1VrRGZHMFQ5dzVKb3AyaDFKcGxLWEJEOFJOZi1fZjNvQUliMnkyVEQ0QkJhSTBsUkNUVzYzU1NQMmFQRng0YkZhaEdXS1V3VmNKOXo4VW40NUVmb1lORHFKeDdXSHRwSw?oc=5",
+      "fuente": "T13 (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Senador Espinoza (PS) respalda a Poduje tras su salida del Ministerio de Vivienda&nbsp;&nbsp;Teletrece",
+      "categorias": [
+        "Senadores"
+      ],
+      "fecha": "2026-12-07T22:10:00+00:00"
     },
     {
       "titulo": "Se acabaron las excusas: Contraloría recuerda a alcaldes que tienen 15 días para responder a los concejales - El Observatodo",
@@ -80,6 +113,17 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-07T21:08:08+00:00"
+    },
+    {
+      "titulo": "Minvu: Los favoritos de Kast para reemplazar a Poduje - Ex-ante",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FaHpmdzQ1b0x6Y1o1dlRKcE9xUGdzN1EtUU9nTkVHMUlSeG9XWGVWMlM2VFJ6c2lkNzRKdmREbzNvWk9ld1lFUG5ZdEItUG5PWTRLU0xfSEJfUUJWdVdCUkU2WXNSUk51S3RnOXJkQmY1TVcwV19WZQ?oc=5",
+      "fuente": "Ex-Ante (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Minvu: Los favoritos de Kast para reemplazar a Poduje&nbsp;&nbsp;Ex-ante",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-07T21:06:31+00:00"
     },
     {
       "titulo": "Concejo de Chillán pide reforzar Obras y resolver compra de terreno para cementerio en presupuesto 2027",
@@ -5583,53 +5627,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-03T17:22:37+00:00"
-    },
-    {
-      "titulo": "Rojo Edwards afirma que Boric y Tohá \"generaron un paraíso con los delincuentes\" - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb3Rycmp4eFhaWEIxaUhLeTlqNno5NnFjM0NPakZ2Z0NBWGV2Z0ozZU10emx6bXRHZHh6Y1YycnpKZm5xVDI5Sks2dUNjQTU5dEg4VDVDWF9lRndaeG1lZ3Q1bFZBNVFjVnExZ2lFNzFWYTdJbHE1RE9POHRnVXU0Sy1OZldybkdZWF9tdnJWQ0ZHY2tuMDZwREN0bWpDN1BOZmJkd1I1RVFkNTBfcktWVkJaMklxWUk3TEdhU3RibC1FeTFjc01rek5HRFpVTHIxbWhuVmF6S2h5N00xcnZJ?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Rojo Edwards afirma que Boric y Tohá \"generaron un paraíso con los delincuentes\"&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-03T17:21:01+00:00"
-    },
-    {
-      "titulo": "\"Obstruccionismo\": Republicanos advierte que PS podría quedar sin la presidencia del Senado",
-      "link": "https://www.cooperativa.cl/noticias/pais/politica/obstruccionismo-republicanos-advierte-que-ps-podria-quedar-sin-la/2026-12-03/141326.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "En medio de la disputa por la agenda de seguridad, el diputado republicano Luis Sánchez advirtió que el Partido Socialista podría quedar sin la presidencia del Senado en 2027 si la oposición no colabora con los proyectos del Gobierno.\nSus declaraciones apuntan al acuerdo administrativo que contempla que el PS encabece la Cámara Alta el próximo año, y se producen tras los cuestionamientos del Presi",
-      "categorias": [
-        "Presidente",
-        "Partidos políticos",
-        "Senadores",
-        "Diputados"
-      ],
-      "fecha": "2026-12-03T17:13:26+00:00"
-    },
-    {
-      "titulo": "“Mintió al público y a sus inversionistas”: senadora Warren enfrenta a Jensen Huang por contrabando de chips de Nvidia en China - Diario Financiero",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjgxMnd0U2FINkdGYjBWN0R2XzhZSk9abU1IaWVJeWlXbkNfUExPeGhtbGtOdTAxanh1UHBwNFVFYTVyM2tSQTUtaWZzQXFCX3BuaTZGLWRfclZxU1RJY09pTXQ1dWg0WGthSnp1ejdwOFFGXzNkcTlBS2ZFUGF0QkwzQzhQXy1mUUttVlZFQUsxeTc3dEdITXItOFJLMVM3aHZvQWZB?oc=5",
-      "fuente": "Diario Financiero (vía Google News)",
-      "region": "Nacional",
-      "resumen": "“Mintió al público y a sus inversionistas”: senadora Warren enfrenta a Jensen Huang por contrabando de chips de Nvidia en China&nbsp;&nbsp;Diario Financiero",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-03T17:13:00+00:00"
-    },
-    {
-      "titulo": "Senador Ibáñez tras rechazo de ministro Quiroz a IFE para cesantes: \"Él es parte del problema\" - Teletrece",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeEFQMVMwRUVjeUpRb1JKRVFPVmdPWnRpWmRGWEx6MzZDSHlsZzZoYU0ycTNOdUJfMHEzUElNckNVN1lrbE1uZV9UcEdQQXN4MURQdFhhQl9vN3FYcmdxeFJQYmZxM0ZVVUhTemY0ejB6NFEtd091VDlwZWNTc0hJUGdZQ3FHakJEakFyclIwYkwtS0VXTlNqS3YxVXFQeXRNSm5TakgzWmhsY0Z4eDRlWURQNzdNM0FCRE1DZQ?oc=5",
-      "fuente": "T13 (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Senador Ibáñez tras rechazo de ministro Quiroz a IFE para cesantes: \"Él es parte del problema\"&nbsp;&nbsp;Teletrece",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-03T17:00:00+00:00"
     }
   ]
 }
