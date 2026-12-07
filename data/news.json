@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-07T22:31:37.267136+00:00",
+  "actualizado": "2026-12-07T22:46:34.615752+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Corte de Antofagasta ratifica libertad vigilada impuesta a Karen Rojo",
+      "link": "https://www.cooperativa.cl/noticias/pais/judicial/casos-emblematicos/corte-de-antofagasta-ratifica-libertad-vigilada-impuesta-a-karen-rojo/2026-12-07/193008.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "La Corte de Apelaciones de Antofagasta ratificó este lunes el régimen de libertad vigilada intensiva impuesto a la exalcaldesa de esa ciudad Karen Rojo (2012-2020) para lo que resta de su condena por fraude al Fisco.\nDe este modo, el tribunal de alzada desestimó los argumentos de la Fiscalía y el Consejo de Defensa del Estado (CDE) para revertir la resolución de primera instancia del Juzgado de Ga",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-07T22:30:08+00:00"
+    },
     {
       "titulo": "Esta semana el pleno del TC revisará los tres requerimientos al proyecto de ley de Presupuestos 2027",
       "link": "https://www.theclinic.cl/2026/12/07/esta-semana-el-pleno-del-tc-revisara-los-tres-requerimientos-al-proyecto-de-ley-de-presupuestos-2027/",
@@ -5616,17 +5627,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-03T17:38:37+00:00"
-    },
-    {
-      "titulo": "Diputado Bernales (PL) propone regular apuestas online y cuestiona cobro de impuestos sin marco legal - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNa1NvVVUyckxURlI4MnZEOXZVZEZoQV9tRjFMT3dXTjlNUTItZTBMb2R6SVVDRDRJTDJ0cXU5WDVCSjlHRnVqT0RSLVpEMlZRdV9ZWEZmV0dMNEhvUG1FOFZmMHB6bURKcldLNnJCcnBmVWtsVXl5cmdmYTV6aTNPUzR0YjNmRFNlSWdhV0Q0SG9yZWJiTXUtdWNWZEotNlh2X05adTh0b2NRZUZPR0RhS2s2MV85dGlhUi0wak5ldGhlMlBIQmNPRkNzcFU2b19UTVRULTByMkh4N1pJZjZnd2QzZGJnVWViNHlvTlVJbmtNbEliemdvVlhaXzhlMzgzOTk1blBhNU4yak1kcXc?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Diputado Bernales (PL) propone regular apuestas online y cuestiona cobro de impuestos sin marco legal&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-03T17:22:37+00:00"
     }
   ]
 }
