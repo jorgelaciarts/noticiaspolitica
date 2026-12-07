@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T01:01:23.683767+00:00",
+  "actualizado": "2026-12-07T01:16:29.580186+00:00",
   "total": 500,
   "items": [
     {
@@ -36,6 +36,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-06T23:29:00+00:00"
+    },
+    {
+      "titulo": "Senador Ibáñez sobre el desempleo: 'En Argentina están comiendo paloma y es triste que el Gobierno va a seguir la misma ideología' - Meganoticias",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVXRnbE44dTFvbmhaYllYU1BLc0d6Ql9mZC1UTkpTMUR1akJTakZvNEM3anllMTItMEowYUdRNEVfaGIybXh4N0ExZXRFWUJ6UVZrX1dzQWw5NTJmLUxtNUo3Rm9LYkRCR21pX054eGpxOXk1WVpya1ZsWU9haWJua0RpWkZVQThYeU9INlRRYVU2Wms0LUc2bHVlRVh0UV8zQ1BkX2FZVWpIWWNiRkZDRGg2bDA0MmUzalB4SXgxYzgtQXd0WThqUWhZXy1XdGZhTGNTUmEzaXBmTGVKRjV1VzZ5UEFhWFJ4VnNLZ2ttaHZ6U1HSAfgBQVVfeXFMTmFFSE5hZ3hSc2dWWmlDM3E3ZmhMb1o5MnJCbDhOSzRUVUVVQjBzREhkcUMxUWpQSXczUU1PSXhJeHNMTmE2VWQ3NE9HejVHdmI4ZktYR0t6NU5iWmtnbm84ekhFSXBnQ1BUZXEyMXV1MG5WVS0yOExob2xsdVM1OFF5Zi1RQmVyRWRIWi13a25fMnZtMldlSG1FUmJIaV9VZ3N3Ml9ENjhWXzQ4SXdabGpKa05OZnk3NDQ0OGRTQVgtckRxZlRvMXRYVk5jMjgxcTZVT3dpZ1Z3WlhBdS1JQ0Z5TndzZFBDbDlucFBQaWNBbVdLOWsyaE4?oc=5",
+      "fuente": "Meganoticias (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Senador Ibáñez sobre el desempleo: 'En Argentina están comiendo paloma y es triste que el Gobierno va a seguir la misma ideología'&nbsp;&nbsp;Meganoticias",
+      "categorias": [
+        "Senadores"
+      ],
+      "fecha": "2026-12-06T23:22:00+00:00"
     },
     {
       "titulo": "Senador Pedro Araya desmiente gestiones para nombramiento judicial - Timeline.cl",
@@ -5624,17 +5635,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-03T11:02:00+00:00"
-    },
-    {
-      "titulo": "Quiroz descartó entrega de un bono  de emergencia por alto desempleo",
-      "link": "https://laprensaaustral.cl/2026/12/03/quiroz-descarto-entrega-de-un-bono-de-emergencia-por-alto-desempleo/",
-      "fuente": "La Prensa Austral (Punta Arenas)",
-      "region": "Magallanes",
-      "resumen": "La iniciativa del Frente Amplio contemplaba entregar un beneficio económico a quienes llevaran más de seis meses sin trabajo y pertenecieran al 40% más vulnerable del Registro Social de Hogares. El ministro de Hacienda, Jorge Quiroz, descartó este miércoles la propuesta del Frente Amplio (FA) de entregar un Ingreso Familiar de Emergencia (IFE) ante las...",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-03T11:00:15+00:00"
     }
   ]
 }
