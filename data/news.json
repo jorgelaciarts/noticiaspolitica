@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-07T11:16:11.938865+00:00",
+  "actualizado": "2026-12-07T11:31:38.435677+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "EN VIVO: Franco Parisi analiza la contingencia política y nacional - Emol TV",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOFJKM1VGUm94aFRyWmN6YWF4RzczTF95QXZ4T0wwbTNGaTJHd2lVeDJBem51UVBRSHdxQmQ0aXV3QVJJdl9VUDNKUlpfMF83d2xnWklIRjlzWFFiaU43d29uM3NwZUFhQTk5RHUzVXFxV2Q4dWs0dzVfWm5PTE1DbGUzYlFkNnVyMUtQWlMyb1VDVG91WWt5RTREZ2xQbUQ2Z0NWVWZ5eFJUaTBtMXpJ?oc=5",
+      "fuente": "Emol - Nacional (vía Google News)",
+      "region": "Nacional",
+      "resumen": "EN VIVO: Franco Parisi analiza la contingencia política y nacional&nbsp;&nbsp;Emol TV",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-07T11:24:23+00:00"
+    },
+    {
+      "titulo": "Se judicializa conflicto entre la Municipalidad y Confederación  Deportiva: solicitan suspender cierre del velódromo",
+      "link": "https://laprensaaustral.cl/2026/12/07/se-judicializa-conflicto-entre-la-municipalidad-y-confederacion-deportiva-solicitan-suspender-cierre-del-velodromo/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "El conflicto que busca recuperar por parte de la Municipalidad de Punta Arenas una porción de terreno de propiedad del Cementerio ocupado en la actualidad por la Confederación Deportiva de Magallanes, saltó a la esfera judicial. El asunto adquirió otro cariz luego de que el municipio instalara estacas, postes y mallas negras en el sector...",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-07T11:16:15+00:00"
+    },
     {
       "titulo": "¿Nos roban o no nos roban? La pregunta de un diputado a las AFP",
       "link": "https://laprensaaustral.cl/2026/12/07/nos-roban-o-no-nos-roban-la-pregunta-de-un-diputado-a-las-afp/",
@@ -5614,29 +5636,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-03T12:14:45+00:00"
-    },
-    {
-      "titulo": "Ataque ruso contra un autobús en Járkov deja seis muertos",
-      "link": "https://ladiscusion.cl/ataque-ruso-contra-un-autobus-en-jarkov-deja-seis-muertos/",
-      "fuente": "La Discusión (Chillán)",
-      "region": "Ñuble",
-      "resumen": "Al menos seis personas murieron y otras doce resultaron heridas este miércoles en un ataque ruso contra un autobús en la ciudad de Járkov, en el noreste de Ucrania, informó BioBioChile, que citó a Europa Press. El alcalde, Igor Terejov, confirmó el balance y señaló que el impacto alcanzó una estación de autobuses del barrio [&#8230;]",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-03T12:06:49+00:00"
-    },
-    {
-      "titulo": "Presidentes del Senado y la Cámara proponen eliminar el Consejo de Asignaciones Parlamentarias",
-      "link": "https://ladiscusion.cl/presidentes-del-senado-y-la-camara-proponen-eliminar-el-consejo-de-asignaciones-parlamentarias/",
-      "fuente": "La Discusión (Chillán)",
-      "region": "Ñuble",
-      "resumen": "Una reforma al sistema de control de los recursos destinados al funcionamiento del Congreso propusieron este miércoles los presidentes del Senado, Paulina Núñez (RN), y de la Cámara de Diputadas y Diputados, Jorge Alessandri (UDI), quienes anunciaron una fórmula legislativa para eliminar el Consejo de Asignaciones Parlamentarias. La propuesta busca que las funciones de regulación [&#8230;]",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-03T12:04:46+00:00"
     }
   ]
 }
