@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T06:16:19.012858+00:00",
+  "actualizado": "2026-12-07T06:31:30.377737+00:00",
   "total": 500,
   "items": [
     {
@@ -574,6 +574,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-06T15:50:25+00:00"
+    },
+    {
+      "titulo": "¿Qué dijo Mara Sedini tras la salida de Iván Poduje del Gobierno de Kast? - El Nortero",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZVQxTnpCbld4Z21hdlhiS0tTcFp3UlF6OENnN1N3dkVzaDUxYWxaN25FVF9Na3A3WGprcDE3OXpMYXI3YmtISFMwek8wOUVwYUQwWFJFbnJldnJFU2hQUDlJb1h2bmdIa2o1Sk9qMFQ3VC1UbUVxanl4THQzQzVtWjJiYnlKTWhsVE9VS1IzdzFHM1VRTjJ3azFtZS1JV3dUZWFZalcwR2Q5RWlOeEJfN1d2OA?oc=5",
+      "fuente": "El Nortero (Antofagasta, vía Google News)",
+      "region": "Antofagasta",
+      "resumen": "¿Qué dijo Mara Sedini tras la salida de Iván Poduje del Gobierno de Kast?&nbsp;&nbsp;El Nortero",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-06T15:45:16+00:00"
     },
     {
       "titulo": "Acusación contra Rabat: el 61% rechaza la decisión de la Cámara de Diputados - El Nortero",
@@ -5629,17 +5640,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-03T11:52:41+00:00"
-    },
-    {
-      "titulo": "Patricio Maturana, condenado por cegar a senadora Campillai, abandona la cárcel luego de acceder a libertad condicional",
-      "link": "https://www.lanacion.cl/patricio-maturana-condenado-por-cegar-a-senadora-campillai-abandona-la-carcel-luego-de-acceder-a-libertad-condicional/",
-      "fuente": "La Nación",
-      "region": "Nacional",
-      "resumen": "Patricio Maturana, excapitán de Carabineros condenado por cegar a la senadora Fabiola Campillai, abandonó la noche de este miércoles la cárcel de Molina, en la Región del Maule, para cumplir el resto de su pena en libertad condicional.&#160; Al momento de salir del recinto penal, donde fue esperado por familiares, declaró que “este es un [&#8230;]\nThe post Patricio Maturana, condenado por cegar a ",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-03T11:52:00+00:00"
     }
   ]
 }
