@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T15:31:40.143776+00:00",
+  "actualizado": "2026-12-07T15:46:40.895788+00:00",
   "total": 500,
   "items": [
     {
@@ -738,6 +738,17 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-06T17:50:52+00:00"
+    },
+    {
+      "titulo": "Encuesta Criteria: la aprobación de Kast cae al 22% y la desaprobación aumenta hasta el 70% - Crónica Digital",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdTUxQ1VkTHpnMEh4TlF3REJiQzVRSDNqakZGSjl4eXhUVGhvRTl1eG05YmEzOEZiMmRZeGVWX2JkTEg3ODkxeVNIOGhZOVpoZ1ZiZjExb0FhMkJmdXdtRG94VTNZbUM4WjZTUFBSamtsMktIdzdJM2E0VXVLaU9LY3U1ejlfNllTd1JKMTNqbmRFNTc0WFg5eWEwcmR4ZVB6YTN1R0dIbnF1dzFCOGc?oc=5",
+      "fuente": "Crónica Digital (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Encuesta Criteria: la aprobación de Kast cae al 22% y la desaprobación aumenta hasta el 70%&nbsp;&nbsp;Crónica Digital",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-06T17:41:00+00:00"
     },
     {
       "titulo": "“Será Presidente el 2030”: la apuesta de Pamela Jiles por el futuro de Franco Parisi - Teletrece",
@@ -5624,19 +5635,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-03T13:45:12+00:00"
-    },
-    {
-      "titulo": "Tohá: Nadie que se dedique seriamente a seguridad considera que los proyectos de Kast aportan",
-      "link": "https://www.cooperativa.cl/noticias/pais/politica/toha-nadie-que-se-dedique-seriamente-a-seguridad-considera-que-los/2026-12-03/104435.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "La exministra del Interior Carolina Tohá cuestionó la agenda de seguridad impulsada por el Presidente José Antonio Kast y sostuvo que sus proyectos no contribuyen a mejorar realmente la situación.\nA través de su cuenta de X, la exsecretaria de Estado afirmó que el problema del Mandatario no es el senador Vlado Mirosevic como presidente de la Comisión de Constitución, sino el hecho de que \"nadie qu",
-      "categorias": [
-        "Presidente",
-        "Senadores",
-        "Diputados"
-      ],
-      "fecha": "2026-12-03T13:44:35+00:00"
     }
   ]
 }
