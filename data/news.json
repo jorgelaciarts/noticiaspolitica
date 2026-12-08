@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-08T12:31:30.164531+00:00",
+  "actualizado": "2026-12-08T12:46:32.078739+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Guillermo Rolando sería el elegido por el Presidente Kast para reemplazar a Iván Poduje en el Minvu - Universidad de Chile",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYkVLb0d2N0Z4aTM3aG5LUENqOEppT1ROOHdoeHQ4aGpyWEtXdHpOOTFCS25pYVYwNnA5TGVXbDJhNGJNcEx3aE1UVHUzRmRJWjAwTUtqR2cwcXlWSGZpSlZLcFlLVm04RVRUZk9tUlNmYXZCaG10V1JDNXNmSHBBNXh6cGhyUmxpdE9oc2ZlZ1p2YmV5S05hNjFmb240UjhyV2FjSFg5OVpmX0xYSkJYYTQ3NmVyTWZaNUxZdFRrUFdfQkdaQ3JybmoyQ1J3TF84?oc=5",
+      "fuente": "Radio Universidad de Chile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Guillermo Rolando sería el elegido por el Presidente Kast para reemplazar a Iván Poduje en el Minvu&nbsp;&nbsp;Universidad de Chile",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-08T12:26:46+00:00"
+    },
     {
       "titulo": "Ecuador: Nuevo caso de narcotráfico está vinculado a empresa de exportación de familia de Daniel Noboa",
       "link": "https://www.elciudadano.com/portada/ecuador-nuevo-caso-de-narcotrafico-esta-vinculado-a-empresa-de-exportacion-de-familia-de-daniel-noboa/12/08/",
@@ -5606,17 +5617,6 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-03T20:44:58+00:00"
-    },
-    {
-      "titulo": "CONAF habilita plataforma para conocer las comunas con mayor riesgo de incendios forestales",
-      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/conaf-habilita-plataforma-para-conocer-las-comunas-con-mayor-riesgo-de/2026-12-03/174318.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "La Corporación Nacional Forestal (CONAF) habilitó el nuevo Visor Comunal, una plataforma pública que permite identificar las zonas con mayor riesgo de incendios forestales, revisar registros de temporadas anteriores y conocer las medidas de prevención de cada comuna.\nActualmente, 300 de las 345 comunas del país cuentan con sus planes preventivos publicados, con cobertura completa en diez regiones.",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-03T20:43:18+00:00"
     }
   ]
 }
