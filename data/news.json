@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-08T13:31:30.851459+00:00",
+  "actualizado": "2026-12-08T13:46:33.184521+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Escuela Bernardino Muñoz de El Carmen estrena sala neurosensorial",
+      "link": "https://ladiscusion.cl/escuela-bernardino-munoz-de-el-carmen-estrena-sala-neurosensorial/",
+      "fuente": "La Discusión (Chillán)",
+      "region": "Ñuble",
+      "resumen": "La Escuela Bernardino Muñoz del sector Trehualemu, en la comuna de El Carmen, inauguró oficialmente su nueva Sala Neurosensorial, un espacio especialmente acondicionado para favorecer el bienestar, la contención emocional, la autorregulación y el aprendizaje de sus estudiantes. El alcalde Renán Cabezas destacó que la habilitación de esta sala responde a la prioridad de fortalecer [&#8230;]",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-08T13:38:00+00:00"
+    },
+    {
+      "titulo": "Empleo, INDH, hormonización y Poduje: Los temas que marcaron la extensa reunión entre Kast y Kaiser en La Moneda - Emol",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1l2dTVqS1pTQXIyMk5TS1pWbHY2R0JWVURvc2Z2V3lPTXVURVJIUzl3NGV2RXdFSnFDX3U0Njh5al96ZV9fOGFkSXFTV0pkUklEUkdOeUVKN2FKRURZVnVvc2d2Mnh5YjRac2tibWpINUU3eV9KamprQXc0Nk1jUTRRV05lNF9IMUJ4aDYyXzFhNFB5NlZFemJsZDk?oc=5",
+      "fuente": "El Mercurio (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Empleo, INDH, hormonización y Poduje: Los temas que marcaron la extensa reunión entre Kast y Kaiser en La Moneda&nbsp;&nbsp;Emol",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-08T13:34:54+00:00"
+    },
     {
       "titulo": "Mejoran sectores rurales de Bulnes con nuevas áreas verdes y luminarias solares",
       "link": "https://ladiscusion.cl/mejoran-sectores-rurales-de-bulnes-con-nuevas-areas-verdes-y-luminarias-solares/",
@@ -1143,6 +1165,17 @@
         "Senadores"
       ],
       "fecha": "2026-12-07T12:11:00+00:00"
+    },
+    {
+      "titulo": "Poduje: primer hombre en salir del gabinete de Kast y autoridad número 62 en dejar el cargo - El Observatodo",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcVFNblh1aXB2c0FmanJiSjhXRVFaTG1SSWRQbVdENTN2cm1oeFdrUmhySFFOSUwwWXNDeDJYX2dNWFpxNGRFa0k0Nmt5WnZ5TkVVWDNLTTdHTVAxQUtTclZrY19iTlJvS21oV1Y2aWZhZGV5eHFlakd3Q1hCSjNBeTRkZjdnazh4cTRXVlBlNWtkTnhyNURQb0NTRkdnR0V3a3BuaE9Ka3FNZld2V04wZHhJZnltZnhpaGQ0RGVYZHd0TUNpbFZsVw?oc=5",
+      "fuente": "El Observatodo (La Serena, vía Google News)",
+      "region": "Coquimbo",
+      "resumen": "Poduje: primer hombre en salir del gabinete de Kast y autoridad número 62 en dejar el cargo&nbsp;&nbsp;El Observatodo",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-07T11:50:08+00:00"
     },
     {
       "titulo": "Más presión para el Gobierno de Kast: IPC sube 0,6% en noviembre y la inflación anual llega al 4,8% - El Mostrador",
@@ -5580,42 +5613,6 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-03T21:14:00+00:00"
-    },
-    {
-      "titulo": "José Antonio Kast confirmó que revocará 232 pensiones de gracia por el estallido social desde enero próximo - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcmc2cU81WURnQWo5cVUtNkw1VjdjMEtneHlQcHg0Y0phS2xPNzhOVl9paEVkankxbkFGUnVQZ2Z2aXFNMHpycFZmTlN0NS10aXF0WFY5S3hTNFRtSXQtM2hzTzQzWUI0NlVaMmhESU9fN05qUVZCSlVxQjdjdFFCUTZZbkZaWllPNUFSQWF0WHJaRlRLVWFCME1ZMlhVUnphOWtlOTdxVmdsSzNYUGpqa2JodU04SGozSlJwcmF2WmZXcDFxMEJSTkRqOEN2dzFlUjlJZV9BWWVqWGN5aUZmSGxPYzJZZFhHcm9fRzBFMGhVNUdwNjEyTzFB0gGUAkFVX3lxTE1SeEIwMEFFSnRkcTlneWxsaTJKLUlQZjAzc294emRCb19kZklLYkp4Z0JTcmNqWVlybll1aDZZenZMejhsdVhuSEtVWXYtTmFlOEVTc2RVa3IwSlBaM1ZYcm54dHcxdzExWURPRXVRMWRZT1ZqMk41THhQTU1neDN4VUlHdGhjY2h0SXZ5Zm9NdDNwam93b3NJdFBYQUlyYUo2Wl9PbVJNcWctcjFTdFBaWkJ5emJQTUlrSzFFX1FORnVZdkZab0tlNGlnZGRpZnRmV3pId3NoSW1IVFNaV0FXNFp3ZW0zVFo5c1FFel9fMUU4WGZIMWZSWVNVVE9xd3lFNmFGck96c3AxaC1odG1wSElTVA?oc=5",
-      "fuente": "Infobae - América/Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "José Antonio Kast confirmó que revocará 232 pensiones de gracia por el estallido social desde enero próximo&nbsp;&nbsp;Infobae",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-03T21:08:00+00:00"
-    },
-    {
-      "titulo": "Diputado Nahuelquín renuncia a bancada del PDG y acusa falta de respaldo tras denuncia: “No pido defensa incondicional, sino un trato justo” - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNy1yZnp1ZE40ZTVhTkdBTUdHeGl2c3lmRWhER3dYMDFHc21KdEhXQmJ6NzIwOWNHN3FJbl9PUGR3NkNXSjZWeHpqelZMRTBfNmg3NnROLVBsUlNFcDF2Wnd1WnJDV0wtc0l3QVI5S3JQMWVfNXFSV29BbVJ3ZHBHWWxGQzhaYUR2Ymp1b2xCMTQ4SndkbXpWaEtTN0JwVGRZaGlFeElxTHNKQQ?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Diputado Nahuelquín renuncia a bancada del PDG y acusa falta de respaldo tras denuncia: “No pido defensa incondicional, sino un trato justo”&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-03T21:03:01+00:00"
-    },
-    {
-      "titulo": "Parisi lamentó rechazo de AC contra Rabat y dijo que PDG votará en bloque la próxima vez",
-      "link": "https://www.cooperativa.cl/noticias/pais/politica/pdg/parisi-lamento-rechazo-de-ac-contra-rabat-y-dijo-que-pdg-votara-en/2026-12-03/180253.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "El líder del Partido de la Gente, Franco Parisi, aseguró que Chile perdió al rechazar la acusación constitucional contra el ministro Fernando Rabat y adelantó que la colectividad votará en bloque cualquier otro posible libelo similar, dejando atrás la libertad de acción.\nTras reunirse este jueves con los parlamentarios del partido, el excandidato presidencial sostuvo que \"la bancada está más unida",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-03T21:02:53+00:00"
     }
   ]
 }
