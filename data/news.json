@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T04:31:17.959631+00:00",
+  "actualizado": "2026-12-08T04:46:25.299395+00:00",
   "total": 500,
   "items": [
     {
@@ -1770,6 +1770,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-06T15:28:24+00:00"
+    },
+    {
+      "titulo": "Desaprobación de Kast alcanza el 70% y su aprobación cae al 22%, según Criteria - Diario Tiempo21",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT1R1RlR3dERkdUpGQ3BvdTltb3BqSGV0TEJTeXB3cGhVWm8xOEdWRE9fSXA1RzdlSGxXRWF3TDJZbUIxT3NOcG5zaWtGZ2dDS3liWG9rVW5UQTNQaTNMeU56bXRGcGdoUkF3TmFfN1RMMzdRZDZQdllXbnVXejRYTThQekFad05tZEp0RFRoVEVLdWFGbHNrMlpvLVA4THNGaVJr?oc=5",
+      "fuente": "Tiempo21 (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Desaprobación de Kast alcanza el 70% y su aprobación cae al 22%, según Criteria&nbsp;&nbsp;Diario Tiempo21",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-06T15:20:52+00:00"
     },
     {
       "titulo": "Nueva caída para el Gobierno: siete de cada diez desaprueban la gestión de Kast, según Criteria - El Observatodo",
@@ -5606,17 +5617,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-03T19:37:55+00:00"
-    },
-    {
-      "titulo": "Tras diferencias por caso Rabat: PDG acuerda votar en bloque próximas acusaciones constitucionales - Emol",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUmZjUTFCTGt4V1JSeVREcVpzVUc3eEk0QnVnU2Fld0VPWGFFUXRwSmZOZFQ1U2JfbnRUYzhPbHVZRi1iZm5PaGtmcjBVcG1oSmFsS0hjUHQzMWRuT05LOV9IWmtyQzREQjlWVENwN0NPTUM4LWswc1J6bGFQTk5yUlNzVWRXcGlqLXgyNlVsNA?oc=5",
-      "fuente": "El Mercurio (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Tras diferencias por caso Rabat: PDG acuerda votar en bloque próximas acusaciones constitucionales&nbsp;&nbsp;Emol",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-03T19:35:05+00:00"
     }
   ]
 }
