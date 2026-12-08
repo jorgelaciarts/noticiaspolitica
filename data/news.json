@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T19:31:34.500120+00:00",
+  "actualizado": "2026-12-08T19:46:25.613333+00:00",
   "total": 500,
   "items": [
     {
@@ -24,6 +24,18 @@
         "Diputados"
       ],
       "fecha": "2026-12-08T19:12:02+00:00"
+    },
+    {
+      "titulo": "Tohá lamentó incendio de casona tomada en Meiggs que intentó salvar cuando fue alcaldesa",
+      "link": "https://www.cooperativa.cl/noticias/pais/ciudades/santiago/toha-lamento-incendio-de-casona-tomada-en-meiggs-que-intento-salvar/2026-12-08/160351.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "La exalcaldesa de Santiago Carolina Tohá (2012-2016) lamentó la destrucción de una casona ubicada en el barrio Meiggs por un voraz incendio, que intentó salvar cuando lideró el municipio con un proyecto de más de mil millones de pesos.\nEl inmueble, ubicado en la intersección de Claudio Gay y Abate Molina, data de 1913 y actualmente se encontraba tomado. La emergencia movilizó a 19 compañías de Bom",
+      "categorias": [
+        "Diputados",
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-08T19:03:51+00:00"
     },
     {
       "titulo": "Slayer en Chile: alcalde pide extender el Metro o que el show termine antes - ADN Radio",
@@ -5607,17 +5619,6 @@
         "Senadores"
       ],
       "fecha": "2026-12-03T23:07:23+00:00"
-    },
-    {
-      "titulo": "Presidente Kast responde a críticas por promesas de campaña: “Nada peor que prometer algo que no se va a cumplir” - ADN Radio",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcWthR3hWbWZwaWNLZHgzTkFVT1o1SzJwSXNrVlZKS0pYZkFCTndWeDJPV3hDdzFla2ZrYU11TVFmVVVkUHA4MXZtdmU2VzBndjZFejNXVnNqNzNhRloyYjQ3anpzY2NfMlNvZ3l2UjFhU0NabjZHbW1TeERwemVRWENUN1VfcXFEMk1YNlFrY2N1QlBtMGp1ZUh1NHRqbElZSFhOSWowMklkbk0yRXFSNVhmNmhpMU1DTENtb09VYmhqNC1WRFpqS0FFV3I0MUEwMURiZkR2clpWU3F6QlUwcVVnb3drZnF10gH8AUFVX3lxTE12ZjhEc0xmMHpBRXFuTVJXal9BQ1lYOVNKSTRLY2o5Vmc5T2JNR18zMTNnMkhaN2NBR2h2bTRBOFlidVllbExLTmhKT2hjcDh5X1pUT3R0TXpGakRGd0NUTzUwcXFtWU96dk4tM3FKbXNYQ05zYkVoNFJHeERGMW13UFMteldzRU93eC16UWMxZmRuc1FET0ZVWHQwYy1zcWNXTjVxWjNuTVBPSFZHcnhudDEtOEYwTlNsUGNVLVpOOW82Ym5iR2VneURxWm5NLUJwTUw3OXd6c1dUM1lpVEMxNnFFZ3YwVlZQVUFDOUxUR1c0LVhlLWtmVVZ6eg?oc=5",
-      "fuente": "ADN Radio (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Presidente Kast responde a críticas por promesas de campaña: “Nada peor que prometer algo que no se va a cumplir”&nbsp;&nbsp;ADN Radio",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-03T22:49:20+00:00"
     }
   ]
 }
