@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T01:16:35.004999+00:00",
+  "actualizado": "2026-12-08T01:31:30.282947+00:00",
   "total": 500,
   "items": [
     {
@@ -67,6 +67,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-07T23:46:25+00:00"
+    },
+    {
+      "titulo": "Investigan presunta vulneración a menor en residencia de Calama",
+      "link": "https://www.cooperativa.cl/noticias/pais/region-de-antofagasta/investigan-presunta-vulneracion-a-menor-en-residencia-de-calama/2026-12-07/203922.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El Ministerio Público abrió una investigación tras una denuncia por presunta vulneración de derechos en una residencia de acogida de Calama, la que se originó a raíz de un video difundido en redes sociales, relacionado con un niño de cinco años que presentaba un episodio de desregulación asociado al espectro autista.\nAutoridades acudieron este lunes al lugar, donde verificaron que el menor estaba ",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-07T23:39:22+00:00"
     },
     {
       "titulo": "Salida de Poduje enciende las alertas en Ñuble por la continuidad de la reconstrucción",
@@ -5608,18 +5619,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-03T19:15:33+00:00"
-    },
-    {
-      "titulo": "Oposición tiene en la mira a Kast: Diputados reúnen 62 firmas para comisión que indague cuánto sabía el mandatario de rebajas de penas a pedófilos y pederastas",
-      "link": "https://cambio21.cl/videos-y-galerias/oposicion-tiene-en-la-mira-a-kast-diputados-reunen-62-firmas-para-comision-que-indague-cuanto-sabia-el-mandatario-de-rebajas-de-penas-a-pedofilos-y-pederastas-6b11bd13e829986757620023",
-      "fuente": "Cambio21",
-      "region": "Nacional",
-      "resumen": "",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-03T19:11:05+00:00"
     }
   ]
 }
