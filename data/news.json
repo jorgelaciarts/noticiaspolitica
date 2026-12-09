@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T21:01:29.631798+00:00",
+  "actualizado": "2026-12-09T21:16:33.538196+00:00",
   "total": 500,
   "items": [
     {
@@ -93,6 +93,17 @@
       "fecha": "2026-12-09T20:26:40+00:00"
     },
     {
+      "titulo": "Con música de Myriam Hernández, Franco Parisi salió al rescate de Iván Poduje",
+      "link": "https://www.cooperativa.cl/noticias/pais/politica/pdg/con-musica-de-myriam-hernandez-franco-parisi-salio-al-rescate-de-ivan/2026-12-09/171914.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-09T20:19:14+00:00"
+    },
+    {
       "titulo": "Vallejo advierte que el problema \"de fondo\" de la Segegob son \"las decisiones políticas erradas\" de Kast y Quiroz - Teletrece",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMm1NQlNxcU1OZ1VZM25fU2cwbFVlNUE5bzdXcGlKV1NvUGN1V3R1cjRrWkhIUDRCUHphZFl0Z0M4ZzBrRklkWHcxM01odU1meW91dWNteUZSdzZMRGdNd1VFWTFPeVBjUnV2b3IyQzNuTGQzdzNIWXk5cTZxZ3o5TGhVanllb21uTzlCd0dTeFBhcjZ0eHpQZnBMQ0ZNcURFQkhnQnBKQjIwbWxscmdhOHl1RGV6TVR2RS12WmJkTlQ?oc=5",
       "fuente": "T13 (vía Google News)",
@@ -126,6 +137,17 @@
       "fecha": "2026-12-09T19:59:13+00:00"
     },
     {
+      "titulo": "Sigue el cruce entre Mirosevic y Kast por agenda de seguridad: \"Fue él quien le mintió al país, no yo\" - BioBioChile",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMnYzQ1EyMTR4enpvRTg2R1huNEU5bWVSME0xWXpGSUpXaWYtSFZHWU95OGpjNTVwSG9JNXBRS0MzTVFwdm80enZXejdLN2VXd1QzZFkteVcxSXF0SzM2VndfaWVfYTg3LTZDeGlCZWNWWDA5dUdVaWJZd2hvektyMEZHQ3FtTElCdnU3TmRnTUhocHdEbUNKemt1RThQTGkyM1U4UWNDY1JNQUNHRWd4QkZWVHptUGUzS1RxVjRwR0kyUWwycHZFUElmU0Y1SXFJU3JNTnl2ZGZHWHR1Z3NubkpGU2ZzbnA2ZlZ3RHZac05XTjRrUWhwZ3ZR?oc=5",
+      "fuente": "BioBioChile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Sigue el cruce entre Mirosevic y Kast por agenda de seguridad: \"Fue él quien le mintió al país, no yo\"&nbsp;&nbsp;BioBioChile",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-09T19:55:22+00:00"
+    },
+    {
       "titulo": "Asesinan a tiros a alcalde brasileño que enfrentaba un juicio político",
       "link": "https://www.lanacion.cl/asesinan-a-tiros-a-alcalde-brasileno-que-enfrentaba-un-juicio-politico/",
       "fuente": "La Nación",
@@ -135,6 +157,17 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-09T19:37:50+00:00"
+    },
+    {
+      "titulo": "Servel Antofagasta apoyó una nueva elección estudiantil en la región - Servicio Electoral de Chile",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTWRIUXBLQW5WOTBRQmFVYnA1TExIQVJZNkJtNWxBOXhIWFNfODFhd1NHVDdDQi1OVkZkckRJLXJmMzZzQ1BMNjNpcExnUHc0RjdEVGQ4S1FhS2lNUmplNVpRemRRVDk5YW50dExrYkdyd0lRSmcwcDQtWEhySk5Gel9CWktYOTNqaDFFQkc5RDdZUlFkbHBTOFppd21iajRJVWFfVGhDejNIOG8?oc=5",
+      "fuente": "Servicio Electoral (Servel, vía Google News)",
+      "region": "Nacional",
+      "resumen": "Servel Antofagasta apoyó una nueva elección estudiantil en la región&nbsp;&nbsp;Servicio Electoral de Chile",
+      "categorias": [
+        "Servicio Electoral"
+      ],
+      "fecha": "2026-12-09T19:34:25+00:00"
     },
     {
       "titulo": "Kast llama a inscribirse para exención de contribuciones a adultos mayores",
@@ -5595,40 +5628,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-04T22:58:43+00:00"
-    },
-    {
-      "titulo": "No va más: Presidente Kast removió al ministro Iván Poduje",
-      "link": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/no-va-mas-presidente-kast-removio-al-ministro-ivan-poduje/2026-12-04/195427.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "El Presidente José Antonio Kast resolvió remover de su cargo este viernes al ministro de Vivienda y Urbanismo, Iván Poduje, luego de la controversia que protagonizó con la Dirección de Presupuestos (Dipres) y que abrió un nuevo flanco político para el Gobierno.\nLa decisión se produjo después de una reunión entre el Mandatario y el secretario de Estado en el Palacio de La Moneda, la cual se extendi",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-04T22:54:27+00:00"
-    },
-    {
-      "titulo": "Kast remueve a Poduje del Ministerio de Vivienda tras sus críticas al director de Presupuestos - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdEtmakpYNUUzdi12ZldXTUNjMzhKblpHbjZUel9rWkZlWWtsVDhmby1OeEZLV2xPTHI3bHprQWNOOGV5WTdfeTNrSUdwdnBPYU00QzZyXzk0S0tjTGRVZmV0VjVuZ2MzcE9maWJGSGVBU1RReE9VbmxJMldIelB2LTNxTjhIRWo5dGUxYkYtNmZOeFg1SU5WZkFnOGduTFlnYkl1dVNmSTVJNThYN2NIWTh0OHNpdGhUeURDUEVqRXNxbWVqLWRhbjdEYkhKbThVeGpaS9IB9gFBVV95cUxNb0ZhQ2tSeUJGS0ZYd2tTZUs5YUxNR1B4Vk1oV2xDbGg1VDdDeTlpZzNLeERDQlJLelN2TkVOWnJPWWw1bVVDc3dEYnM0a1J2V3licTl6WW13QTFfME9sR2M2QU1CR0tSRGEzNjVaVnlCUUJDdnk4SzFrM0JteHVtOVQ2R1B4ZXcyV0I2Q0g4UmNfWFlrMUQ2Ry1aTlB3aWJlOGNfbkZKN0FEVHVZeklUOGtaVTFNcEw0NXBIUVBTdU4xMTVwQ2RTb3lpcFAzNEFEaDhZdlF2TlZuS3RXZHY5TWlaRUY2aVRSTm5ydHFyekVYanQtdEE?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Kast remueve a Poduje del Ministerio de Vivienda tras sus críticas al director de Presupuestos&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-04T22:52:32+00:00"
-    },
-    {
-      "titulo": "Term browse - Resultados de elecciones - Archivo Histórico Servel",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR0UyQUJmbUhvYXZMNWUwSWplREpSR1pkRVRKTG1CNEp0UV93ZXpZMzJBS1Z6MTVZbWxPcU9kMm4wSXo5RWtZUUhDRWFHaFBKZEt5bzIydmJhaU0zaElTNE9iN2FNelZUak4yZVVfTTEtUHZSQzhuLXlzZ2Y0NnNCaWw1dDh1em9PM0ttZ3pfUVpUMk5FQjNhUjVlZVlyZ0V4c2VvWUc0eVBDMG1BUDZB?oc=5",
-      "fuente": "Servicio Electoral (Servel, vía Google News)",
-      "region": "Nacional",
-      "resumen": "Term browse - Resultados de elecciones&nbsp;&nbsp;Archivo Histórico Servel",
-      "categorias": [
-        "Servicio Electoral"
-      ],
-      "fecha": "2026-12-04T22:51:17+00:00"
     }
   ]
 }
