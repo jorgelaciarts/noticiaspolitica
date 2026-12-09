@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-09T18:16:30.100112+00:00",
+  "actualizado": "2026-12-09T18:31:34.450376+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "San Carlos aprueba presupuesto municipal 2027 con énfasis en salud y desarrollo comunitario",
+      "link": "https://ladiscusion.cl/san-carlos-aprueba-presupuesto-municipal-2027-con-enfasis-en-salud-y-desarrollo-comunitario/",
+      "fuente": "La Discusión (Chillán)",
+      "region": "Ñuble",
+      "resumen": "El Concejo Municipal de San Carlos aprobó la propuesta de Presupuesto Municipal para el año 2027, que contempla recursos por $24.519.616.814, cifra superior a los $23.962.521.769 considerados para el ejercicio presupuestario 2026. La nueva planificación financiera representa un incremento de $557.095.045, equivalente a un crecimiento del 2,3%, y establece como principales prioridades el fortalecim",
+      "categorias": [
+        "Concejales"
+      ],
+      "fecha": "2026-12-09T18:19:04+00:00"
+    },
     {
       "titulo": "Kast llama a «quienes puedan» a seguir pagando contribuciones: «Espero que ninguno deje de pagar»",
       "link": "https://www.elciudadano.com/actualidad/kast-llama-a-quienes-puedan-a-seguir-pagando-contribuciones-espero-que-ninguno-deje-de-pagar/12/09/",
@@ -24,6 +35,17 @@
         "Senadores"
       ],
       "fecha": "2026-12-09T18:03:33+00:00"
+    },
+    {
+      "titulo": "Valenzuela desplazado: Lobby de partidos con Kast por Arenas - Ex-ante",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IUzlGWklpUzBTeE1MTG1TN05kMzR3cGNOSjAwbFhlZ0JhbkVCOFNsY011eFdMd1VpX1ZyNkNYdUFsOHhDQlJvRDRmZWdaVjdZZjJ4TzhMSjFXZVFKM0dEcUJfdWNraEFIa0c0a3p2VXdyYnBhelE?oc=5",
+      "fuente": "Ex-Ante (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Valenzuela desplazado: Lobby de partidos con Kast por Arenas&nbsp;&nbsp;Ex-ante",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-09T18:02:30+00:00"
     },
     {
       "titulo": "“Por supuesto que está plenamente vigente”: ministro Arenas señala que Kast no ha descartado promesa de fusionar ministerios - Diario Financiero",
@@ -5605,28 +5627,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-04T18:56:57+00:00"
-    },
-    {
-      "titulo": "Gobierno responde a llamado de la UDI y PNL a defender la soberanía ante Argentina - Teletrece",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVHhMd0xkb2NrbldJTTdTeTRETU8zTWpob1pIbTNra1RFamlqTnRHUkhpd2ZPWFFjcUxNUzA1RUJCRjkxX05mWnZXZWswMHlqTGNHd2ttSThERHBvU0hWdUh0UHVSdGtnVVdsRFl3SWtQWkV5QWlmdnVFRWFJUmV1WUJRbGtpWkJJSUNlQ0JSQnpJNVRiMjRyTVdPd2pMWEZGMU5SUFMyRmVUalBXU3NUNlNJbFRUWUtqYmc?oc=5",
-      "fuente": "T13 (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Gobierno responde a llamado de la UDI y PNL a defender la soberanía ante Argentina&nbsp;&nbsp;Teletrece",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-04T18:55:07+00:00"
-    },
-    {
-      "titulo": "EN VIVO: Presidente Kast encabeza ceremonia de entrega del Premio Nacional del Deporte 2025 - Emol TV",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeU5yamlIZHBoNHFEajBXUy1ENF9XbUV0akpQbUwzQk9rSGl2cVZ2N1NDcVZrZ0xZOE54WExXM0Fvc3lrcThmTnBmbmtVeHc3ajJXem15ckdBU0xwNzRYTTd5b0VzTWMwSDdvcDdWOWRtM1Rsd2xVbG1aYVZMaEp2Wng2TlNvVnk3dGJOYjJLdkJ3dXlSeC1qeEEyaXVveW9wajE3c0E3a2hIWXgzbUdrbElUYlg0WEZFdFRPSXZ5NlduOW5OT2laWjRzbDZxZnRt?oc=5",
-      "fuente": "Emol - Nacional (vía Google News)",
-      "region": "Nacional",
-      "resumen": "EN VIVO: Presidente Kast encabeza ceremonia de entrega del Premio Nacional del Deporte 2025&nbsp;&nbsp;Emol TV",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-04T18:48:21+00:00"
     }
   ]
 }
