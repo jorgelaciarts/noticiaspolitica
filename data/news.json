@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-10T13:02:12.378982+00:00",
+  "actualizado": "2026-12-10T13:16:25.592943+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Daniel Manouchehri propone nuevo pacto social y cuestiona el rumbo de la izquierda tras derrota electoral - El Desconcierto",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZEQ3X3lrNEJ0MDc4Tkc2cmwtOW1TV2hOUWhDa2JhLW5ZLW9BdHNwQ05yUVNzX01MUnBQREZ0MzZvRjgtd19qRUc3eWk5Tkt0VVhIOFFYaTZkb3ljQTlhQW5oOVJkWmpuaHkwN1hlU3BNNUNpV2UxQmE4TV9WakdxTW9sUlpHNEl1d0Z5LVFIUko5MTJDbXBqTkJRRTNtaEpGOGx0bXd1aEFUOTZRdVMySUYwRE1hOWJNUUpicWRFNExENkotRlI4OXdxam1pY3I1SnN1eGxqMG9xcEk?oc=5",
+      "fuente": "El Desconcierto (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Daniel Manouchehri propone nuevo pacto social y cuestiona el rumbo de la izquierda tras derrota electoral&nbsp;&nbsp;El Desconcierto",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-10T12:58:00+00:00"
+    },
     {
       "titulo": "Alcalde Iglesias (ind.-UDI) exige la salida de Quiroz de Hacienda: “Daña profundamente al Gobierno y su credibilidad”",
       "link": "https://www.theclinic.cl/2026/12/10/alcalde-iglesias-ind-udi-exige-la-salida-de-quiroz-de-hacienda-dana-profundamente-al-gobierno-y-su-credibilidad/",
@@ -13,6 +24,17 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-10T12:37:34+00:00"
+    },
+    {
+      "titulo": "Juana Nazal se cae del nuevo gabinete de Kast: no asumirá como subsecretaria de Vivienda - La Tercera",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS0VQSV81Z05uYWdoTWRGZUlKTzMwQTNfeU9lcGxtaWZTb2FOVnltX1ExUmItQzRxeWpyZjhxTDlCWGtibnZ6YmQzall5S1ZDcUI4V3BUZlQzSnBILUZES1NPZ0gtemxfM1BPNzk5ekY0bEs1WHBtNVI1X3dFQzNEYWRWSWdibE5Xa0Zxem9uazVmcUFzQ1pZeEFWWTctT3ZkMF9FUURTV05MNEpVZjdoSzUwSE9Ienpoc0xvS1J3UXluZUFTR1V6bFN1MA?oc=5",
+      "fuente": "La Tercera (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Juana Nazal se cae del nuevo gabinete de Kast: no asumirá como subsecretaria de Vivienda&nbsp;&nbsp;La Tercera",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-10T12:22:46+00:00"
     },
     {
       "titulo": "Juana Nazal se cae del nuevo gabinete de Kast: no asumirá como subsecretaria de Vivienda - La Tercera",
@@ -5609,30 +5631,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-05T11:17:14+00:00"
-    },
-    {
-      "titulo": "Desde el convenio de 7.500 viviendas hasta el caso Serviu,  las dudas que deja la salida del ministro Poduje a nivel local",
-      "link": "https://laprensaaustral.cl/2026/12/05/desde-el-convenio-de-7-500-viviendas-hasta-el-caso-serviu-las-dudas-que-deja-la-salida-del-ministro-poduje-a-nivel-local/",
-      "fuente": "La Prensa Austral (Punta Arenas)",
-      "region": "Magallanes",
-      "resumen": "Este viernes, el Presidente José Antonio Kast perdió la paciencia con Iván Poduje y le exigió la renuncia a uno de los rostros de su administración con mayor aprobación y presencia territorial. Las críticas esgrimidas contra el director de la Dirección de Presupuestos, José Pablo Gómez, fueron la gota que rebasó el vaso en una...",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-05T11:13:22+00:00"
-    },
-    {
-      "titulo": "Columna de Danilo Herrera: Habitar el cargo",
-      "link": "https://www.theclinic.cl/2026/12/05/columna-de-danilo-herrera-habitar-el-cargo/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "El emplazamiento público del Presidente Kast al senador Vlado Mirosevic por la supuesta demora en la tramitación de proyectos de seguridad abrió un nuevo flanco político para La Moneda. Danilo Herrera revisa la cronología legislativa, cuestiona la estrategia comunicacional del Gobierno y advierte sobre las dificultades de gobernar un Congreso donde los acuerdos son indispensables. \"Las agendas leg",
-      "categorias": [
-        "Presidente",
-        "Senadores"
-      ],
-      "fecha": "2026-12-05T11:06:00+00:00"
     }
   ]
 }
