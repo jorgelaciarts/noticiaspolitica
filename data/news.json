@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-10T15:31:42.428829+00:00",
+  "actualizado": "2026-12-10T15:46:56.282380+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Senado sesionará en Cancillería por ingresos irregulares de militares en Campos de Hielo Sur",
+      "link": "https://www.cooperativa.cl/noticias/pais/politica/senado/senado-sesionara-en-cancilleria-por-ingresos-irregulares-de-militares-en/2026-12-10/123011.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El Senado realizará una sesión especial en la Cancillería para analizar los acontecimientos ocurridos en Campos de Hielo Sur, tras registrarse ingresos no autorizados a territorio chileno tanto de efectivos militares extranjeros como de operadores turísticos.\nEn detalle, la instancia revisará la entrada a suelo nacional de soldados argentinos e italianos durante el desarrollo de ejercicios militar",
+      "categorias": [
+        "Partidos políticos",
+        "Senadores"
+      ],
+      "fecha": "2026-12-10T15:30:11+00:00"
+    },
     {
       "titulo": "“Le agradecemos por habernos salvado”: Los homenajes a Pinochet al interior de la derecha a 20 años de su muerte",
       "link": "https://www.theclinic.cl/2026/12/10/le-agradecemos-por-habernos-salvado-los-homenajes-a-pinochet-al-interior-de-la-derecha-a-20-anos-de-su-muerte/",
@@ -12,6 +24,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-10T15:26:39+00:00"
+    },
+    {
+      "titulo": "\"Mi hijo también importaba\": Madre de joven asesinado en robo en Providencia envió carta al Presidente Kast a dos años del crimen - Teletrece",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcDVJTkJYQmdrVW1rbU5iR0FCOVVVMXJTYkZtUE9vRVJDU1I4Z25SRE1hb1I5ZUIwajhvUEVlMExqSkdyY3ZkVlVDOHFGSFM0TW95aHFLeDNnR2RCeG9EU2FHeUIzVzF5SmJlSTZGYWhZbTRnOWM5bVd3YWlPbUo4emJQVXdLODNGblI4a2wyQnd6RWpwYjdUelBId3F5d0NLb0pVQ0RoUnluSkhiRVlCcF9wN3lEZ1NQSk5QNmhPcDE?oc=5",
+      "fuente": "T13 (vía Google News)",
+      "region": "Nacional",
+      "resumen": "\"Mi hijo también importaba\": Madre de joven asesinado en robo en Providencia envió carta al Presidente Kast a dos años del crimen&nbsp;&nbsp;Teletrece",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-10T15:20:00+00:00"
     },
     {
       "titulo": "Lo que Chile puede aprender de sus comunas",
@@ -5605,28 +5628,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-05T14:16:19+00:00"
-    },
-    {
-      "titulo": "Despido de Poduje: Matthei barre con Kast y acusa de controlar mediante el miedo y castigar al que no obedece: “Sacan al ministro por criticar y mantienen a quien liberó pedófilos\"",
-      "link": "https://cambio21.cl/pais/despido-de-poduje-matthei-barre-con-kast-y-acusa-de-controlar-mediante-el-miedo-y-castigar-al-que-no-obedece-sacan-al-ministro-por-criticar-y-mantienen-a-quien-libero-pedofilos-6b141ab8454d6e757435c668",
-      "fuente": "Cambio21",
-      "region": "Nacional",
-      "resumen": "",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-05T14:11:18+00:00"
-    },
-    {
-      "titulo": "Franco Parisi el más golpeado tras la salvación del ministro Rabat - www.elnortero.cl",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMW1TS3VXY3loc3Mtc3NHZ1plVGNETUlTOUNnNDNxX0JQMU10NndhMWdxNExWTmNmSFQteEdHWW8ya0tqTDVmNm1xUEh5UVd0OTZ4V2kwZDRnUW5pVnplVzc5eU9MeWxBUy1IZG5kQmliMzY5eHhjYl96SUFnOUJjeGtKQ3lBbloxWWtpVk9jY2Z6UlpKT2VtV1hMMmlYYkhJbDdobWFwNDN2ZnRL?oc=5",
-      "fuente": "El Nortero (Antofagasta, vía Google News)",
-      "region": "Antofagasta",
-      "resumen": "Franco Parisi el más golpeado tras la salvación del ministro Rabat&nbsp;&nbsp;www.elnortero.cl",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-05T14:10:41+00:00"
     }
   ]
 }
