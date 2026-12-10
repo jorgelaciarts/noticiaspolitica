@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T13:46:31.757412+00:00",
+  "actualizado": "2026-12-10T14:01:41.379427+00:00",
   "total": 500,
   "items": [
     {
@@ -215,6 +215,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-10T04:18:16+00:00"
+    },
+    {
+      "titulo": "El Gobierno de Kast y sus circunstancias - El Mostrador",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ3h2SWpsNTgwZlB3bk5vdTJhVkk4RkZ6YzM5NW96TzFyUHhoY3BCVDhsaUpUdVNETXBQcVEwUTVGenl2MnlvS2M0MDlfSGZpMG01QllWOU83UGF2REc1enhNdzRJbEo4R0dpVU51UThLYTFUYzJIVGNsM1VDTjFza0ZzaEEwVWl3dHJncWpXdXA4dmItSXRKU0xTQjhGNEpVZTVNMVJkMlQ?oc=5",
+      "fuente": "El Mostrador (vía Google News)",
+      "region": "Nacional",
+      "resumen": "El Gobierno de Kast y sus circunstancias&nbsp;&nbsp;El Mostrador",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-10T04:06:03+00:00"
     },
     {
       "titulo": "El Gobierno de Kast está dejando el camino fácil para Parisi 2030, afirma Presidenta del PDG - BioBioChile",
@@ -5620,17 +5631,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-05T11:31:16+00:00"
-    },
-    {
-      "titulo": "Carlos Valenzuela, alcalde de Constitución, tras $7.500 millones de Poduje para Parque Fluvial: lo esperamos desde el 27F - El Desconcierto",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRS1iVVE1QjNJWlJ1RW9EMnkwOW9YYzNDQnN2QXFPR1BQbkxpSUVPcXVFRUVVeGdRTWZYTmdoWDVEc2hxbWs5Q1RIc2FMWHMyeFcySThhUV9SbldUQm1NY2xsTjdmQm1wUHBIV1gyaVp5d0RTVndlQ0VYY1FjVzR3RXJFSC1lMFAyMUNkVnNZemhjd3VCT19RUTdfdm9KSm5GNnlrQTRibjRsQVU5QnlScUM4blRTRWdkVTFTU2JqUTJ0dmo3OHVhNnZlNm85aERrdlRYelJB?oc=5",
-      "fuente": "El Desconcierto (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Carlos Valenzuela, alcalde de Constitución, tras $7.500 millones de Poduje para Parque Fluvial: lo esperamos desde el 27F&nbsp;&nbsp;El Desconcierto",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-05T11:30:00+00:00"
     }
   ]
 }
