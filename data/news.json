@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-10T19:46:41.503357+00:00",
+  "actualizado": "2026-12-10T20:01:30.150965+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "La derrota ajena como advertencia propia: el disciplinamiento mediático al Frente Amplio - El Desconcierto",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVTNUY0NmNzhocGdvZjRFU2JndWpvR2dvNnBkSkw4ZDUyQTNuaWZEdVJqLTNTM1ExSzdNbWJWRFVUdHBCTUJhaVN0MjlwbGRfaTZwX1VtenpmMUdLdW1FZjRMTmlwNXA4R0todEt1Y253N2hUNXp1cnM5T3RYWkJ6UVFWVlk2Nlo3bTBpV3NZa1gyOWtLLXlWQnIzX3hkUEQtdlprMVMycFQwbzdsSTdkbzVWOEdwT1U3YUx0NTc1d3IzQTBqWmlWMl9n?oc=5",
+      "fuente": "El Desconcierto (vía Google News)",
+      "region": "Nacional",
+      "resumen": "La derrota ajena como advertencia propia: el disciplinamiento mediático al Frente Amplio&nbsp;&nbsp;El Desconcierto",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-10T19:45:00+00:00"
+    },
     {
       "titulo": "Vocero Arenas: «Mientras Mirosevic sea el presidente de la comisión de Constitución, los inmigrantes ilegales pueden dormir en paz»",
       "link": "https://www.elciudadano.com/actualidad/vocero-arenas-mientras-mirosevic-sea-el-presidente-de-la-comision-de-constitucion-los-inmigrantes-ilegales-pueden-dormir-en-paz/12/10/",
@@ -13,6 +24,17 @@
         "Senadores"
       ],
       "fecha": "2026-12-10T19:43:07+00:00"
+    },
+    {
+      "titulo": "Municipalidad de Antofagasta habilita Ventanilla Única para realizar trámites en línea - Timeline.cl",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTE14SE1vNVk5cGVxdXI3WmpSZ29UbEpaTGxGeEtjWEQ5RVlMRkpzZnk3Q3hDaEl3R21XRjJmc1FhcFBvXzFIRXFORzdVczViaGNxdDZVdk52ei00T3NLeVJqamZCYWd6c3RuY0FfZDJTRXdVTWRGckZZQVNvYXJaOTRrRmpDX29GeGpRTFdtbXh3TGtiRFhGNnk4V3RsVFFGckI1ZEM0anJFaHVwZm1QUg?oc=5",
+      "fuente": "Timeline.cl (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Municipalidad de Antofagasta habilita Ventanilla Única para realizar trámites en línea&nbsp;&nbsp;Timeline.cl",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-10T18:50:18+00:00"
     },
     {
       "titulo": "Vocero Arenas: Con Mirosevic, los inmigrantes ilegales pueden dormir en paz",
@@ -5609,29 +5631,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-05T23:00:00+00:00"
-    },
-    {
-      "titulo": "\"Disciplina por sobre el talento\" y \"nueva ley\" para el gabinete: Las señales que deja Kast con la remoción de Poduje - Emol",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdjVnbmhwVGVYR3BwdWFQeDZPUHIteEdkZU9ZZThkZjlvdzJJbm4xU1dJMEpNQkpGMGE4cEJwUUh2SnI4WUVMZU5tMjNnaV9CZngtOGwzNkp5QUNxWFpwd0gwM01UU2Y0WWJNV2NVTDl3ODlTRVBzSzJ3RnotRGJkdGtKOWI5S1lfZE1jQ0VSNTlnOWtsZW4tNzd2Ti1QcUxUN2Jv?oc=5",
-      "fuente": "El Mercurio (vía Google News)",
-      "region": "Nacional",
-      "resumen": "\"Disciplina por sobre el talento\" y \"nueva ley\" para el gabinete: Las señales que deja Kast con la remoción de Poduje&nbsp;&nbsp;Emol",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-05T22:30:00+00:00"
-    },
-    {
-      "titulo": "Diputadas exigen urgencia al proyecto \"Rueda Segura\" ante aumento de robos de neumáticos",
-      "link": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/diputadas-exigen-urgencia-al-proyecto-rueda-segura-ante-aumento-de/2026-12-05/180929.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "Las diputadas Macarena Santelices (independiente-UDI) y Catalina Del Real (Republicana) solicitaron al Gobierno otorgar urgencia legislativa al proyecto \"Rueda Segura\", que busca combatir el robo de neumáticos mediante un registro obligatorio de compraventa de ruedas usadas.\nEl llamado surge tras nuevos casos de este delito en la Región Metropolitana, entre ellos la detención de cuatro personas en",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-05T21:09:29+00:00"
     }
   ]
 }
