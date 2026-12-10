@@ -1,7 +1,63 @@
 {
-  "actualizado": "2026-12-10T18:16:37.975748+00:00",
+  "actualizado": "2026-12-10T18:31:38.589157+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Feriantes de Diagonal Las Termas piden ratificar uso de veredas y mejorar condiciones de trabajo",
+      "link": "https://ladiscusion.cl/feriantes-de-diagonal-las-termas-piden-ratificar-uso-de-veredas-y-mejorar-condiciones-de-trabajo/",
+      "fuente": "La Discusión (Chillán)",
+      "region": "Ñuble",
+      "resumen": "Los integrantes de la Feria Libre Diagonal Las Termas solicitaron a la municipalidad de Chillán autorización para seguir trabajando sobre las veredas tal como lo han hecho desde marzo de este año, medida adoptada por el consistorio para permitir el libre tránsito de vehículos particulares y de emergencia en esta importante avenida estructurante. Según las [&#8230;]",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-10T18:29:43+00:00"
+    },
+    {
+      "titulo": "Ramírez (UDI) descarta \"polémica\" con Hacienda al haber anticipado \"novedades\" respecto a empleo - Emol",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbDk2b1BLUldDb0kzV3h5X1pCbExFZ3JHMWJ1emhibU1qanJxS1l3cXltbmpfU2RyUFhUenlhSXhtZjNTMlI0a1pTcy1yTmM5c2tBZFpibHZTb3BRTXhuTEpVRGJHamp4SmxUUXh0NEZkV1Q2U2h5ZDRqZWUzRnRoaXk5UG9tclZxQU5NZFdrUFBoTHlSZUhkTnl0NERVV0ZPMDFBc0NqSQ?oc=5",
+      "fuente": "Emol - Nacional (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Ramírez (UDI) descarta \"polémica\" con Hacienda al haber anticipado \"novedades\" respecto a empleo&nbsp;&nbsp;Emol",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-10T18:24:15+00:00"
+    },
+    {
+      "titulo": "US$400 millones, dos estaciones y una reunión con Kast: el plan del alcalde Alessandri para llevar el Metro a Lo Barnechea",
+      "link": "https://www.theclinic.cl/2026/12/10/us400-millones-dos-estaciones-y-una-reunion-con-kast-el-plan-del-alcalde-alessandri-para-llevar-el-metro-a-lo-barnechea/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "El alcalde de Lo Barnechea ha sostenido reuniones con autoridades de Transportes, Metro e incluso con el Presidente Kast para impulsar la extensión de la Línea 7 hacia su comuna. La iniciativa contempla dos estaciones extra, así como una inversión estimada en US$400 millones. Si bien la iniciativa, según Alessandri, ha recibido el visto bueno de las autoridades, su principal traba sigue siendo su ",
+      "categorias": [
+        "Presidente",
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-10T18:24:02+00:00"
+    },
+    {
+      "titulo": "Animalistas protestan frente a La Moneda y advierten que recortes presupuestarios podrían debilitar la aplicación de la Ley Cholito",
+      "link": "https://www.elciudadano.com/actualidad/animalistas-protestan-frente-a-la-moneda-y-advierten-que-recortes-presupuestarios-podrian-debilitar-la-aplicacion-de-la-ley-cholito/12/10/",
+      "fuente": "El Ciudadano",
+      "region": "Nacional",
+      "resumen": "El Ciudadano\n\"Creemos que la protección animal debe ser una prioridad y que Chile necesita avanzar en educación, prevención del maltrato y apoyo a las organizaciones que realizan esta importante labor\", señalaron las agrupaciones.\nLa entrada Animalistas protestan frente a La Moneda y advierten que recortes presupuestarios podrían debilitar la aplicación de la Ley Cholito se publicó primero en El C",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-10T18:18:45+00:00"
+    },
+    {
+      "titulo": "“La gente necesita comer hoy”: PDG arremete contra Quiroz tras descartar nuevo retiro de las AFP - CNN Chile",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQTZXTVJJRDRxNlRYdS1WT1hUUUtvZW9QVExaakNFbktTSlNEVGF4ZTduTE1ub1Nka2pUSVdxOHVpcmhNbUNhQVZnM2pOY2hKNWxUODVQanlyNVlOQ1dmWjFGZElCRHR1ZlBOdkZkZWpCVUJ4WDhqQTNUMi1FSDFwTTFIaEdUTmd4?oc=5",
+      "fuente": "CNN Chile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "“La gente necesita comer hoy”: PDG arremete contra Quiroz tras descartar nuevo retiro de las AFP&nbsp;&nbsp;CNN Chile",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-10T18:18:12+00:00"
+    },
     {
       "titulo": "Qué es lo que está analizando Hacienda para la reactivación (y el paso en falso de Guillermo Ramírez) - Ex-ante",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWTmNnMGREOXY0VFNJTURMRVFzN0hVZkRxZnNNc2lLNmFVbkpBMk1KNnZzUnpwTlpESzdUZFotT2VpSE1oamxNbzZzQWo1bzAwSkNHanNwSFowNXItVGNyWmpucno2ai02T2JScHk2Y094Q3drRWZXZlR3?oc=5",
@@ -71,6 +127,17 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-10T17:30:43+00:00"
+    },
+    {
+      "titulo": "Comisión de Seguridad del republicano Cristián Araya lleva más de tres semanas sin sesionar - El Observatodo",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVXptZlN3NVk2aG9wd3JMMVVVOWxtbDJDM0lBUzFFNllhbFBoYXJPWTUzVjVhS2MxdWFDanJZTXZSZlFqWU1LaV9MOHlNY0d0Z0RLUEhNRWZYTnJUUWRJYUhtUkItMWgzQ2JERkw2aF9tVVMxTDljQU11M3NVay05UHVFZXdyck16RGNqejZhbDh5QkpocktKdG82aEFCUG93WHdRYUJ1My1zM0UxTFQ4OTEzLWdwRWFLOEV6WjNjNDl1WXZjU2tJRg?oc=5",
+      "fuente": "El Observatodo (La Serena, vía Google News)",
+      "region": "Coquimbo",
+      "resumen": "Comisión de Seguridad del republicano Cristián Araya lleva más de tres semanas sin sesionar&nbsp;&nbsp;El Observatodo",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-10T17:23:20+00:00"
     },
     {
       "titulo": "Diputado Omar Sabat (UDI) rechaza regular las apuestas ilegales y advierte riesgos de ludopatía - BioBioChile",
@@ -5562,77 +5629,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-05T19:21:02+00:00"
-    },
-    {
-      "titulo": "De Fund. Jaime Guzmán a La Moneda: el CV de Natalia Aguilar, la ministra (s) tras salida de Poduje - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRWUwYVhzQkhJdzB6TGQ4UTV0OFNaU1c4YURvVEZOZHcxcGJTUnV5ekVWTmR5VHJaX2t0X2NRQnRhMGJ3Z1JGc3NxSldOajBrMm00dHNqLXFrTm1GaVJjMjNfN2g1UFBOR0FTdVpYMUZRU2xxd3pTd2ZmWGdySmlIZGFUTGdXUXltdTFfWFpMWklteXlNTkZVZ0xiNlRXd2hod3RhWUJZNVdIdW1Eb0djbHZud2JCX1ZPdGt4YnViQ2E5QVVQR1JTNEZUUm9JbUgwWUNBdGUyRlhjSFF1cC1JNldsN0EweURzN2hvbHl5bEc2UU0?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "De Fund. Jaime Guzmán a La Moneda: el CV de Natalia Aguilar, la ministra (s) tras salida de Poduje&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-05T18:30:43+00:00"
-    },
-    {
-      "titulo": "El “fenómeno Poduje”: cómo el exministro de Vivienda construyó su base de apoyo en dirigentes sociales y una red de aliados municipales que ahora incomoda a La Moneda",
-      "link": "https://www.theclinic.cl/2026/12/05/el-fenomeno-poduje-como-el-exministro-de-vivienda-construyo-su-base-de-apoyo-en-dirigentes-sociales-y-una-red-de-aliados-municipales-que-ahora-incomoda-a-la-moneda/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "En los meses de gestión Iván Poduje se reunió con  más de 114 alcaldes y 302 comités de vivienda, cultivando una red de apoyos que trascendió las fronteras políticas del oficialismo. Su despliegue territorial y la comunicación directa que mantenía con dirigentes sociales y jefes comunales ayudan a explicar las inéditas muestras de respaldo tras su destitución, una situación que, según analistas, p",
-      "categorias": [
-        "Presidente",
-        "Diputados",
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-05T18:17:16+00:00"
-    },
-    {
-      "titulo": "“No sirven soluciones parches”: alcalde de Salamanca exige respuestas urgentes tras daños en Puente Fiscal - El Día",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbkZRWnF3RGEwNUZFM3ctM09tYWJna25PT2xJbjd0ZzJzR3JHQWZlMkxReHgyaHg4WVVFbmJIRmp3NUwtVTVFWnphbk9rU1pQdFhreTZVMGFMaGlybWgxQmxhX2ZRX2lQWHl2MURGM0h0THQ1UDRkYWNHeTNKYTNNUjdFSXdGN3d2dHo2WTR3Nnlyc3htTzdMWC1UMC1hZkotVG80Z1otQlZObGJsWHhhM1ZGbXl3bTF2ZGFqWTRZdE1ydGFIOFZfU2ZGTGhmR1VSRUEwa3puMUlXSWMzaDRIZk9fa0pES2VmZGlXY1N3?oc=5",
-      "fuente": "El Día (La Serena, vía Google News)",
-      "region": "Coquimbo",
-      "resumen": "“No sirven soluciones parches”: alcalde de Salamanca exige respuestas urgentes tras daños en Puente Fiscal&nbsp;&nbsp;El Día",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-05T18:16:53+00:00"
-    },
-    {
-      "titulo": "Corte de agua en Osorno: critican respuesta de empresa Suralis y alcalde evalúa exigir compensaciones - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOXzAyVHJUWG4tNlVEeE1UcHk2Q2EySTlDTjA2RFpEd1kzSXN2WWI2bU10NDJadkRVXzVoUVdoaExJQllUaHB2THpqRzlRMEhPUUtmY0RTX2haLW9sS0ZHZjdtdXVMYWQ0TFpwTklmeUNIQVYwRzlMSHNYUmtKVjlKdlEyZE1PeWNxTjl3Q2QyUkdoNTFVWWZIQ0dFWXR1WmZRNlVRb1VUMEpZQVBoNkVwbF9Gelg5SFBMYjdmTktFemxuWUR1YW9hS184aVRNMW9ISjN1ajhZR2stMzBGU1ZpUXJFWktMbEdiT2JrWUdsdmgwMk9IMC1HYWVOcm8xM2YwQnNTTnF0cXVTNDlBVWZB?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Corte de agua en Osorno: critican respuesta de empresa Suralis y alcalde evalúa exigir compensaciones&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-05T17:56:09+00:00"
-    },
-    {
-      "titulo": "Boric en encuentro progresista: \"Nuestro principal deber es ofrecer una alternativa\"",
-      "link": "https://www.cooperativa.cl/noticias/pais/gabriel-boric/boric-en-encuentro-progresista-nuestro-principal-deber-es-ofrecer-una/2026-12-05/143636.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "El expresidente Gabriel Boric hizo un llamado a fortalecer la presencia en los territorios este sábado en el marco del Encuentro Nacional de Municipios Progresistas, instancia convocada por la Red de Centros de Pensamiento del sector y que reúne a distintos representantes del mundo municipal y político.\nLa actividad se desarrolló en medio del ciclo político con el sector progresista en búsqueda de",
-      "categorias": [
-        "Presidente",
-        "Partidos políticos",
-        "Diputados",
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-05T17:36:36+00:00"
-    },
-    {
-      "titulo": "Mientras republicanos sabotean investigación en Chile, ex pareja de Cerimedo revela que recibe millonaria suma por campañas sucias",
-      "link": "https://www.elciudadano.com/actualidad/mientras-republicanos-sabotean-investigacion-en-chile-ex-pareja-de-cerimedo-revela-que-recibe-millonaria-suma-por-campanas-sucias/12/05/",
-      "fuente": "El Ciudadano",
-      "region": "Nacional",
-      "resumen": "El Ciudadano\nMientras republicanos sabotean investigación en Chile, Nadia Beller, &#160;ex pareja de Cerimedo lo acusa de ganar un millón de dólares mensuales por campañas sucias en Bolivia El imperio de las campañas sucias Desde su asilo en México, Nadia Shirley Beller Delgadillo, ex pareja del consultor argentino Fernando Cerimedo, reveló a La Jornada de México los [&#8230;]\nLa entrada Mientras ",
-      "categorias": [
-        "Elecciones"
-      ],
-      "fecha": "2026-12-05T17:28:40+00:00"
     }
   ]
 }
