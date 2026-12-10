@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T21:01:33.793013+00:00",
+  "actualizado": "2026-12-10T21:16:31.885083+00:00",
   "total": 500,
   "items": [
     {
@@ -26,6 +26,19 @@
       "fecha": "2026-12-10T20:45:48+00:00"
     },
     {
+      "titulo": "The Economist reportó descontento con Kast en \"personas de todas las tendencias políticas\"",
+      "link": "https://www.cooperativa.cl/noticias/pais/presidente-kast/the-economist-reporto-descontento-con-kast-en-personas-de-todas-las/2026-12-10/172847.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "La prestigiosa revista británica The Economist acaba de publicar su primera \"evaluación\" del Gobierno del Presidente José Antonio Kast, en la que destacó las complicaciones que ha sufrido en sus primeros nueve meses al mando del país, que han provocado un descontento generalizado de personas de todas las tendencias políticas.\nPese a que a que la nota está titulada como \"Latin America's new right-w",
+      "categorias": [
+        "Presidente",
+        "Diputados",
+        "Elecciones"
+      ],
+      "fecha": "2026-12-10T20:28:47+00:00"
+    },
+    {
       "titulo": "¿Por qué perdimos las elecciones? El descarnado análisis de los intelectuales de izquierda a un año de la derrota de Jara",
       "link": "https://www.theclinic.cl/2026/12/10/por-que-perdimos-las-elecciones-el-descarnado-analisis-de-los-intelectuales-de-izquierda-a-un-ano-de-la-derrota-de-jara/",
       "fuente": "The Clinic",
@@ -35,6 +48,19 @@
         "Presidente"
       ],
       "fecha": "2026-12-10T20:16:13+00:00"
+    },
+    {
+      "titulo": "Arenas: “Con Mirosevic los ilegales pueden dormir en paz”",
+      "link": "https://www.lanacion.cl/arenas-con-mirosevic-los-ilegales-pueden-dormir-en-paz/",
+      "fuente": "La Nación",
+      "region": "Nacional",
+      "resumen": "El ministro de la Segegob, Gonzalo Arenas, se sumó a las críticas del Presidente José Antonio Kast al senador Vlado Mirosevic (PL), a quien acusó de utilizar la presidencia de la Comisión de Constitución del Senado para atacar al Ejecutivo y obstaculizar la tramitación de proyectos prioritarios. &#8220;El senador Vlado Mirosevic ha hecho un ejercicio [&#8230;]\nThe post Arenas: “Con Mirosevic los i",
+      "categorias": [
+        "Presidente",
+        "Senadores",
+        "Diputados"
+      ],
+      "fecha": "2026-12-10T20:15:00+00:00"
     },
     {
       "titulo": "Diputados piden al Gobierno urgencia para proyecto “Desarma la Red”: Fiscaliza venta de armas en plataformas en línea - CNN Chile",
@@ -5607,28 +5633,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-06T08:08:40+00:00"
-    },
-    {
-      "titulo": "Tras la salida de Poduje: la disputa de Quiroz e Irarrázaval por el nuevo diseño de La Moneda - El Líbero",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdnZlbUxJRnZ0T2pnTy1vbFdIZC05ZkFTdkJpQXN0OWgtWW5VV3Q3THJIT0xEdjF0d05wSFdSTjRzcXhnT25sMWVJd2tPSVRnVXA4dFgwWFB0OVc1X2JTd2RCU00zRDUwdjNZRWVuVmZtNWZoRnpyazd3c203QzF6WG5mRFQ3QUNNTkZrMElXVzV2QklfYWt6VFdFNFd5Y3J6UXNIc3NYY2g2MHJGQldYY1lEZmd2ZFB1T3Y1RFVNWHpMQQ?oc=5",
-      "fuente": "El Líbero (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Tras la salida de Poduje: la disputa de Quiroz e Irarrázaval por el nuevo diseño de La Moneda&nbsp;&nbsp;El Líbero",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-06T08:00:00+00:00"
-    },
-    {
-      "titulo": "Gobernador Orrego emplaza a Kast a un cambio de gabinete más profundo tras salida de Poduje",
-      "link": "https://cambio21.cl/politica/gobernador-orrego-emplaza-a-kast-a-un-cambio-de-gabinete-mas-profundo-tras-salida-de-poduje-6b14e428f8650215c93eecc5",
-      "fuente": "Cambio21",
-      "region": "Nacional",
-      "resumen": "",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-06T04:30:20+00:00"
     }
   ]
 }
