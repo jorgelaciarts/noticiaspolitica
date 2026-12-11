@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T03:16:27.549078+00:00",
+  "actualizado": "2026-12-11T03:31:27.055386+00:00",
   "total": 500,
   "items": [
     {
@@ -60,6 +60,19 @@
         "Presidente"
       ],
       "fecha": "2026-12-10T23:34:34+00:00"
+    },
+    {
+      "titulo": "Faltan 90 días para el \"cambio radical en la calidad de vida\" de los chilenos",
+      "link": "https://www.cooperativa.cl/noticias/pais/presidente-kast/faltan-90-dias-para-el-cambio-radical-en-la-calidad-de-vida-de-los/2026-12-10/203419.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Noventa días exactos faltan este viernes, 11 de diciembre, para que se cumpla el primer año de la Presidencia de José Antonio Kast.\nEl lunes 23 de noviembre, luego de encabezar un consejo de gabinete en el Palacio de La Moneda, el Mandatario anunció una cuenta regresiva y un compromiso: que el 11 de marzo de 2027 rendiría cuenta al país sobre un \"cambio radical en calidad de vida\" de los chilenos;",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-10T23:34:19+00:00"
     },
     {
       "titulo": "Presidente Kast asiste a almuerzo con empresarios y representantes del CEP - La Tercera",
@@ -5626,18 +5639,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-06T14:05:42+00:00"
-    },
-    {
-      "titulo": "«Ustedes son el rostro del Estado»: Bachelet y Boric respaldan la nueva Red de Municipios Progresistas para enfrentar la desafección ciudadana",
-      "link": "https://www.elciudadano.com/actualidad/ustedes-son-el-rostro-del-estado-bachelet-y-boric-respaldan-la-nueva-red-de-municipios-progresistas-para-enfrentar-la-desafeccion-ciudadana/12/06/",
-      "fuente": "El Ciudadano",
-      "region": "Nacional",
-      "resumen": "El Ciudadano\nLa constitución de un bloque municipal Con la presencia de los expresidentes Michelle Bachelet y Gabriel Boric, alcaldes y alcaldesas de distintas regiones del país dieron vida a la Red de Municipios Progresistas, un espacio de articulación política y técnica que busca transformar las coincidencias locales en una agenda conjunta de trabajo para 2027. El [&#8230;]\nLa entrada «Ustedes s",
-      "categorias": [
-        "Presidente",
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-06T14:03:34+00:00"
     }
   ]
 }
