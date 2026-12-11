@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T00:31:22.386993+00:00",
+  "actualizado": "2026-12-11T00:46:23.456561+00:00",
   "total": 500,
   "items": [
     {
@@ -136,6 +136,17 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-10T22:15:00+00:00"
+    },
+    {
+      "titulo": "Concejala Villarroel lamenta falta de buses: \"El plan Aysén se prepara, al parecer no estaba tan preparado\" - El Divisadero",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQT1VRR1ZISkFMeHlsV09nTUR3LTJNUXNRdFB6b096czJEbHlEMW5odmpLSm5VeVRuS1IzUDBQMmNmTjZ5ZFBRUnoyZW9UV0JYcW9sY3FjZDAtVXE3bEYtdk11azRuX3c2dFdOblV3Zm4tRHRlZVpWMFhCLUVSTUI3TDl6cFZKZzZWUDJQb2JzblRvRHJTb1B1LVlHSTBTMkJQQVRyOG1qNTJKZDNNWEFzWERoNy1xUXEySjZKZUZ6SEtDOXdTMGJmTFFMZ3RvU0w2Rjdsdmk3LVRLTG5vVWYyWVBIUm1sTUY0?oc=5",
+      "fuente": "El Divisadero (Coyhaique, vía Google News)",
+      "region": "Aysén",
+      "resumen": "Concejala Villarroel lamenta falta de buses: \"El plan Aysén se prepara, al parecer no estaba tan preparado\"&nbsp;&nbsp;El Divisadero",
+      "categorias": [
+        "Concejales"
+      ],
+      "fecha": "2026-12-10T22:01:28+00:00"
     },
     {
       "titulo": "Senadora Provoste emplaza al Gobierno tras admisibilidad de recurso en el TC por fondos espejo: “El Ejecutivo debe respetar la palabra” - CNN Chile",
@@ -5625,17 +5636,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-06T13:21:03+00:00"
-    },
-    {
-      "titulo": "La salida de Iván Poduje: crisis del gobierno «por derecha»",
-      "link": "https://www.elciudadano.com/editorial/la-salida-de-ivan-poduje-crisis-del-gobierno-por-derecha/12/06/",
-      "fuente": "El Ciudadano",
-      "region": "Nacional",
-      "resumen": "El Ciudadano\nEste viernes por la tarde se anunció la salida del ministro de Vivienda, Iván Poduje. A diferencia de las salidas de otras ministras, no hubo eufemismos: Poduje salió porque el presidente Kast lo solicitó. El último conflicto entre Poduje y el resto del gabinete se dio por su crítica pública al director de la DIPRES [&#8230;]\nLa entrada La salida de Iván Poduje: crisis del gobierno «p",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-06T13:20:03+00:00"
     }
   ]
 }
