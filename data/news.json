@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-11T14:01:26.260846+00:00",
+  "actualizado": "2026-12-11T14:16:27.140925+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Operativo en Barrio Italia: detienen a dos personas por estacionamientos informales en Ñuñoa",
+      "link": "https://www.lanacion.cl/operativo-en-barrio-italia-detienen-a-dos-personas-por-estacionamientos-informales-en-nunoa/",
+      "fuente": "La Nación",
+      "region": "Nacional",
+      "resumen": "Carabineros y la Municipalidad de Ñuñoa realizaron una fiscalización en las calles Condell y Caupolicán, donde dos personas fueron detenidas. Ambas mantenían armas blancas y órdenes judiciales vigentes. El procedimiento se desarrolló durante la tarde en distintos sectores de Barrio Italia, con el objetivo de fiscalizar a personas que ocupan ilegalmente espacios públicos para ofrecer [&#8230;]\nThe ",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-11T14:08:45+00:00"
+    },
     {
       "titulo": "Con Boric y Bachelet: Fotografía oficial de cónclave de partidos de la oposición - Emol TV",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS3Jad0s3cFdPZl95YmY2UDB6MlVyNG1yZzN5Vkxfd200ZEtvN283YmtoUjFaNlMtYlh1Q0dtZnZFUC1HQ3FrU09jNFlrNUJUbzc4ZllMdG5UUjlqVWY5SmtMQ3VSakJSNURFbFNhTUFnYWNmQXh4V2kyX0tlS2syYkpCbjMxNnVhcHRNVXlMNDZ5MUd1dGFnSzVLZWw3VWNuV2ttc1o1bFZJWnVYYlpydWM3T2RHZndMRElYLWFGRDBzZw?oc=5",
@@ -5625,18 +5636,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-06T18:51:34+00:00"
-    },
-    {
-      "titulo": "Excandidato presidencial Franco Parisi critica duramente a Kast: “El presidente no está haciendo la pega”",
-      "link": "https://cambio21.cl/pais/excandidato-presidencial-franco-parisi-critica-duramente-a-kast-el-presidente-no-esta-haciendo-la-pega-6b15addfffa7533b062e86c9",
-      "fuente": "Cambio21",
-      "region": "Nacional",
-      "resumen": "",
-      "categorias": [
-        "Presidente",
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-06T18:50:45+00:00"
     }
   ]
 }
