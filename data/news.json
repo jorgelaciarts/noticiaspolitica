@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-11T22:31:29.295570+00:00",
+  "actualizado": "2026-12-11T22:46:28.973356+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Vicios en entrega de subsidios en San Ignacio genera sumario",
+      "link": "https://ladiscusion.cl/vicios-en-entrega-de-subsidios-en-san-ignacio-genera-sumario/",
+      "fuente": "La Discusión (Chillán)",
+      "region": "Ñuble",
+      "resumen": "El alcalde de la comuna de San Ignacio, Patricio Suazo, confirmó que dio una orden para que se inicie un sumario administrativo, cuyo objetivo es determinar la existencia de presuntas irregularidades en torno a la asignación de subsidios habitacionales que buscaban favorecer a un total de ocho funcionarios del municipio. La investigación, que persigue infracciones administrativas, [&#8230;]",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-11T22:42:07+00:00"
+    },
     {
       "titulo": "Plan Navidad Segura anticipa tolerancia cero al comercio ambulante ilegal",
       "link": "https://ladiscusion.cl/plan-navidad-segura-anticipa-tolerancia-cero-al-comercio-ambulante-ilegal/",
@@ -5621,18 +5632,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-07T16:44:20+00:00"
-    },
-    {
-      "titulo": "Seremi de Salud instruyó dos sumarios contra Anglo American por derrames en afluente del Mapocho",
-      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/seremi-de-salud-instruyo-dos-sumarios-contra-anglo-american-por-derrames/2026-12-07/134023.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "La Seremi de Salud de la Región Metropolitana afirmó que se instruyeron dos sumarios contra la empresa Anglo American por los dos incidentes que implicaron el derrame de químicos en el estero San Francisco -afluente del río Mapocho- y que levantaron alertas por un posible racionamiento de agua potable para Lo Barnechea, Vitacura y Las Condes.\nLos incidentes acontecieron en la mina Los Bronces y el",
-      "categorias": [
-        "Partidos políticos",
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-07T16:40:23+00:00"
     }
   ]
 }
