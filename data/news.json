@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T20:01:19.810641+00:00",
+  "actualizado": "2026-12-11T20:16:26.608916+00:00",
   "total": 500,
   "items": [
     {
@@ -23,6 +23,29 @@
         "Presidente"
       ],
       "fecha": "2026-12-11T19:46:36+00:00"
+    },
+    {
+      "titulo": "PS, PPD y Partido Liberal respaldan a Mirosevic y rechazan acusaciones del Gobierno por agenda de seguridad - Radio Agricultura",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbTkwNDVJRWxidnFWU2VJVGtqQ0hYRDRwYlBvaXpndUNSSTVQd2hUbVNZVzhzSWlMRElXTlBCMkk0RzgyandZaW81alpHdVB2Q2dxeDhURDdNTmFERWtWZW4yVy1NSjZCemdHaEFzNGMtaVlwRW9oLS1qTDRZQUczTkNMUHNPZ1dtNWM3RU9YRDVhb0N2aklXNjNIaFh2M0hjV1phY3ZTWWlrNHc2czhuM0hpekxmMEgyMXAwZF9VekZfUm9YYmNpbWJUQi15V2tDWDF5aUZScVpyOFZuaEp5ejV2NWNJTXQwOG81WE9EUzFKb2t4YUJNTy13?oc=5",
+      "fuente": "Radio Agricultura (vía Google News)",
+      "region": "Nacional",
+      "resumen": "PS, PPD y Partido Liberal respaldan a Mirosevic y rechazan acusaciones del Gobierno por agenda de seguridad&nbsp;&nbsp;Radio Agricultura",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-11T19:30:33+00:00"
+    },
+    {
+      "titulo": "Corte Suprema dejó firme la condena al alcalde Cicardini por pagos irregulares en aseo",
+      "link": "https://www.cooperativa.cl/noticias/pais/judicial/corte-suprema-dejo-firme-la-condena-al-alcalde-cicardini-por-pagos/2026-12-11/162622.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "La Corte Suprema dejó firme la condena contra el alcalde de Copiapó, Maglio Cicardini (independiente, exPS), por irregularidades vinculadas a la contratación de servicios de recolección de residuos domiciliarios.\nLa resolución obliga al jefe comunal — padre de la actual senadora socialista Daniella Cicardini—  y a otros funcionarios a pagar más de 668 millones de pesos, informó La Tercera este vie",
+      "categorias": [
+        "Senadores",
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-11T19:26:22+00:00"
     },
     {
       "titulo": "Comité Mixto PS-PPD-PL respalda a Vlado Mirosevic tras críticas del Gobierno de Kast: “La frontera no se controla con declaraciones” - CNN Chile",
@@ -5611,29 +5634,6 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-07T15:08:49+00:00"
-    },
-    {
-      "titulo": "Diputada Ossandón (RN) aborda remoción de Poduje del Ministerio de Vivienda: Es “crónica de una muerte anunciada” - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLWNYX3dMZ3NaV1A3dlJMUHhIUUc1TmY3S0tSVm5hNUtnTW9idnQxa1J2MTZmSnptc2d4b3BMNjZxV2ROMmZjeS0wQXZfYXJMbFJVcmhvMDRULXo2RzM5TFMyOXNPZ19CdlJPekRJYTZnbGpjbE5qbzBGdjI5Wm85SHNIb1FrUHU2Z0gzdjg0ZHVIMlZnR2RkaEZVdnpWM3RSdEhxUmQ1N3NBakNsVnpseDA2a1h4Y25OZTRleDdYY0RsdmRabUhwd3JrTzZFdU1HTE1abV9B?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Diputada Ossandón (RN) aborda remoción de Poduje del Ministerio de Vivienda: Es “crónica de una muerte anunciada”&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-07T14:52:29+00:00"
-    },
-    {
-      "titulo": "Concejo Municipal de Nacimiento acepta renuncia del concejal Samuel Salazar - La Tribuna",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnY2TWI0ZnBwMGNGWW5PcmpIYlNKUEdWT0JiT0VmVDYyRTMwNnBYRWV3Z3Q2ajV0WHRONG5jQzkzemlTaVc1bEF3YUQ4UVlTS0pEMWpacTIxbjRSanpWbW1mM1AwX0ZLU0ZwZ1pFbmZoWm91Qms5SlhtWUczeDRnTE1YRFhEcXZrNGR2OXIzaFBYcFpxdEJ4OGxfOUI1aE5sT3pSOEJ2OWN2dGVnLUlEYTd4dy1ZMndPSklITmR1ZUFFaGvSAcsBQVVfeXFMTXZ2VWNwTHliWVdqSVNrSGh1bkV3RXVlYnNHZEs0SVRIa1VZT1NPaXhVS21yR2RxSmFhN3YyUXdpN3RSVzNsQ3hJWlVKZkZZV1JKS3EtTl9OMGdlZ3pkSnRZSkZqSnhzemFqWklpNEo3eEUzdHFEV25XSzRUUF9MR05jQWFBdXl2OGtsYU1BS0FWc1U2eERSSkZnNHltUTBVYTNOTTVUZDQyTUZ3bXNZbUhvR1JhckFKUHRqMTUwRkVHTWJSVzR3ZFMxaDQ?oc=5",
-      "fuente": "La Tribuna (Los Ángeles, vía Google News)",
-      "region": "Biobío",
-      "resumen": "Concejo Municipal de Nacimiento acepta renuncia del concejal Samuel Salazar&nbsp;&nbsp;La Tribuna",
-      "categorias": [
-        "Concejales"
-      ],
-      "fecha": "2026-12-07T14:37:30+00:00"
     }
   ]
 }
