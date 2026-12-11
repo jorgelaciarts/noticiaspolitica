@@ -1,7 +1,20 @@
 {
-  "actualizado": "2026-12-11T23:01:24.524159+00:00",
+  "actualizado": "2026-12-11T23:16:19.167669+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Crisóstomo emplazó a Kast a defender acuerdo regional tras ofensiva de republicanos",
+      "link": "https://ladiscusion.cl/crisostomo-emplazo-a-kast-a-defender-acuerdo-regional-tras-ofensiva-de-republicanos/",
+      "fuente": "La Discusión (Chillán)",
+      "region": "Ñuble",
+      "resumen": "El acuerdo presupuestario que permitió recuperar recursos para los gobiernos regionales volvió a ser foco de conflicto luego que 39 diputados republicanos y libertarios recurrieran al Tribunal Constitucional (TC) para impugnar disposiciones de la Ley de Presupuestos 2027. La acción motivó el rechazo de la Asociación de Gobernadores Regionales de Chile (Agorechi). El gobernador de [&#8230;]",
+      "categorias": [
+        "Presidente",
+        "Diputados",
+        "Gobernadores regionales"
+      ],
+      "fecha": "2026-12-11T23:12:53+00:00"
+    },
     {
       "titulo": "Vicios en entrega de subsidios en San Ignacio genera sumario",
       "link": "https://ladiscusion.cl/vicios-en-entrega-de-subsidios-en-san-ignacio-genera-sumario/",
@@ -5621,17 +5634,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-07T17:03:45+00:00"
-    },
-    {
-      "titulo": "Ahora en DF | Manifestantes llegan a La Moneda para exigir la reincorporación de Iván Poduje al Gobierno - Diario Financiero",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUl9xSEhVYWRWZjlGazhkM0g5YmtJODV5dEhpOUg4cGVwVUxVQWozam1NS2duOFZvQ2dBN1Z1UElGRy1SREI0b3kxSllwQ1pYNFo3TVp5SjI5dG5sOFRhdE9sdE9ycmg1dTlzdmpKREYxazAyX3lUd0Y1OTd3LUM0dnlhQlRNLWQ2X1N1Q3dWNTI2MlRxWE9rM3hB?oc=5",
-      "fuente": "Diario Financiero (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Ahora en DF | Manifestantes llegan a La Moneda para exigir la reincorporación de Iván Poduje al Gobierno&nbsp;&nbsp;Diario Financiero",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-07T16:51:00+00:00"
     }
   ]
 }
