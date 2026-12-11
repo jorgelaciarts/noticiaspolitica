@@ -1,7 +1,30 @@
 {
-  "actualizado": "2026-12-11T17:16:16.975445+00:00",
+  "actualizado": "2026-12-11T17:31:20.043035+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Timonel del PPD apunta a un cambio de gabinete mayor en marzo y critica a Arenas",
+      "link": "https://www.lanacion.cl/timonel-del-ppd-apunta-a-un-cambio-de-gabinete-mayor-en-marzo-y-critica-a-arenas/",
+      "fuente": "La Nación",
+      "region": "Nacional",
+      "resumen": "El presidente del PPD, diputado Raúl Soto, calificó como “menor” el reciente cambio de gabinete del Presidente José Antonio Kast. Sostuvo que el Gobierno necesita una modificación “mucho más estructural” de su equipo ministerial. La que, a su juicio, podría concretarse en marzo. “El cambio de ahora fue un cambio menor, que va en la [&#8230;]\nThe post Timonel del PPD apunta a un cambio de gabinete ",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-11T17:19:15+00:00"
+    },
+    {
+      "titulo": "Gobierno de Kast alcanza los 2.179 extranjeros expulsados tras concretar su decimoquinto vuelo chárter - CNN Chile",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTmRUR2xjUElwRjZKLU9DeWJOaHVNWWlLa1drX3VGT091MGNFRFZ0VDRremdlSUY3Y1o2VmdPaUhZMy1hcWpkdTl3cDhfN3ZWdVBkck5XOUo1dFY0VWZWb1ZYTXlFVnBhMEpQVzFBSG1STHgxQm1NOUhRSG45TzV4bVRVSlVlOHZzRURsbkgxOEVHUTI4RVc3Ty1wb3VJUQ?oc=5",
+      "fuente": "CNN Chile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Gobierno de Kast alcanza los 2.179 extranjeros expulsados tras concretar su decimoquinto vuelo chárter&nbsp;&nbsp;CNN Chile",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-11T17:15:51+00:00"
+    },
     {
       "titulo": "EN VIVO: Presidente Kast participa en la inauguración oficial del Observatorio Vera C. Rubin - Emol TV",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQUdSS1FVQmp3SzA4dTlDMk9SbnZQcmFhQVBoOEJBaXZ1R2tsYXYtbFd2dU5hV3YyYlJodnR4VENaSVoyeHlna3ZMY1VWZ3dSTXZrN1pyejB6anByQmJjWmdvQkFSMnotZmVVeEJzSmlOMDlnOFBjamI1SjZTZEJqby1JYUtER1FDWm9KQW1kMlUtOURFQUl0YWVEX1F2RG1GMnp2Q1RMYU1vNlV6SmxYWG10azd3SWpVV2R6VmNOMW5IaG85dHdVZm42WGVReEhsOFE?oc=5",
@@ -223,6 +246,17 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-11T15:48:00+00:00"
+    },
+    {
+      "titulo": "Presidenta del Consejo Directivo del Servel recibió premio otorgado a 100 mujeres líderes de 2026 - Servicio Electoral de Chile",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV1Y1U25aOUJDc3h6X0dBYjdUWVZLMkZiM1NwNzdRc0VUblZHYm1sNVl1azdremNqOUZpR2hQTnhxS3FYWjhpNXdVbWs4UDk4dG1Jc0ViaU5kckh0U2FHR21ydERVWko2ZXFqZ1ZLNlNXYWtjSEpYbl9Xa196RUtCc2xYLTRMNk9EdU13RFMxejFYc3FSc24yRktfVjBPZzhFUGF0VHVYVmdwUmFOa0NCbGdfeXFlaUVFd3RyeWhBWEpfWmRuVGM1R1pXNW1ZS0NqdWc?oc=5",
+      "fuente": "Servicio Electoral (Servel, vía Google News)",
+      "region": "Nacional",
+      "resumen": "Presidenta del Consejo Directivo del Servel recibió premio otorgado a 100 mujeres líderes de 2026&nbsp;&nbsp;Servicio Electoral de Chile",
+      "categorias": [
+        "Servicio Electoral"
+      ],
+      "fecha": "2026-12-11T15:47:27+00:00"
     },
     {
       "titulo": "Diputado Roberto Arroyo (PDG): \"Desde el Gobierno vemos indolencia y pasividad\" - Teletrece",
@@ -5597,39 +5631,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-07T13:11:29+00:00"
-    },
-    {
-      "titulo": "Cadem: 70% cree que Gobierno de Kast no tiene un plan claro y 61% considera que la delincuencia ha aumentado - El Desconcierto",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcGtaa0F4bDBhSWZvc19mXzEyVFZYOEQ4Rl9ZVXl0OTJsUWNNSG1fRkk2SlZZaFh6SkFZNGlxS0MxTGltdTU2Zm5LMXdRcFRGZndhSUpnUXdrMVBXVXN4SWRSc2ZhdXNLUTU1UTJRaVhKLUJmUERsckVxdXRWSm9hOS02aU5LcDQ5Y1RSLW54UGRDYXNmUWZJU19MaTB5a05yNGRJMExyS3pwSW9aLWdSSlg0aTM0T1NhNVNFRE10OEl0VUMwZHNFY3U4UFRFeEFQbExjSTRrc2JTX2xwY0tzQkN3?oc=5",
-      "fuente": "El Desconcierto (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Cadem: 70% cree que Gobierno de Kast no tiene un plan claro y 61% considera que la delincuencia ha aumentado&nbsp;&nbsp;El Desconcierto",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-07T13:10:00+00:00"
-    },
-    {
-      "titulo": "Siguen malas noticias para la dupla Kast-Quiroz y para los chilenos: IPC sube más de lo esperado en noviembre y la inflación anual alcanza su mayor nivel de 2026 cercano a 5%",
-      "link": "https://cambio21.cl/pais/siguen-malas-noticias-para-la-dupla-kast-quiroz-y-para-los-chilenos-ipc-sube-mas-de-lo-esperado-en-noviembre-y-la-inflacion-anual-alcanza-su-mayor-nivel-de-2026-cercano-a-5-6b16ae0659a9581c1a223a06",
-      "fuente": "Cambio21",
-      "region": "Nacional",
-      "resumen": "",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-07T13:04:21+00:00"
-    },
-    {
-      "titulo": "Suguen malas noticias para la dupla Kast-Quiroz y para los chilenos: IPC sube más de lo esperado en noviembre y la inflación anual alcanza su mayor nivel de 2026 cercano a 5%",
-      "link": "https://cambio21.cl/pais/suguen-malas-noticias-para-la-dupla-kast-quiroz-y-para-los-chilenos-ipc-sube-mas-de-lo-esperado-en-noviembre-y-la-inflacion-anual-alcanza-su-mayor-nivel-de-2026-cercano-a-5-6b16ae0659a9581c1a223a06",
-      "fuente": "Cambio21",
-      "region": "Nacional",
-      "resumen": "",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-07T13:04:21+00:00"
     }
   ]
 }
