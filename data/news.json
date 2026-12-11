@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-11T01:16:34.721776+00:00",
+  "actualizado": "2026-12-11T01:31:34.900302+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Gobierno de Chile expresa sus condolencias a Paraguay tras temporal que dejó víctimas fatales - Radio Agricultura",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOWZsWXB3OVRkOHhaYjAxUXZMUzBXQzctaVh2elhmZi1EUmJLX0RYNVB3ZU5lb2Z5RzhWQUdDZHg0LW1XeDFldHU1ZXZ5bGVZdXh4TjBIdXJGNGM2RE1VU3FseWFuZ05mMloyQUFzbkJ2akdwaXhsZFlQWnE0SldGTjBwUWdyWUFHaXhBNEZ0NmN1ZGl6bFcwa0JiVXV0cUpCWWlQYjQyemtjZWxhallQRmZqVmIxMWROTTM3Rm5DVm9raDQ1cy01d2hMQUxpYkUtQ2JTOWVUc0lyTzhpVGdmbVRWenBBR3FP?oc=5",
+      "fuente": "Radio Agricultura (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Gobierno de Chile expresa sus condolencias a Paraguay tras temporal que dejó víctimas fatales&nbsp;&nbsp;Radio Agricultura",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-11T00:35:54+00:00"
+    },
     {
       "titulo": "Milei negó ingreso a Argentina a diputado español Enrique Santiago, invitado a Encuentro del Grupo de Puebla",
       "link": "https://www.elciudadano.com/latinoamerica/milei-nego-ingreso-a-argentina-a-diputado-espanol-enrique-santiago-invitado-a-encuentro-del-grupo-de-puebla/12/10/",
@@ -240,6 +251,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-10T20:45:48+00:00"
+    },
+    {
+      "titulo": "Servel colaboró en elección de Centro de Alumnos del Instituto Politécnico de Osorno. - Servicio Electoral de Chile",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NcHoydEtZSDB4bE83U2RwVUsycVFYSXpJOEM3WVQ4UHVOeWR4ZU5kSF9VSm1QY1o5WENaNnBteTktTEpsZ25mRmpqaFpIcXB3aVdaT3NZMnA2MXpKOGxicEEzTTBTc0ctbWVrb1lpbnhGUQ?oc=5",
+      "fuente": "Servicio Electoral (Servel, vía Google News)",
+      "region": "Nacional",
+      "resumen": "Servel colaboró en elección de Centro de Alumnos del Instituto Politécnico de Osorno.&nbsp;&nbsp;Servicio Electoral de Chile",
+      "categorias": [
+        "Servicio Electoral"
+      ],
+      "fecha": "2026-12-10T20:38:32+00:00"
     },
     {
       "titulo": "The Economist reportó descontento con Kast en \"personas de todas las tendencias políticas\"",
@@ -5613,28 +5635,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-06T13:36:32+00:00"
-    },
-    {
-      "titulo": "“Es un halago ser nombrado como posible carta, pero lo descarto”: Cristián Monckeberg se baja de la carrera por suceder a Poduje en Vivienda",
-      "link": "https://www.theclinic.cl/2026/12/06/es-un-halago-ser-nombrado-como-posible-carta-pero-lo-descarto-cristian-monckeberg-se-baja-de-la-carrera-por-suceder-a-poduje-en-vivienda/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "El exministro de Vivienda del segundo gobierno de Sebastián Piñera descartó a The Clinic la posibilidad de retornar a la cartera, argumentando que actualmente está concentrado en sus actividades académicas y familiares. Junto con bajarse de la lista de posibles sucesores de Iván Poduje, el expresidente de RN planteó la necesidad de realizar un cambio de gabinete y un ajuste en el diseño político d",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-06T13:31:21+00:00"
-    },
-    {
-      "titulo": "Criteria: Aprobación de Kast cae al 22% y desaprobación sube al 70% - Teletrece",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeHI5SVptNWxfSzl3NlM5bGp0SmhjaDFSd1JNVm16RXhDakdJOEk1ZnlGbTByQVBCbXBzZUwzWXNvbEhRM3V4UDVqdVZRcHJWc1dLQmVTb2JrQmNRcEljUExkdFNWaXF3X2NFbW9MTGoxcXNoVWhjb1lhVkc2SDcyUlJxWmxVWlY0UkMzREhQLTlSa0U0S1YxYkR5Z3kxSGJfMVJBSFY2ZHc?oc=5",
-      "fuente": "T13 (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Criteria: Aprobación de Kast cae al 22% y desaprobación sube al 70%&nbsp;&nbsp;Teletrece",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-06T13:28:00+00:00"
     }
   ]
 }
