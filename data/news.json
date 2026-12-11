@@ -1,7 +1,20 @@
 {
-  "actualizado": "2026-12-11T03:01:31.679142+00:00",
+  "actualizado": "2026-12-11T03:16:27.549078+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Parisi sugiere usar recursos del Fondo de Cesantía para ayudar a desempleados",
+      "link": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/parisi-sugiere-usar-recursos-del-fondo-de-cesantia-para-ayudar-a/2026-12-10/235519.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Tras el portazo del Gobierno a la idea de un retiro extraordinario de dineros de las AFP orientado a personas desempleadas, impulsada por el Partido de la Gente (PDG), el fundador de esa colectividad, Franco Parisi, pidió a evaluar una propuesta similar en base a recursos del Fondo de Cesantía.\nMás temprano, el ministro de Hacienda, Jorge Quiroz, recordó \"las consecuencias en la inflación\" que ten",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-11T02:55:19+00:00"
+    },
     {
       "titulo": "La UDI de Ñuble mide fuerzas: los históricos desafían el liderazgo de Gustavo Sanhueza",
       "link": "https://ladiscusion.cl/la-udi-de-nuble-mide-fuerzas-los-historicos-desafian-el-liderazgo-de-gustavo-sanhueza/",
@@ -5625,17 +5638,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-06T14:03:34+00:00"
-    },
-    {
-      "titulo": "Aprobación de Kast cae al 22% en Criteria y un 74% duda de que el Gobierno pueda concretar su “cambio radical” - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbWNUbEpfVHllLTZLWVB2bEJ1VzhDU0VxQ1g3b21TQVkxNzBZZjFVaE1DeXJpMVdSeGstR2N4R0xWUVNQbFFla0NBeVFza2NUZnBueEQ1RG5JeGgtZTYwLU9mLS1pX1ZreWFKalNsMnhnVTlSVDVocEdCa1MyaU9HLWhGdk5fUGsxQkNVbFpyWXhYMlpDanJGQS1MUDRsczZKTVJYeQ?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Aprobación de Kast cae al 22% en Criteria y un 74% duda de que el Gobierno pueda concretar su “cambio radical”&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-06T13:50:25+00:00"
     }
   ]
 }
