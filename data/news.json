@@ -1,7 +1,31 @@
 {
-  "actualizado": "2026-12-12T12:46:15.984558+00:00",
+  "actualizado": "2026-12-12T13:01:21.698862+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Senadores del Socialismo Democrático rechazan críticas del Gobierno contra Vlado Mirosevic por agenda de seguridad - Universidad de Chile",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNXlQRWpSczd4WnM1bmRXdlMtUWhoTEp0NUZkbjVOaEVfMkNaSWRaRVp6UnotUFdlTXk0d05XWVZFNURocndZY1FWZnNyRzlUak5SSm45UVp4cFVoQWx6YVQtbkRHQ1BETzRTUmRJNkl1cmJvbnNKV3VFamUzNlI1cUpMRkRzYmxIMGx6Z2Eya1dOM2VsbjQtbnJyUzlPY0VTX3l3QXN6ZEt4dUZYUlVMUmVORkJEY05SbHdhNkxsMkxSMmtRU3FzSVJaN3A5V1VQRGhFR3JmVEticWNOOWZhMlFLdVc?oc=5",
+      "fuente": "Radio Universidad de Chile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Senadores del Socialismo Democrático rechazan críticas del Gobierno contra Vlado Mirosevic por agenda de seguridad&nbsp;&nbsp;Universidad de Chile",
+      "categorias": [
+        "Senadores"
+      ],
+      "fecha": "2026-12-12T12:56:13+00:00"
+    },
+    {
+      "titulo": "Analista: Chile Vamos quiere que el Gobierno entienda que no está controlando crisis del desempleo",
+      "link": "https://www.cooperativa.cl/noticias/pais/politica/chile-vamos/analista-chile-vamos-quiere-que-el-gobierno-entienda-que-no-esta/2026-12-12/094820.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Alejandro Olivares, director del posgrado de la Facultad de Gobierno de la Universidad de Chile, abordó en Cooperativa la presión que ha surgido desde Chile Vamos hacia el Ministerio de Hacienda para impulsar un plan proempleo distinto y de carácter urgente frente al alza de la desocupación.\nEn conversación con El Diario de Cooperativa, el analista político explicó que la coalición que reúne a RN,",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-12T12:48:20+00:00"
+    },
     {
       "titulo": "Futura planta de tratamiento de agua en Lican Ray enfrenta a empresa con vecinos y gobernador regional - El Desconcierto",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX0xnZk5nZDZFeGtCdmRPcko5elVGMEg1dFlvT2NHa2hCSXI5SFFhTGVyUU9LZkR4MUZkX3BTbXV5V2lxbXAtU0N3bkROVHdTNXhFRmlyUm16NGVGT3B5dGs2Y2xiajExMXlkUi1US281MVlKekFoTjRZSkJkM1FFaG5fQWJJSXF5SU5aLTcyc1NINEZmN0N4VVFZV2lNOU9zUXVPc0FwYkFpckdpUXJIMnA0RG5WYjcxbFNtaktPNEhJOTZnVVBoS0I2R0MwcVMyWGVn?oc=5",
@@ -5609,28 +5633,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-07T19:47:12+00:00"
-    },
-    {
-      "titulo": "Diputado Montalva se suma a las críticas contra casinos online: \"Le roban la plata a la gente\" - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONzRZZmlkbGVEZ1gtdURxZ1BTbDIydVJiWjFZX3NqTzdnTEJ0Q2trSUlueDNpU0Z1aG5XdjBiR3YwV2h1cnQzWnBLbVhOcDdMNUszMmR3dkJqNmFIMjVLdVkzWWdvd2xoeW9qamVpd0JkSWJLcFd4aHBCWXBQODlWUzk1LXlxVTBINnIwVU9QekdXWVBYdFphOHVIbURpM0RsT3p2UXdpcmtKaXc0QzJmQmxMWmphRE1sRUpCSU9GNm5Hc1dFaTBxMGdDS2k5aUxXUVE2eXNtUFowcHhSYWRGYWJTanhUQWVMRXpfb1oyaXhINklUT2ZRaWxYQ0UtczczMmpmdlM3cw?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Diputado Montalva se suma a las críticas contra casinos online: \"Le roban la plata a la gente\"&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-07T19:40:32+00:00"
-    },
-    {
-      "titulo": "Plan Salmón 2050 propone incluir en el plan de 100 días de Kast medidas para destrabar las concesiones con aprobación ambiental - Diario Financiero",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZFUzVGg1Qm9EOGJuYW01R0NqS00wcUFCU3c5LWllZkthMy1KNE9pci16RXQxaklSTWpTQ1M4aElxSEZIZHVMTTR3RUNBTl83MWtwQnlYaXFlMjRMZTdTSjZremJJc3loTEowNTA3ZmNwcHBTUk5MajFleWZyWnhiaXpBWHQ4V2MzR0NoVkNCSzRFVHZHdlFUR1hQVmlCb2NrZ1ZSSXFBekRIQW9sM2JBMUpIVnJIMlB1?oc=5",
-      "fuente": "Diario Financiero (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Plan Salmón 2050 propone incluir en el plan de 100 días de Kast medidas para destrabar las concesiones con aprobación ambiental&nbsp;&nbsp;Diario Financiero",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-07T19:30:00+00:00"
     }
   ]
 }
