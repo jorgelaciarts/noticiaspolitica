@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-12T13:31:32.351661+00:00",
+  "actualizado": "2026-12-12T13:46:19.855299+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Piden acelerar proyecto para construir nueva cárcel regional",
+      "link": "https://ladiscusion.cl/piden-acelerar-proyecto-para-construir-nueva-carcel-regional/",
+      "fuente": "La Discusión (Chillán)",
+      "region": "Ñuble",
+      "resumen": "El traslado del actual recinto penitenciario fuera del centro de Chillán y la construcción de una nueva cárcel regional requieren avances concretos y plazos definidos, según planteó el consejero regional por Diguillín, Mario Urra. La autoridad solicitó al Gobierno agilizar las gestiones de los ministerios de Justicia y Obras Públicas para materializar el proyecto, señalando [&#8230;]",
+      "categorias": [
+        "Consejeros regionales"
+      ],
+      "fecha": "2026-12-12T13:35:42+00:00"
+    },
     {
       "titulo": "«El Gobierno demostró total incapacidad»: Parlamentarios de oposición llaman a votar a favor del IFE para desempleados y respaldar a las familias",
       "link": "https://www.elciudadano.com/actualidad/el-gobierno-demostro-total-incapacidad-parlamentarios-de-oposicion-llaman-a-votar-a-favor-del-ife-para-desempleados-y-respaldar-a-las-familias/12/12/",
@@ -373,6 +384,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-11T19:58:10+00:00"
+    },
+    {
+      "titulo": "“Llegó a estar 13 veces sobre la norma”: Alcalde Alessandri y contaminación del Mapocho - ADN Radio",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiZlRzUHZ5RzhKWUZ4QXRaakxybG80ZlB2RWFTU0U3M0xKVFk4dkdfWUNIYWdTbVZrSmJuRkc4eDc5cUt6elFETjJvdkdoNllXZmljSFh1aFZwNVgxSjRPbEZvcUZCckh3ZDNONUVlQUZvVDd0Vnc?oc=5",
+      "fuente": "ADN Radio (vía Google News)",
+      "region": "Nacional",
+      "resumen": "“Llegó a estar 13 veces sobre la norma”: Alcalde Alessandri y contaminación del Mapocho&nbsp;&nbsp;ADN Radio",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-11T19:56:05+00:00"
     },
     {
       "titulo": "Gobierno de Kast suma 15 vuelos de expulsión y cifra en más de 14 mil las salidas voluntarias en 2026 - BioBioChile",
@@ -5611,28 +5633,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-07T21:06:31+00:00"
-    },
-    {
-      "titulo": "Concejo de Chillán pide reforzar Obras y resolver compra de terreno para cementerio en presupuesto 2027",
-      "link": "https://ladiscusion.cl/concejo-de-chillan-pide-reforzar-obras-y-resolver-compra-de-terreno-para-cementerio-presupuesto-2027/",
-      "fuente": "La Discusión (Chillán)",
-      "region": "Ñuble",
-      "resumen": "Un presupuesto municipal de $68.175 millones para 2027, equivalente a un incremento de 1,9% respecto del año anterior, se encuentra bajo análisis del Concejo Municipal de Chillán, cuyos integrantes han analizado partidas de cara a su votación el 15 de diciembre. Las prioridades, por parte del municipio, han sido fortalecer la salud primaria, la seguridad, [&#8230;]",
-      "categorias": [
-        "Concejales"
-      ],
-      "fecha": "2026-12-07T21:03:26+00:00"
-    },
-    {
-      "titulo": "Forbes Chile reconoce a la Presidenta del Servel como una de las Mujeres Poderosas 2026 - Servicio Electoral de Chile",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa2R5NXdUVlNJZWlRRmVTd2NrY292T1IwQ2h2NGg1eFlIS0I1NXdvZ3E4VWVTeW9sQmZfZHpNZnl5aEVJWVJCbUVONU1TZ0FBVW5INnd3aGl5TC1VZzBwOFFxUXpaRUMxbDlqR1V1ZG4wRTE4ZUJOczVoNjR4YUk2SzUwQU1OSk5QRkI0YnBPbW9DNW02RHJ5TUZELURfNmZfbjFablh4cllZRGUzTWlfc1NuN09rRDFMZnh6QmplRTVRX1Nj?oc=5",
-      "fuente": "Servicio Electoral (Servel, vía Google News)",
-      "region": "Nacional",
-      "resumen": "Forbes Chile reconoce a la Presidenta del Servel como una de las Mujeres Poderosas 2026&nbsp;&nbsp;Servicio Electoral de Chile",
-      "categorias": [
-        "Servicio Electoral"
-      ],
-      "fecha": "2026-12-07T20:39:43+00:00"
     }
   ]
 }
