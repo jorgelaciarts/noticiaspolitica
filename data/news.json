@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-12T15:46:33.771881+00:00",
+  "actualizado": "2026-12-12T16:01:32.964408+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Gobierno de Milei removió a jefe de la Fuerza Aérea que llamó a \"mantener control\" argentino en el Estrecho",
+      "link": "https://www.cooperativa.cl/noticias/mundo/argentina/javier-milei/gobierno-de-milei-removio-a-jefe-de-la-fuerza-aerea-que-llamo-a/2026-12-12/123440.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El gobierno de Javier Milei destituyó al comandante en jefe de la Fuerza Aérea de Argentina, Javier Valverde, que en agosto desató controversia diplomática en nuestro país por llamar a \"mantener y hacer presencia\" trasandina en el Estrecho de Magallanes.\nLa remoción de Valverde se da luego que el ministro de Defensa argentino, Carlos Presti, comunicara en la red social X la aprobación de la reestr",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-12T15:34:40+00:00"
+    },
     {
       "titulo": "Alcalde de Copiapó cuestiona fallo que lo obliga a pagar más de $668 millones junto a otros funcionarios: “No estuvo exento de vicios” - CNN Chile",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcXR0MWY1RndUZmhYUVpRbE4xVnU4ek9RQlFEdmtfTVg5MzRXNlFMUjNnSkU0cjRDYmQ4ejlUc0Z0QVNVaGRJSksxazlKY2dpWHpEdUNacXZTR2dRSkVEN042Q1BWNXdvVF83bGpTVWlkV04yN2plS3ZRQVh0Rl9UZFpReDFJQ1BkUEJ1UzdpZWMtS1VPSVRXRXdrSnNWQmFDVlpQdmwxZVNnWDVXbWgyZ0pNV3FjRjg5WW9pLU4zVVZ0WHN2TW5xaVFpUWFSLTA2SU92QUw4X0x6Sl9FWWw1Szk4Yk5YVFRiaVpDUGtGazZiMjg?oc=5",
@@ -12,6 +23,17 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-12T15:25:01+00:00"
+    },
+    {
+      "titulo": "Presidente del Partido Comunista, Lautaro Carmona, llama a redoblar la solidaridad con Cuba - Crónica Digital",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS2trc1Z2N1J5QXg0c3VVVTVHcGtfT3R4SHMzYU1xdVBLWjRtTUxBZ3o3cHdEaHdDZk9rcUlkTjhibDVma0UzSU85VjNfbGN5em40Mm9BNEFTUDVVNWVCcjhfb01Zc01YTldObVFYMHZJOWdKdFRreHVDcmVSZUtDOXp6WFBGckhDZURsN0hUby1uVWVaOE0yeV9vZWJRUnF1WnRUa21NWUE0Y21BSElrWmRCYlR0ak0?oc=5",
+      "fuente": "Crónica Digital (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Presidente del Partido Comunista, Lautaro Carmona, llama a redoblar la solidaridad con Cuba&nbsp;&nbsp;Crónica Digital",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-12T15:22:57+00:00"
     },
     {
       "titulo": "Jorge Alessandri (UDI), presidente de la Cámara, a favor de legalizar casinos ilegales - BioBioChile",
@@ -5612,28 +5634,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-07T22:05:03+00:00"
-    },
-    {
-      "titulo": "La carrera por suceder a Poduje: los nombres que suenan, los que se bajaron y el perfil que busca Kast para Vivienda",
-      "link": "https://www.theclinic.cl/2026/12/07/la-carrera-por-suceder-a-poduje-los-nombres-que-suenan-los-que-se-bajaron-y-el-perfil-que-busca-kast-para-vivienda/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "Tras la abrupta salida del arquitecto del Minvu, el Gobierno se dio plazo hasta este miércoles para anunciar a su reemplazante. Entre los favoritos estaban Cristián Monckeberg y Pablo Allard, pero según ha conocido The Clinic ambos declinaron asumir. Otra de las opciones que se barajan es ratificar a la subsecretaria Natalia Aguilar en el cargo. \nThe post La carrera por suceder a Poduje: los nombr",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-07T21:28:18+00:00"
-    },
-    {
-      "titulo": "Diputado Tapia pidió al Gobierno más inyección en la minería, \"ya que su retorno es muy potente\"",
-      "link": "https://www.cooperativa.cl/noticias/economia/sectores-productivos/mineria/diputado-tapia-pidio-al-gobierno-mas-inyeccion-en-la-mineria-ya-que-su/2026-12-07/181837.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-07T21:18:37+00:00"
     }
   ]
 }
