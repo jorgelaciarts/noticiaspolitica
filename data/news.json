@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T17:16:28.797077+00:00",
+  "actualizado": "2026-12-12T17:31:26.143053+00:00",
   "total": 500,
   "items": [
     {
@@ -12,6 +12,29 @@
         "Diputados"
       ],
       "fecha": "2026-12-12T17:08:49+00:00"
+    },
+    {
+      "titulo": "SMA citó a Anglo American para que entregue antecedentes de Los Bronces",
+      "link": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/sma-cito-a-anglo-american-para-que-entregue-antecedentes-de-los-bronces/2026-12-12/134525.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "La Superintendencia de Medio Ambiente (SMA) citó a ejecutivos de Anglo American por la emergencia ocurrida en la minera Lo Bronces, que contaminó el Río Mapocho, en el marco del sistema frontal que afecta a la Región Metropolitana.\nEl superintendente de Medio Ambiente, Manuel Ibarra, precisó que durante la jornada se realizó la séptima \"visita inspectiva al proyecto Los Bronces por la contingencia",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-12T16:45:25+00:00"
+    },
+    {
+      "titulo": "En su debut como ministro, Rolando visitó Penco y prometió mantener los plazos de reconstrucción",
+      "link": "https://www.cooperativa.cl/noticias/pais/vivienda/en-su-debut-como-ministro-rolando-visito-penco-y-prometio-mantener-los/2026-12-12/134305.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "En una de sus primeras actividades, el nuevo ministro de Vivienda, Guillermo Rolando, visitó la comuna de Penco y la localidad de Lirquén (Región del Biobío) y prometió que se mantendrán los plazos estipulados de reconstrucción tras los incendios ocurridos a mediados de enero.\nEl ingeniero civil, que sucedió oficialmente el miércoles al removido Iván Poduje, se reunió con el alcalde Rodrigo Vera y",
+      "categorias": [
+        "Presidente",
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-12T16:43:05+00:00"
     },
     {
       "titulo": "Futura planta de tratamiento de agua en Lican Ray genera alerta entre vecinos y gobernador regional - El Desconcierto",
@@ -5609,29 +5632,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-07T22:15:21+00:00"
-    },
-    {
-      "titulo": "Revelan que Comisión de Seguridad Ciudadana presidida por diputado republicano Cristián Araya no sesiona hace 3 semanas",
-      "link": "https://www.elciudadano.com/chile/revelan-que-comision-de-seguridad-ciudadana-presidida-por-diputado-republicano-cristian-araya-no-sesiona-hace-3-semanas/12/07/",
-      "fuente": "El Ciudadano",
-      "region": "Nacional",
-      "resumen": "El Ciudadano\nUn reporte del medio Contrapoder reveló que la Comisión de Seguridad Ciudadana de la Cámara, presidida por el diputado del Partido Republicano, Cristián Araya, no sesiona hace 3 semanas, y como la próxima sesión está fijada para el 14 de diciembre, se completará un mes entero sin sesiones. El dato no es menor, dado los [&#8230;]\nLa entrada Revelan que Comisión de Seguridad Ciudadana p",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-07T22:10:38+00:00"
-    },
-    {
-      "titulo": "Senador Espinoza (PS) respalda a Poduje tras su salida del Ministerio de Vivienda - Teletrece",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ000OVNCZ0U5bjhodllSMld3Sk00Rkd0UU9MdjlqVGdoQ3ZPVWFFMWlhdWQ1LTVBQkpBUUZiRm5lblU3LV8yczd3LVpZMVJmdUNsMndWc0hoenlsY1VrRGZHMFQ5dzVKb3AyaDFKcGxLWEJEOFJOZi1fZjNvQUliMnkyVEQ0QkJhSTBsUkNUVzYzU1NQMmFQRng0YkZhaEdXS1V3VmNKOXo4VW40NUVmb1lORHFKeDdXSHRwSw?oc=5",
-      "fuente": "T13 (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Senador Espinoza (PS) respalda a Poduje tras su salida del Ministerio de Vivienda&nbsp;&nbsp;Teletrece",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-07T22:10:00+00:00"
     }
   ]
 }
