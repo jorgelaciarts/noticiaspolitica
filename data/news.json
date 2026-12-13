@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T19:16:35.674661+00:00",
+  "actualizado": "2026-12-13T19:31:30.672945+00:00",
   "total": 500,
   "items": [
     {
@@ -484,6 +484,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-13T07:04:18+00:00"
+    },
+    {
+      "titulo": "Term browse - Resultados de elecciones - Archivo Histórico Servel",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMHVDNVhCMXlraFIwZ0QwaE1GYW10WEkyZ09zQVY4UkhVZEgxbU9CLUNWTWUtMGt0LUlUbXdoVUM1QzlSdDQtX0J3dEVNbU00ZTJaenptV3BoZlh1aVVhNWRac3p3RlBYTzJXOGlFUDZhZHlqTmNPT0dCenBzM2NIUXJCRlNuc3dyTmpSQTFKMHNjQWhsWGt5WXFuQldZRzF4M1FVZlIxVUQ3akVXZmgtOXkyS2FLZU5E?oc=5",
+      "fuente": "Servicio Electoral (Servel, vía Google News)",
+      "region": "Nacional",
+      "resumen": "Term browse - Resultados de elecciones&nbsp;&nbsp;Archivo Histórico Servel",
+      "categorias": [
+        "Servicio Electoral"
+      ],
+      "fecha": "2026-12-13T05:45:09+00:00"
     },
     {
       "titulo": "Luisa Durán critica a Boric por gesto hacia Ricardo Lagos y cuestiona a la izquierda: \"Los veo medio perdidos\" - Teletrece",
@@ -5620,18 +5631,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-09T11:14:59+00:00"
-    },
-    {
-      "titulo": "Sigue minuto a minuto el tercer cambio de gabinete de José Antonio Kast tras la salida de Poduje - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM19WYjlnamx2clVZUGN0Y2h1NkxwT0xvQ1MydzVXVzRQS3BqWTV3eUFkSVUxdUNXV0lRX0RORmVYd0Q1dEVXWFcxb2xCQmd1dUF6NWtJbGRpLTVuaWRVa3ZkVVd2SXZEYzF6b3JsZGdCclZPTU1CeHpHZ0trZlVrM3pHblM5dGFkNmRPOHhTLU5zY0RWcm9WZFg0eDBVTnBDNVdGZkZMdFF6V0RlblRRQnk5U3lYSVhvQXJKUk1VNWUydjZ3QUk4V3dlVTZicmtldXptQ214XzhQWWdRU0d1ejd6b01rRXV2UjluOURKbmg5ZFN2UVFF?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Sigue minuto a minuto el tercer cambio de gabinete de José Antonio Kast tras la salida de Poduje&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-09T11:13:41+00:00"
     }
   ]
 }
