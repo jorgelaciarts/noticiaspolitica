@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T18:16:16.841469+00:00",
+  "actualizado": "2026-12-13T18:31:16.706738+00:00",
   "total": 500,
   "items": [
     {
@@ -52,6 +52,17 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-13T17:07:18+00:00"
+    },
+    {
+      "titulo": "Kast sin contener la caída: desaprobación según Criteria llega al 72% - El Mostrador",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU2c4Yk1INFBna3pJNlhvUWpiNXNScWg0b0VwT1FiN3QzbElaZ1NTX016U1d1bFd2TUpsNGxvdHQtaXJZRlBvR1VsNFhSN0NOZFk2OTVoNDRUZnVjN191Ul9mZXM5ZEJra2duUGpjVERLRi1JN1pjMnZkOUphTGZfZVVTSHp5STVXY25nNWlyOXZYU3RqNFd4eG5EeE5weXFvZ2lDNUNaTm83ME1XQ3FHMEhkYUozRllTY19uTXl3?oc=5",
+      "fuente": "El Mostrador (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Kast sin contener la caída: desaprobación según Criteria llega al 72%&nbsp;&nbsp;El Mostrador",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-13T17:00:02+00:00"
     },
     {
       "titulo": "Raúl Soto apuesta por un “progresismo 2.0” y adelanta un relanzamiento de la oposición para 2027 - Radio Pauta 100.5",
@@ -5621,18 +5632,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-09T11:13:41+00:00"
-    },
-    {
-      "titulo": "Ana Mayorga destaca recuperación financiera  y aumento de inversiones en Natales",
-      "link": "https://laprensaaustral.cl/2026/12/09/ana-mayorga-destaca-recuperacion-financiera-y-aumento-de-inversiones-en-natales/",
-      "fuente": "La Prensa Austral (Punta Arenas)",
-      "region": "Magallanes",
-      "resumen": "Entre los proyectos relevantes mencionó la avenida España, cuya inversión alcanza los $4.500 millones y que se encuentra en la última etapa de evaluación. Una positiva evaluación hizo la alcaldesa de Natales, Ana Mayorga, de sus dos años al frente del municipio natalino. Durante la última sesión del Concejo Municipal, aseguró que “hemos ido avanzando...",
-      "categorias": [
-        "Concejales",
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-09T11:06:44+00:00"
     }
   ]
 }
