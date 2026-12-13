@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T07:31:26.761086+00:00",
+  "actualizado": "2026-12-13T07:46:20.264373+00:00",
   "total": 500,
   "items": [
     {
@@ -58,6 +58,17 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-13T01:06:47+00:00"
+    },
+    {
+      "titulo": "Evelyn Matthei cuestiona las opciones que llegaron a segunda vuelta - Radio Agricultura",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWVNKUGdvUkVmeThqM1R5N2ZGVWhfWEZqbk9BUjJ5SmRSR1F6RVVNVEY5SkVvYmp5NWdJcV90QWlyR3dfQzNYbGpQaWh5YVJ5OGhrVzBRaC1ISDQ2bXBrTklKUnU1WmtnZE1QYV9wX0xpOWNfU0U2Q0RJREl0UFc5MXhUV1dEMnJVbTJrX3lQUUM0RTZFTGs1c3NKblFNS3ZjZ0ZrOHFra0tudTVHVDNfOWxOWGpkcTd5TFdxaw?oc=5",
+      "fuente": "Radio Agricultura (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Evelyn Matthei cuestiona las opciones que llegaron a segunda vuelta&nbsp;&nbsp;Radio Agricultura",
+      "categorias": [
+        "Elecciones"
+      ],
+      "fecha": "2026-12-13T01:02:05+00:00"
     },
     {
       "titulo": "Luisa Durán critica a la izquierda, habla de la relación Boric-Lagos y rechaza eventuales repostulaciones: “No creo que sea bueno que la gente vuelva” - ADN Radio",
@@ -5624,17 +5635,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-08T13:34:54+00:00"
-    },
-    {
-      "titulo": "Mejoran sectores rurales de Bulnes con nuevas áreas verdes y luminarias solares",
-      "link": "https://ladiscusion.cl/mejoran-sectores-rurales-de-bulnes-con-nuevas-areas-verdes-y-luminarias-solares/",
-      "fuente": "La Discusión (Chillán)",
-      "region": "Ñuble",
-      "resumen": "El Gobierno Regional y la Municipalidad de Bulnes inauguraron tres obras que buscan mejorar la calidad de vida, la seguridad y los espacios de encuentro de los vecinos de distintos sectores rurales de la comuna. El jefe regional de Seguridad y Emergencias, Álvaro Rivas, realizó un balance de la jornada. “Estuvimos en la Villa Los [&#8230;]",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-08T13:19:29+00:00"
     }
   ]
 }
