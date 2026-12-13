@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-13T10:46:13.339167+00:00",
+  "actualizado": "2026-12-13T11:01:30.102348+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Concierto gratuito reunió a los amantes del tango",
+      "link": "https://laprensaaustral.cl/2026/12/13/concierto-gratuito-reunio-a-los-amantes-del-tango/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "Con la presentación del trío regional Chauchalayuta y la participación de parejas de bailarines locales, la Municipalidad de Punta Arenas conmemoró el Día del Tango con un concierto gratuito realizado en el Centro Cultural Municipal Claudio Paredes Chamorro. La actividad se desarrolló por cuarto año consecutivo y reunió a aficionados de esta expresión musical y...",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-13T11:00:49+00:00"
+    },
     {
       "titulo": "Gobernador Flies advierte que una detención del Danstar pondría  en riesgo el control de la boca oriental del estrecho de Magallanes",
       "link": "https://laprensaaustral.cl/2026/12/13/gobernador-flies-advierte-que-una-detencion-del-danstar-pondria-en-riesgo-el-control-de-la-boca-oriental-del-estrecho-de-magallanes/",
@@ -5621,17 +5632,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-08T18:01:24+00:00"
-    },
-    {
-      "titulo": "Ministro Arrau reitera críticas a Vlado Mirosevic y acusa que no respeta urgencias en la agenda de seguridad - Universidad de Chile",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSjlMSjNnUGktQTVISXZxcWpBa181czBfUW9icDR1MWNUelRDdmpPb3AtTXBReUUyYkZzNkEyNHljcXZTZmxXNGJ2V2NEaXJpNGRDRncta2hGcVJfY2N0SF9ETHZHV1dLeGtfUDNTMm10VXdZR2NPYkRCaWVOS1Bfd01vMkw3bndtR1Z2Mmw1SHUxZ2d1eGhGb1hDdi15MTZiOS1xNGlLcVRWOVBGUFkzZk1Sd1JkdGF5ZjZzWUNTdXlLOE51VVJSaWlRVHJZRWNWeVoxc0RiWmx3RWJHbVVxQjByWmtsZw?oc=5",
-      "fuente": "Radio Universidad de Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Ministro Arrau reitera críticas a Vlado Mirosevic y acusa que no respeta urgencias en la agenda de seguridad&nbsp;&nbsp;Universidad de Chile",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-08T16:11:45+00:00"
     }
   ]
 }
