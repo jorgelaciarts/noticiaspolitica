@@ -1,7 +1,51 @@
 {
-  "actualizado": "2026-12-14T22:46:22.064076+00:00",
+  "actualizado": "2026-12-14T23:01:20.967813+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Ministerio de la Mujer en riesgo: La institucionalidad de género es una conquista histórica de las mujeres",
+      "link": "https://www.elciudadano.com/chile/ministerio-de-la-mujer-en-riesgo-la-institucionalidad-de-genero-es-una-conquista-historica-de-las-mujeres/12/14/",
+      "fuente": "El Ciudadano",
+      "region": "Nacional",
+      "resumen": "El Ciudadano\nPor Fabiola Oyarzún, Camila Lazo y Renata Rojas, frente feminista del Frente Amplio En la Región de Valparaíso, acceder a una atención especializada en violencia de género no significa lo mismo para una mujer de Viña del Mar que para una mujer de Petorca, Cabildo o una localidad rural de San Antonio. Las distancias, la [&#8230;]\nLa entrada Ministerio de la Mujer en riesgo: La instituc",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-14T22:50:44+00:00"
+    },
+    {
+      "titulo": "El Coyhaique que sueñan: Niñas y niños del Jardín Sobre Ruedas presentan sus propuestas al alcalde - El Divisadero",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeWg1cFI0WFpERU9iWnVJZjRqYmktUUhhd21WZmN1Q3JELXZmQjVYSlJUajE5cW4yUzQ1VzE1SGpHbU1nMVpkdUxaTjhKM0FKZDRudEo2MlI3dnpTVE14V3J5VFhvZVliSzNvZTNfb1dDN2J1M0J5ZVMyQ3FsVnJzUnBDWTNRR0hHN0ZDcEdYU1UwVDNNVzMzbkhFdFZhVlQ2Yk1ZZ3JJdGhxbDVxY3czanhBT0FhOVJZUHM4aTJ4c2s4X0lhaEFYSUxJVFhzRk1USHZmV3JUc19scHE5Yk50ZUY2a1hUQWZMUDN3VmpLem5mR2FE?oc=5",
+      "fuente": "El Divisadero (Coyhaique, vía Google News)",
+      "region": "Aysén",
+      "resumen": "El Coyhaique que sueñan: Niñas y niños del Jardín Sobre Ruedas presentan sus propuestas al alcalde&nbsp;&nbsp;El Divisadero",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-14T22:47:10+00:00"
+    },
+    {
+      "titulo": "Gobierno de Chile envía sus condolencias a China tras terremoto que dejó más de 60 muertos - CNN Chile",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeThkdVUyTl82bUsyQlloSVpEenA4dWo0akZYT0lXaE10SVMzbmxqQ0FIck5Xd1Fma0tQRGI5VkZxRFU3d1BCQkJZZHZwU1VKbnNjZ2RDaHZTUWVyOXFVV1U5Yk91NURwSUVuUVBrUzhmMWQ5MFFNci10dUNpaktnaVdCYVMzb1ZFenVac1BJTzYyLUEwaG1IbnVCcEluYTNsZzdVcy12a2ZrU3NrbEVjNHJWMlhSOEMxSjhIV2d3?oc=5",
+      "fuente": "CNN Chile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Gobierno de Chile envía sus condolencias a China tras terremoto que dejó más de 60 muertos&nbsp;&nbsp;CNN Chile",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-14T22:44:23+00:00"
+    },
+    {
+      "titulo": "Kast cae al último lugar del ranking de imagen positiva de los presidentes de Latinoamérica: Bukele encabeza la lista - CNN Chile",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObmNpRS0za0NkSnI3UWFNTWh3aEotZ2FjRXp1dF91WlU4QVBXMXA3Nl9zT3FzdVA1bnZJN2l3NTlfZGhXZFBQc1ZxdnE4OFN5TWY4NUc4aGVvUjBXVkdoaHJEVVlIVEZrY0NBZEx6U0xfbmtZSU5fNHdBQ3VIQkJXX1Rjdi1iQi1OV1lfLUZTbXJUUUFrVmpDMzMzS0RjMDlFZjlrWGVlbnJSSmhuVWZ4Z2NKRmh5TjV4RDltMGNUUm9ZVFM5d3Z1YUl2bjdubTZrUG9jSFdRaFZjcG1HT2Noaw?oc=5",
+      "fuente": "CNN Chile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Kast cae al último lugar del ranking de imagen positiva de los presidentes de Latinoamérica: Bukele encabeza la lista&nbsp;&nbsp;CNN Chile",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-14T22:40:14+00:00"
+    },
     {
       "titulo": "Diputada valora respuesta del MOP a requerimientos de vecinos de Alto Baguales - El Divisadero",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVnlMS1lwS3BHLWw1d25QYnlhcVEzbTRRNDJQOUxTYTUtLXgxS0pRZnl5OGlqWEg4M0hTTXZmejIyZVFWOEN2MkJraGtOcWQ2c3VpaW1OMU9yTkVIUlNQeVNZRWU4MDBvMHVBOThHQnZTaGdXMXA2MXpPYjdwMXRoS3g2anN0bHJ2U0hrN1VmMDFjazE4OGktZjc2bmhwakxzZE9pMUdXOFhWaVlxUW1UZGQzQTl3NkRTM3pLTVE2Rlc?oc=5",
@@ -38,6 +82,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-14T22:09:37+00:00"
+    },
+    {
+      "titulo": "Tras fallida acusación contra ministro Rabat: diputados crean comisión investigadora por rebajas de condenas - ADN Radio",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbEhmY0Q2b3JybW5kWDhLMFdXcTh3d3pGNzFkZC1JeGN0Yk1TN1MxdGJnY3VLSGFudnFsTkZvc1lfaWVabkpPNkljS01NZ3FtSEh6LXFmaFBMT19XQ25jWnJBZE14c2Y4Qml4ZVJuR3l4UzdSTkRrS0I2djdyYjdhazduU0hWYnM1dzZiX0M1ZFRIOG9YTjEweEZuRTI4dDJ3NzYzNTdGelctb2h3eEtqLXdZTDBEa084cmswOFViaFdER2ROVThjTFpZMDR3OW5GSF9wZlVnZERkdjDSAe8BQVVfeXFMTm13OVRWU05OY0NyYVo3VXh3dWJEd0ZKRVNkM1BZZXM4NFpwRGo4TDZuUFB5TDJRQmxZcy00WjJIZmtrbXFlVkprZjB0SzJyR0xGQmVnbHVDRmRqNFR0M2hmdTVjSlZxaV9OWTFDcktBV2ZLYUdLR2gyMEhxT2xBYy0xNG5BTDVjLUxudWVpNGk0Z3VoMGxHWUNZYzZEYndyUzJPd1RBZG9jTlRLUmE0SHVvN2pKa3BSbzEyZ1lGbDkwRVZUSHZBQjVJR3pDUlN5ZUk1dkNZckhkU0dqRU1hdFcyejZtZGtxbDU0MENaUVE?oc=5",
+      "fuente": "ADN Radio (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Tras fallida acusación contra ministro Rabat: diputados crean comisión investigadora por rebajas de condenas&nbsp;&nbsp;ADN Radio",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-14T21:49:16+00:00"
     },
     {
       "titulo": "Diputada Macarena Santelices denuncia ataque a su vehículo cuando se dirigía al Congreso Nacional: “Yo solo sentí la explosión” - CNN Chile",
@@ -5610,62 +5665,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-09T23:21:58+00:00"
-    },
-    {
-      "titulo": "Retiro de AFP para cesantes La propuesta del PDG para afrontar el desempleo - Teletrece",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUU1iTXhnaGpXc0hQX0FFUnJGNG00eGppd1ZmTlRrY1VxckNXU01qMlg4RTNIRVZyTDVlYWFPcXp0Z2s0Unp5MGZuWWRoM0RzX1R3OGM3SUxNaGt3dl9LSVBfaURiNFpVZl9RZndGX21SQkRJVHZsUWxpbzgwdDVrbmxsV2hvSlBhUmpTV0RCSkhmcURIUW5IT2V1dS14NURWUXJjZ2pTSGZfM1Q2VEpzeFo0WFk?oc=5",
-      "fuente": "T13 (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Retiro de AFP para cesantes La propuesta del PDG para afrontar el desempleo&nbsp;&nbsp;Teletrece",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-09T23:20:05+00:00"
-    },
-    {
-      "titulo": "PDG cuestiona tercer cambio de gabinete de Kast: “Los constantes cambios reflejan problemas en la conducción política” - Radio Agricultura",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTFNrRnRHTEdHQTZWWkFsckJPNFJ0d0ZhV2xnR1FjOE1FdEdhNElHT1RfSGxHUmxOeDhKU1lhdTJad2xidHRxdDRHTHNxNGhKQ2gyU2o5WHh6SkJJN3Z0UkxORVROaS1rdVhUTl9tcVdDNy11dGNBeHVNVHByT1E0VWljUXMtOHJUUk5QSTdCNkZJcUlCcjVpUEstekRUeVplalB4QWstaFNDSEVTRTdvNHhHX3Z3VGhaQlloOXdGcFhhX0I0Znc0YWFIQXdrR3ZGQWpXckgzRlN3bHBBS0Vmb0dGdElkNnJDVnpqLUwzb3pJU1VoekZ0d1dCVlh3bFZNQnJXTEpR?oc=5",
-      "fuente": "Radio Agricultura (vía Google News)",
-      "region": "Nacional",
-      "resumen": "PDG cuestiona tercer cambio de gabinete de Kast: “Los constantes cambios reflejan problemas en la conducción política”&nbsp;&nbsp;Radio Agricultura",
-      "categorias": [
-        "Presidente",
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-09T23:00:51+00:00"
-    },
-    {
-      "titulo": "PDG propone retiro de fondos previsionales para desempleados y un “Seguro de Cesantía 2.0″ con pagos de $250 mil por seis meses - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaWRkYmlzbVhhVEZIc3REN0N1WVVaVTgtamhicVZYZzFDUjJTX3pudlpUNFFETDZvN0NBeU94WVNNcW85ZjB1OXpMZk5ycklzTUpuYmdsQ1NXVUFPUHhsNG1tR0kxSDNyeThZVkNsQ1o4dW9obWtvbEtFNkZCR1FrbVdEMzZvbjBkZ1lKNVlyVFZlR2xVNUJsZjFKM0FHcU9GVDBMYjRsX2NzazRLbHJ1OGFDb3V6WUlPLTBKVmJFNHFLWlNxRHJyQmd1MGdJc2R0Z3ZZNVVLR2gyWjh4YW5ad1RMbkRYSFp1UXE0akttbnFpaE9NUkRMR3lZTQ?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "PDG propone retiro de fondos previsionales para desempleados y un “Seguro de Cesantía 2.0″ con pagos de $250 mil por seis meses&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-09T22:49:54+00:00"
-    },
-    {
-      "titulo": "PDG propone retiro de fondos previsionales para desempleados y un “Seguro de Cesantía 2.0″ con pagos de $250 mil por seis meses - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaWRkYmlzbVhhVEZIc3REN0N1WVVaVTgtamhicVZYZzFDUjJTX3pudlpUNFFETDZvN0NBeU94WVNNcW85ZjB1OXpMZk5ycklzTUpuYmdsQ1NXVUFPUHhsNG1tR0kxSDNyeThZVkNsQ1o4dW9obWtvbEtFNkZCR1FrbVdEMzZvbjBkZ1lKNVlyVFZlR2xVNUJsZjFKM0FHcU9GVDBMYjRsX2NzazRLbHJ1OGFDb3V6WUlPLTBKVmJFNHFLWlNxRHJyQmd1MGdJc2R0Z3ZZNVVLR2gyWjh4YW5ad1RMbkRYSFp1UXE0akttbnFpaE9NUkRMR3lZTdIBnAJBVV95cUxPZVp3dkZKWEJNZnBPVHV0Nk0tU1hlU2UwUi14WVlCSlJqeXlvR2ZXOE02aDlpR2pCX0pTallOWW1Rc2FPaGdrd0pCUUc3OGZQQkpuQmpIT09iTmNmaDBERkxTTUR5cXJSTkpOZThsRHV2M2ZFZi1wUkNaOTlSU2lPRmdmMmZqcGo2bTZJLW5wRHBvZlZ6aGNkMUhhdFg0UzNTbGkzc19qTE04dU1HOHRGbWp5RnV2Y1VhN0J1QzRCeWY1XzhCZkNPS3pjckVLRXlwZThPMURHWXhfcGtPUWxSVDVPUy1vbkplTzQ3c3pVUGJGUmRmNzB1ZktzcmlSZzdJTFdpUWEwRlVtOXJNUzBBeHBvR1dqVXBaVUZQYw?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "PDG propone retiro de fondos previsionales para desempleados y un “Seguro de Cesantía 2.0″ con pagos de $250 mil por seis meses&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-09T22:49:54+00:00"
-    },
-    {
-      "titulo": "Alcalde Iglesias condena amenazas a funcionarios municipales de Independencia por fiscalizaciones y anuncia querella - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMzhUemRRcW5QXy1OcW0yazBfMDdyaXJiUC1OSTFKZXNuX2xac3EzQ1hoUUZ5N2JmQlhfQzlXeVVEWnJHMzdJZmVYSjYwVFBFaXlpMDdZUXZoYUJ3WnZwZVgtZzAtWnhVZm9raGdZS0U0TnVGbkpGdXcyU2t1YWc3X1RldkdrcklOel9ZZU5ZZnJFOG5XSEJwMUd0S3lhdlZuNXBPOXNKOUhKN3U2cVpfb1I5VGtqMFEwakRsRHplUTZQa0I0cFZ0VmFWOEcwcFM4SFN3dzdGX0s0cEN0X3I0SQ?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Alcalde Iglesias condena amenazas a funcionarios municipales de Independencia por fiscalizaciones y anuncia querella&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-09T22:31:55+00:00"
     }
   ]
 }
