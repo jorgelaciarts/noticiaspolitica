@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-14T17:16:24.310928+00:00",
+  "actualizado": "2026-12-14T17:30:53.164276+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Kast anuncia rebaja de 33,5% en peaje de Quillota de Ruta 60 CH en horario punta",
+      "link": "https://www.lanacion.cl/kast-anuncia-rebaja-de-335-en-peaje-de-quillota-de-ruta-60-ch-en-horario-punta/",
+      "fuente": "La Nación",
+      "region": "Nacional",
+      "resumen": "El Presidente José Antonio Kast anunció este lunes un acuerdo que permitirá reducir en un 33,5% la tarifa en horario punta del peaje troncal de Quillota, ubicado en el Camino Internacional Ruta 60 CH, en la Región de Valparaíso. La iniciativa permitirá disminuir los costos de desplazamiento de más de 78 mil usuarios que circulan [&#8230;]\nThe post Kast anuncia rebaja de 33,5% en peaje de Quillota ",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-14T17:28:15+00:00"
+    },
     {
       "titulo": "A un año de la derrota: el repliegue político de Jeannette Jara y las alternativas electorales que asoman en su futuro político",
       "link": "https://www.theclinic.cl/2026/12/14/a-un-ano-de-la-derrota-el-repliegue-politico-de-jeannette-jara-y-las-alternativas-electorales-que-asoman-en-su-futuro-politico/",
@@ -5642,17 +5654,6 @@
         "Senadores"
       ],
       "fecha": "2026-12-09T18:03:33+00:00"
-    },
-    {
-      "titulo": "Valenzuela desplazado: Lobby de partidos con Kast por Arenas - Ex-ante",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IUzlGWklpUzBTeE1MTG1TN05kMzR3cGNOSjAwbFhlZ0JhbkVCOFNsY011eFdMd1VpX1ZyNkNYdUFsOHhDQlJvRDRmZWdaVjdZZjJ4TzhMSjFXZVFKM0dEcUJfdWNraEFIa0c0a3p2VXdyYnBhelE?oc=5",
-      "fuente": "Ex-Ante (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Valenzuela desplazado: Lobby de partidos con Kast por Arenas&nbsp;&nbsp;Ex-ante",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-09T18:02:30+00:00"
     }
   ]
 }
