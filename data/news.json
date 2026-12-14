@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T06:16:17.630241+00:00",
+  "actualizado": "2026-12-14T06:31:31.412679+00:00",
   "total": 500,
   "items": [
     {
@@ -226,6 +226,18 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-13T20:50:58+00:00"
+    },
+    {
+      "titulo": "Analista Gonzalo Cordero proyecta que Bachelet impulsará una nueva candidatura presidencial de Gabriel Boric - Radio Agricultura",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNzZZQXlEZ1FvbHVpQ1hPRXljY2o5TEpPQ0o0Rnc5VVdSX3ZPWmZVNTY4R183LTZVRm95X0pEOFhNMExJejhFbFM0dHVNeUdQUlVVWHJNdlhGZVJVWkE2UWFkSTZNNmNJSE9JLUhScTF3WFRWS1VDT3ZYSk1WNHlpTEhRdVZjSzJ6TTA3VDdRTGxZM2pnYWp6OGNncEFST3BuMUFVS21zcFR1Zw?oc=5",
+      "fuente": "Radio Agricultura (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Analista Gonzalo Cordero proyecta que Bachelet impulsará una nueva candidatura presidencial de Gabriel Boric&nbsp;&nbsp;Radio Agricultura",
+      "categorias": [
+        "Presidente",
+        "Candidatos"
+      ],
+      "fecha": "2026-12-13T20:24:50+00:00"
     },
     {
       "titulo": "Balance, coordinación y proyección del año 2: Cómo será el cónclave que marcará el aniversario del triunfo de Kast - Emol",
@@ -5626,18 +5638,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-09T12:10:11+00:00"
-    },
-    {
-      "titulo": "Gonzalo Arenas asume como nuevo vocero de Gobierno y Rolando reemplaza a Poduje en Vivienda",
-      "link": "https://ladiscusion.cl/gonzalo-arenas-asume-como-nuevo-vocero-de-gobierno-y-rolando-reemplaza-a-poduje-en-vivienda/",
-      "fuente": "La Discusión (Chillán)",
-      "region": "Ñuble",
-      "resumen": "Durante la mañana de este miércoles, el Presidente José Antonio Kast concretó su tercer cambio de gabinete, oficializando modificaciones en dos carteras de su administración. Claudio Alvarado presentó su renuncia al cargo de ministro secretario General de Gobierno (Segegob). En reemplazo de Alvarado, el Mandatario designó a Gonzalo Arenas, quien hasta ahora se desempeñaba como [&#8230;]",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-09T12:08:56+00:00"
     }
   ]
 }
