@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-14T15:31:23.838446+00:00",
+  "actualizado": "2026-12-14T15:46:28.728433+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Ministro Quiroz cambia de parecer y anuncia nuevas medidas para enfrentar el desempleo tras haber desmentido al presidente de la UDI",
+      "link": "https://www.theclinic.cl/2026/12/14/ministro-quiroz-cambia-de-parecer-y-anuncia-nuevas-medidas-para-enfrentar-el-desempleo-tras-haber-desmentido-al-presidente-de-la-udi/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "Respecto del cumplimiento del primer año de la elección presidencial, la autoridad mostró su optimismo para el próximo año: “Esperamos muchas mejores perspectivas en 2027, cuando empecemos a cosechar todo lo que hemos estado sembrando este año”.\nThe post Ministro Quiroz cambia de parecer y anuncia nuevas medidas para enfrentar el desempleo tras haber desmentido al presidente de la UDI appeared fir",
+      "categorias": [
+        "Partidos políticos",
+        "Elecciones"
+      ],
+      "fecha": "2026-12-14T15:31:40+00:00"
+    },
     {
       "titulo": "Solari acusa \"tozudez\" y \"visiones mesiánicas\" en el Gobierno",
       "link": "https://www.cooperativa.cl/noticias/pais/gobierno/solari-acusa-tozudez-y-visiones-mesianicas-en-el-gobierno/2026-12-14/121147.html",
@@ -5635,18 +5647,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-09T16:05:22+00:00"
-    },
-    {
-      "titulo": "Diputados UDI aumentan presión sobre casas de apuestas en línea y buscan adelantar al gobierno - Diario Financiero",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3VjWlJrSHJndi1hOUljMUVTV0dBdVZKYXBMYVJaZlNySEF2aVNCZEZCUVdSNjBiQnBNcUJYV3pLUkRLZ0g5QzNCOEk5S3k0VC1TV1JlaXE1VlR0Mkw3aFMyRWVtdjdUM1ZPYS16X0JiNlV2V0h0cW1XVmdwODB2YkhUZGFVWno0WlBmZmkzM0lhbGd6MGpRWjNKcDhlUzctd2I1ak5Ta3BpNXk3cmItT2Rmc3k0MmRyb0NZ?oc=5",
-      "fuente": "Diario Financiero (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Diputados UDI aumentan presión sobre casas de apuestas en línea y buscan adelantar al gobierno&nbsp;&nbsp;Diario Financiero",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-09T16:00:00+00:00"
     }
   ]
 }
