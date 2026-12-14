@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T19:01:41.820697+00:00",
+  "actualizado": "2026-12-14T19:16:23.517610+00:00",
   "total": 500,
   "items": [
     {
@@ -24,6 +24,18 @@
         "Presidente"
       ],
       "fecha": "2026-12-14T18:43:46+00:00"
+    },
+    {
+      "titulo": "Ranking Global Data: José Antonio Kast es el presidente peor evaluado en Latinoamérica - Teletrece",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRXVZZjhaRXh1U0ROZzlLMGNlb0FHTWNKSnNCUzFUZzF6NFJWSzd5X0U2cGZwZmljRV92QnhpOXRPZURkNGpDQ1FncmVkT09ENTYwRVpzOFNvODhSYXJDTHBkem53OGIxYzQ5Q1NremJoZFVwRTUycVE4SlBEckM5OEw4QU5NUUVINU92N3hCNm1tbDZ6V1ZXTXlMY3hJdXFJdTB5UXp3bDZpWThkeE56RjBPRGYyYm1FM2Z4T00tVzQ?oc=5",
+      "fuente": "T13 (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Ranking Global Data: José Antonio Kast es el presidente peor evaluado en Latinoamérica&nbsp;&nbsp;Teletrece",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-14T18:40:00+00:00"
     },
     {
       "titulo": "Oficio del Gobierno reveló que Argentina admitió error sobre control del estrecho de Magallanes",
@@ -5650,17 +5662,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-09T20:26:40+00:00"
-    },
-    {
-      "titulo": "Con música de Myriam Hernández, Franco Parisi salió al rescate de Iván Poduje",
-      "link": "https://www.cooperativa.cl/noticias/pais/politica/pdg/con-musica-de-myriam-hernandez-franco-parisi-salio-al-rescate-de-ivan/2026-12-09/171914.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-09T20:19:14+00:00"
     }
   ]
 }
