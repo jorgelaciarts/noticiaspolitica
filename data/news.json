@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-14T18:16:25.344577+00:00",
+  "actualizado": "2026-12-14T18:31:33.006890+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "\"Una grave amenaza\": Comisión del Senado aborda descargas de Los Bronces al Mapocho",
+      "link": "https://www.cooperativa.cl/noticias/pais/politica/senado/una-grave-amenaza-comision-del-senado-aborda-descargas-de-los-bronces/2026-12-14/152145.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "La Comisión de Medio Ambiente del Senado desarrolla esta jornada la sesión para abordar las descargas químicas que la mina Los Bronces efectuó hacia el estero San Francisco, afluente del río Mapocho, lo que obligó a paralizar parcialmente el funcionamiento de seis de ocho plantas de Aguas Andinas para el suministro potable de Vitacura, Las Condes y Lo Barnechea. \n\"Hay una grave amenaza a la calida",
+      "categorias": [
+        "Senadores"
+      ],
+      "fecha": "2026-12-14T18:21:45+00:00"
+    },
     {
       "titulo": "Diputado Cuello por rechazo del Gobierno al IFE: “Es una bofetada a los desempleados” y anuncia votación en Sala para esta tarde",
       "link": "https://www.elciudadano.com/chile/diputado-cuello-por-rechazo-del-gobierno-al-ife-es-una-bofetada-a-los-desempleados-y-anuncia-votacion-en-sala-para-esta-tarde/12/14/",
@@ -2238,6 +2249,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-11T23:52:39+00:00"
+    },
+    {
+      "titulo": "Diputado Neira (REP) rechaza regular casinos ilegales online: \"Los males que genere van a ser mayores\" - BioBioChile",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONmFmSnE2X1FnM2pFZ3hfdHBKbEN1X1lnaDJRMVZmazVJTDJVZUJlTUZZeXFRdjd1U0xpYTZCeTdHcDBTZndQUm13eUFJVlFnbG13a1FiRUVCc3Jsc1V6YzRBY2FfZjdyRGtyOC1iSzVrT1pfZDZudk91dWlUWkxYT1hDNGowdTh3bjhqQ2VrcUxiTUtFZWlwR1NJWVdjYWZDdmlmU1pTLTlRSHJhVEh1bUgyWlBPclVOZFprak0yT0RsLVlMN2ZSd1A0MFNOREZXSC1IZTFCcG5OaG9sd2ZSTGFlVUp3SWtmR2RhZw?oc=5",
+      "fuente": "BioBioChile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Diputado Neira (REP) rechaza regular casinos ilegales online: \"Los males que genere van a ser mayores\"&nbsp;&nbsp;BioBioChile",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-11T23:44:55+00:00"
     },
     {
       "titulo": "Diputado Venegas (PS) critica postura del canciller por buque Danstar y pide convocar al Consejo de Política Exterior - Radio Agricultura",
@@ -5636,28 +5658,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-09T19:55:22+00:00"
-    },
-    {
-      "titulo": "Asesinan a tiros a alcalde brasileño que enfrentaba un juicio político",
-      "link": "https://www.lanacion.cl/asesinan-a-tiros-a-alcalde-brasileno-que-enfrentaba-un-juicio-politico/",
-      "fuente": "La Nación",
-      "region": "Nacional",
-      "resumen": "El alcalde de la ciudad brasileña de Río Bonito, Marcos Abrahão, quien enfrentaba un juicio político que podía generar su destitución, fue asesinado a tiros este miércoles. Según consignó Radio Cooperativa, el político, de 64 años, fue atacado mientras realizaba una caminata cotidiana por las calles de Río Bonito. Dicho municipio pertenece al área metropolitana [&#8230;]\nThe post Asesinan a tiros ",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-09T19:37:50+00:00"
-    },
-    {
-      "titulo": "Servel Antofagasta apoyó una nueva elección estudiantil en la región - Servicio Electoral de Chile",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTWRIUXBLQW5WOTBRQmFVYnA1TExIQVJZNkJtNWxBOXhIWFNfODFhd1NHVDdDQi1OVkZkckRJLXJmMzZzQ1BMNjNpcExnUHc0RjdEVGQ4S1FhS2lNUmplNVpRemRRVDk5YW50dExrYkdyd0lRSmcwcDQtWEhySk5Gel9CWktYOTNqaDFFQkc5RDdZUlFkbHBTOFppd21iajRJVWFfVGhDejNIOG8?oc=5",
-      "fuente": "Servicio Electoral (Servel, vía Google News)",
-      "region": "Nacional",
-      "resumen": "Servel Antofagasta apoyó una nueva elección estudiantil en la región&nbsp;&nbsp;Servicio Electoral de Chile",
-      "categorias": [
-        "Servicio Electoral"
-      ],
-      "fecha": "2026-12-09T19:34:25+00:00"
     }
   ]
 }
