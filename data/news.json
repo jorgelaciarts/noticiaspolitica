@@ -1,7 +1,21 @@
 {
-  "actualizado": "2026-12-14T01:01:28.682307+00:00",
+  "actualizado": "2026-12-14T01:16:24.078059+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Cadem: Aprobación de Kast es de un 22%, su registro más bajo desde que es Presidente",
+      "link": "https://www.cooperativa.cl/noticias/pais/presidente-kast/cadem-aprobacion-de-kast-es-de-un-22-su-registro-mas-bajo-desde-que/2026-12-13/215631.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Al cumplirse doce meses de los comicios presidenciales de 2025, la última edición de la encuesta Plaza Pública de Cadem situó este domino la aprobación del Presidente José Antonio Kast en un 22%, registrando un retroceso de siete puntos porcentuales y alcanzando su registro más bajo desde su llegada a La Moneda.\nDe manera simultánea, la desaprobación a su administración subió cinco puntos hasta ll",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Diputados",
+        "Elecciones"
+      ],
+      "fecha": "2026-12-14T00:56:31+00:00"
+    },
     {
       "titulo": "\"No tenemos la capacidad para expulsar a todos\": Diputados respaldan proyecto que fomenta salida voluntaria de extranjeros - Emol",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVUZjblFoMUo4R1AxdXdCVjFVWkpZNWNaR3ZyN0xhTV9xOXlmNXVsR2thdThWYlJfNXljSTlIV1YwVDZzcnNJbjlpQzVhZnF3MERHcl85SUZrNE5sZ2hzZnNTOXBqUEJ3Z0pxX0tSaGVVbHVPSFY5dU9UYlVidk4wVlMxbFFxRVF5LXBRelRXQkE3MTVnYk12TnZnV0FmSkNiNEFUd3NhZzRxSk85QXBJ?oc=5",
@@ -5623,18 +5637,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-09T11:50:04+00:00"
-    },
-    {
-      "titulo": "Mandatario a Poduje: “Muchas gracias Iván, sé que tu salida ha generado debate y muchas opiniones”",
-      "link": "https://www.lanacion.cl/mandatario-a-poduje-muchas-gracias-ivan-se-que-tu-salida-ha-generado-debate-y-muchas-opiniones/",
-      "fuente": "La Nación",
-      "region": "Nacional",
-      "resumen": "El Presidente José Antonio Kast, al tomar la palabra en la ceremonia del tercer cambio de gabinete de su administración, partió dando las gracias a la esposa de Poduje, por &#8220;habernos prestado por nueve meses a Iván&#8221;. El Mandatario le dedicó palabras al ahora exministro: &#8220;Cuando te invité a nuestro gabinete, sabía lo que traías. [&#8230;]\nThe post Mandatario a Poduje: &#8220;Mucha",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-09T11:50:00+00:00"
     }
   ]
 }
