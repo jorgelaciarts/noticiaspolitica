@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-14T04:16:18.859869+00:00",
+  "actualizado": "2026-12-14T04:31:33.462163+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "San Pedro de Atacama: MOP entregó obras hidráulicas de riego para aliviar la agricultura",
+      "link": "https://www.cooperativa.cl/noticias/pais/region-de-antofagasta/san-pedro-de-atacama-mop-entrego-obras-hidraulicas-de-riego-para/2026-12-14/011335.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Autoridades regionales, comunales y representantes locales inauguraron este domingo las nuevas obras de infraestructura hidráulica en en el sector de Catarpe, en la comuna de San Pedro de Atacama, Región de Antofagasta.\nLos trabajos, ejecutados por la Dirección de Obras Hidráulicas (DOH) del Ministerio de Obras Públicas (MOP), contemplaron una inversión superior a los 5.000 millones de pesos desti",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-14T04:13:35+00:00"
+    },
     {
       "titulo": "Cicardini (PS) tras fallo contra su padre, alcalde de Copiapó: \"Nadie está por sobre la ley\" - BioBioChile",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSDhBampTYU9CWURmNk9mNnIyVExvQmFzeUZHRlBSVGllOWkyam1pZnVUV2JDNEd4ZkFqRlNZb2d5Wm1vd0JoRzhsWjVmb3ZWLXRSV0NndTJDd0pPT3JDdWNoNDAwT3VRS1lqTGdKU1BpdFl3Z1hKNTIxX19kSTdHMHctSVU1Y19YTmlPYTJsV1dYcXg1NE9KQzhiUVZmbjJTTlF3TnVLSlZ2TlJ3b2NqNW5HZUtKSENlMjFjWFJ0UFF4RGJzcGh2LUxuZmE0b01EN0N2Yk94dFN6QmFqNjJ0WjljZXNVMU54bmFLTWdSalVTbFVNbE5NYUJR?oc=5",
@@ -23,6 +34,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-14T01:47:39+00:00"
+    },
+    {
+      "titulo": "Cadem: desaprobación de Kast llega al 73% y supera por primera vez a Boric - El Observatodo",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0FMOGVQQlhSc0o1TmhyRmx2SVZXSDhsbVFaeW9Jd1Y2U0lCemJlZkI4YjFwM3pWM3gxTUV1Q2xhNlpnM1hMTXpaRUlXVmlqN29IZjR4VXpHWks0SjBVVmZSa3FNU0szcnVoc0p1ejF6YkZIOFRJODZnc2xnT2ljWW5VdmtlXzBKX00xT3Q4eThaVEdfcU9QZ3pkZUFqRkh4THptZnFzbGM5TVZIMUR1UVZvRlBQOTQ?oc=5",
+      "fuente": "El Observatodo (La Serena, vía Google News)",
+      "region": "Coquimbo",
+      "resumen": "Cadem: desaprobación de Kast llega al 73% y supera por primera vez a Boric&nbsp;&nbsp;El Observatodo",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-14T01:45:47+00:00"
     },
     {
       "titulo": "Jorge Alessandri y Pablo Longueira presentan lista para liderar la UDI durante los próximos dos años - BioBioChile",
@@ -5615,28 +5637,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-09T12:03:29+00:00"
-    },
-    {
-      "titulo": "Michelle Bachelet y Gabriel Boric se reúnen en seminario que cuestiona la política exterior de Kast - El Desconcierto",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTTJYY0NKNFFDR2xyQVNwQnpqaHJlalpYdFhUXzBIRjFvaEZLSXowTmVsUnlQMDEzQUR1N0Z5ejBwOEN3aVluVGlrcmlNN3hOR3RHUFc2YTZwcGthNzJJOG1mNjQyYS0wR1I5TkE2aXAtck9ZYmxaN0VQUENfSXZIWm1INE5odGFlYlp5ZlF6U0ZyU3lDdmxvQ0dxQWtfSUpZS1d3M3BXUE5pU19VcGlROFJjSVkzVElwLU9saHFuTENrRWpHTkJLMUptVjUtck9HbzUwNU9B?oc=5",
-      "fuente": "El Desconcierto (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Michelle Bachelet y Gabriel Boric se reúnen en seminario que cuestiona la política exterior de Kast&nbsp;&nbsp;El Desconcierto",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-09T12:01:53+00:00"
-    },
-    {
-      "titulo": "Kast a Poduje en cambio de gabinete: “Tu salida generó debate, pero para gobernar mejor tenemos que trabajar en equipo” - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVURPcUZ6bDVfWlBhODktVGFEdnJxRGNzcGZaaTJpT1dPeXFxTjg0ZlJhZmdCcmstSVV0V3NOb01HbGJ2R3hjQ3lNMjRiZE94cEpWaVA5WnNESG5EWWxUNjlMWEFHdERURU9OTW45MWJwNW96ODZHN3UxRmtYNXZURmF6eklMR1Fqa3UxakNnNlp6QTFGNWl1dmlsSHpORUtiNkh6ZXhybE44NklSSzBZdk8xcTNrc3VBRjNlMlBJWXJwMlRIZkJkWnFaZ2VibW0xeWxRRG5OZE5VWnBTYzhz?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Kast a Poduje en cambio de gabinete: “Tu salida generó debate, pero para gobernar mejor tenemos que trabajar en equipo”&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-09T12:01:50+00:00"
     }
   ]
 }
