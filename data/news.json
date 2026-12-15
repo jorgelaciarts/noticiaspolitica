@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-15T13:46:28.574795+00:00",
+  "actualizado": "2026-12-15T14:01:32.464033+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Revisa cómo votaron los diputados por nuevo IFE laboral por desempleo",
+      "link": "https://www.theclinic.cl/2026/12/15/revisa-como-votaron-los-diputados-por-nuevo-ife-laboral-por-desempleo/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "Con varios votos de diputados UDI, RN y del PDG, la oposición logró incorporar el pago de un IFE de emergencia para los desempleados de larga duración (6 meses), en el reajuste del sector público que hoy se verá en el Senado. El ministro Quiroz anunció que de mantenerse en la ley, recurrirá al Tribunal Constitucional. \nThe post Revisa cómo votaron los diputados por nuevo IFE laboral por desempleo ",
+      "categorias": [
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-15T13:52:49+00:00"
+    },
     {
       "titulo": "Kast pierde respaldo entre sus propios votantes: analista advierte desgaste en la conducción del Gobierno - www.elobservatodo.cl",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSlFZMm1ZY2RTcjVmOVdFUktvZDRCVndWS2I3MHlZSGY5b1NnTG5QN3llRFo0NGcyUVlwM3UzdGdpUWt0c0JMdDJlMF94R0FVTmZGRUtCRFg3bTlBUnRtNTBmWXE4cUh2aGl5cGNKWmU4akZlTGNCdGNYU0xhN3Vibm00V3dZTk0zbk9wcWU1Q3hoY3l2VDJpYmVTRmhTWHc5S19ZbEoxVUczQU15QzFob1BEX1VMeVRtSUpSRjduVFlrN05pMkRpVQ?oc=5",
@@ -126,6 +138,19 @@
         "Presidente"
       ],
       "fecha": "2026-12-15T12:40:39+00:00"
+    },
+    {
+      "titulo": "IFE: Diputado republicano acusó a colega RN de \"clavarle un cuchillo por la espalda\" a Kast",
+      "link": "https://www.cooperativa.cl/noticias/pais/presidente-kast/ife-diputado-republicano-acuso-a-colega-rn-de-clavarle-un-cuchillo-por/2026-12-15/094035.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-15T12:40:35+00:00"
     },
     {
       "titulo": "Presidente Kast reconoce desilusión con su gobierno - Crónica Digital",
@@ -5642,28 +5667,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-10T18:18:45+00:00"
-    },
-    {
-      "titulo": "“La gente necesita comer hoy”: PDG arremete contra Quiroz tras descartar nuevo retiro de las AFP - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQTZXTVJJRDRxNlRYdS1WT1hUUUtvZW9QVExaakNFbktTSlNEVGF4ZTduTE1ub1Nka2pUSVdxOHVpcmhNbUNhQVZnM2pOY2hKNWxUODVQanlyNVlOQ1dmWjFGZElCRHR1ZlBOdkZkZWpCVUJ4WDhqQTNUMi1FSDFwTTFIaEdUTmd4?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "“La gente necesita comer hoy”: PDG arremete contra Quiroz tras descartar nuevo retiro de las AFP&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-10T18:18:12+00:00"
-    },
-    {
-      "titulo": "Qué es lo que está analizando Hacienda para la reactivación (y el paso en falso de Guillermo Ramírez) - Ex-ante",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWTmNnMGREOXY0VFNJTURMRVFzN0hVZkRxZnNNc2lLNmFVbkpBMk1KNnZzUnpwTlpESzdUZFotT2VpSE1oamxNbzZzQWo1bzAwSkNHanNwSFowNXItVGNyWmpucno2ai02T2JScHk2Y094Q3drRWZXZlR3?oc=5",
-      "fuente": "Ex-Ante (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Qué es lo que está analizando Hacienda para la reactivación (y el paso en falso de Guillermo Ramírez)&nbsp;&nbsp;Ex-ante",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-10T17:48:45+00:00"
     }
   ]
 }
