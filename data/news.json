@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-15T01:31:39.308560+00:00",
+  "actualizado": "2026-12-15T01:46:18.698062+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Presidente Kast: \"Hace un año dije que no existían soluciones mágicas\" - www.elobservatodo.cl",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcWJXMHZCU2lTSkhyREkzbzJPakIzU0lhWDUta1ROa2ZQcGZaMkdIU21xXzBzdDMyT2M2ZHpWTTFPMTRUV3RKejd0MWRtRU11a1Y1R2Vzenh2R0ROODFHVFRJLXNQYlRJZkphc2RIR05PSXFUdFZYU0hvTmY4YUg3dlY4MUlUY0Rxc1RQcExmbVRWVTRCR25DdGZhXzdWRmxRX1JJU2d6STlaSWYxTUhwZ0VLSQ?oc=5",
+      "fuente": "El Observatodo (La Serena, vía Google News)",
+      "region": "Coquimbo",
+      "resumen": "Presidente Kast: \"Hace un año dije que no existían soluciones mágicas\"&nbsp;&nbsp;www.elobservatodo.cl",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-15T01:44:40+00:00"
+    },
+    {
+      "titulo": "Con rechazo a la capitalización de TVN y aprobación de nuevo IFE para desempleados: Cámara Baja despacha al Senado reajuste al sector público",
+      "link": "https://www.theclinic.cl/2026/12/14/con-rechazo-a-la-capitalizacion-de-tvn-y-aprobacion-de-nuevo-ife-para-desempleados-camara-baja-despacha-al-senado-reajuste-al-sector-publico/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "De forma unánime, los diputados y diputadas aprobaron el proyecto que contempla un reajuste total de 4,6% El ministro de Hacienda, Jorge Quiroz, espera que la aprobación del ingreso familiar de emergencia sea rechazado en la Cámara Alta, de lo contrario advierte con ir al Tribunal Constitucional. \nThe post Con rechazo a la capitalización de TVN y aprobación de nuevo IFE para desempleados: Cámara B",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-15T01:39:19+00:00"
+    },
     {
       "titulo": "Caso Firmas: Juan Luis Castro renuncia a la jefatura del comité de senadores del PS-PPD-PL - La Tercera",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTGZkVXFlR0VGNExZamV4T0JqWG9Cbi1vTjEtNy00Skw1bGNUb2xFeGFPTmh3bmRFZ1BTQWpCdjROaUF0Q01uU3JoVk1FWHJHU0o4R1hZRHBQQjhxcFpZUUkxZnlWc056MElhYnk2Yl9fMXdpNEJrcF9hREd1bVlERy1yTGZXemJMV3JPcUkzWGVTaXFiQ3NWQktHVG9YWXAtRlY3U3N6VGRzaFBNWEU0QmdZTTB3dFUtay14czQzLW8xWWxuMUtnYVdsekVkd9IB7wFBVV95cUxORTRycnZpQjR2UHZORGoxbkphMWJyTWtZSmhicGc1c09tWXMtZlhrTUFMTXdvc3IzRHBTS0Yxa2FqN25xeXFxdUhnR1Z1eFdnWW13R3lfYWdBd0plSHhOZFhFR1lmNERHWkdJbkEzYXdEYWdBTXZqQU1vMkNiOHZXOHZJV0lFbUV4eDFfZGcxRUlzWW1QN0xmV2tyTVdpNnRZRmxYSVJERERxOEFXcm9ldVlaRWhWNnFhaVRfN0JDN242ZzNuY0lxM0hSTzhPOXNKS0lTZ0tKdVZJeVp0c0tRZVA3M3V6Y3VRUDZFSENtWQ?oc=5",
@@ -47,6 +69,17 @@
         "Elecciones"
       ],
       "fecha": "2026-12-15T00:44:35+00:00"
+    },
+    {
+      "titulo": "Diputada Macarena Santelices tras denunciar ataque a su vehículo: “No podemos normalizar la violencia” - CNN Chile",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMFh0d2J2M19PNVJhVldaUFBBQnVOZW5vUFRlZFY4d1V3NjRIT3dKRFRrVUwwRXQtMXI4N2xVaW1mLTE4THNreUpJOE1WdTFIeXNtbjRUbUUzQldLTWlYRlNRc3JIcGY1QlI4X1NwNDROeHFmVG4zSGpJc2NXZFFveWZLNXlCYmUtZEJpZElMajNySjU5MVVYem5xb0xSQ05CaEN1VzVfZDd4QkEtUDZsV2VjSXdDVElLMDU0WFZhRDZsS2NmckN3ZFFn?oc=5",
+      "fuente": "CNN Chile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Diputada Macarena Santelices tras denunciar ataque a su vehículo: “No podemos normalizar la violencia”&nbsp;&nbsp;CNN Chile",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-15T00:42:28+00:00"
     },
     {
       "titulo": "Kast reconoce derrumbe de expectativas ciudadanas, realiza autocrítica y busca instalar agenda en medio de caída en encuestas - La Tercera",
@@ -5630,39 +5663,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-10T10:07:51+00:00"
-    },
-    {
-      "titulo": "Kast destaca histórica relación con Palestina y respalda solución de dos Estados en Medio Oriente - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNzhha0ZGemxPQkg2SmE5cVFiUENJUjVNTG1HMWhXN1JGbS1HRnJuV1c2aVFOWEU2OWNNWWpidXZLTHlweUxYNjNveml6dFZNWXJKUE0wUjFvZWJyelV1a3RMWHpQQ1YtbzRYdmtJb2FYbWZBWEh6WEVYc1IwMl9tQ29CMEVvc1hUcmttejQzMzJpaDFoazFuTjBhWmk2TjhXSjRXQ2dpVXgxc1BlV25oSENzZ2lac0N4OUJ4eHBBRXN6S2VGYXlXLXZCaVFjR2ZGZEJhbTNZUm42TElnSHcwcVgxWkxjUzJfU25rR2ZDaVFncGdXZ29iOA?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Kast destaca histórica relación con Palestina y respalda solución de dos Estados en Medio Oriente&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-10T10:05:28+00:00"
-    },
-    {
-      "titulo": "¿Frenar 40 horas?: Idea de aplazar emblemática ley de Boric gana adeptos en el oficialismo y abre disputa en el Congreso - Emol",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSEVLLTl1a2Y4VGRVZURNcnkyRF85cWF2ajA3Q2l3SXZkbXYwSGNEdEFYLWxCTjZLZDgxUko1MTlUSVdEZG82N2dycjRBY3gyLWVmMUotTjJaQ18xUVM4N1F5TDVlWUhyd1YyOHBzZW1iTjYzVG0xZEwwS0ZNWXZ5Q2VRWWVKVUNGWHFQQWRpYjBCWUhCd2tN?oc=5",
-      "fuente": "El Mercurio (vía Google News)",
-      "region": "Nacional",
-      "resumen": "¿Frenar 40 horas?: Idea de aplazar emblemática ley de Boric gana adeptos en el oficialismo y abre disputa en el Congreso&nbsp;&nbsp;Emol",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-10T10:04:28+00:00"
-    },
-    {
-      "titulo": "Unión Demócrata Independiente «CONVOCATORIA ELECCIONES INTERNAS» - El Líbero",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUVJjQlRwTzJqWDhiS3dYQU45ZjVhYlNuS2tsRUFlVEM4RElpQnFweWh2YkF4WVh1cXQ3SHpUcW9lMGNqSDJGc1oxcWNaSURnbTZ0eUNScTFWc2NnbmU5Yk5feVZtcUVaZHNKMmw0STIteW9aa0hwcjlReGpWTU1oTkhMTXo4WWFuM0hPaVlVdjlfcHBKeV85cXA2ekM3QQ?oc=5",
-      "fuente": "El Líbero (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Unión Demócrata Independiente «CONVOCATORIA ELECCIONES INTERNAS»&nbsp;&nbsp;El Líbero",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-10T10:00:00+00:00"
     }
   ]
 }
