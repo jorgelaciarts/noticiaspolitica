@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-15T19:31:37.692259+00:00",
+  "actualizado": "2026-12-15T19:46:37.911943+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Estudio encargado por el Gore de Santiago detecta manganeso en el Mapocho hasta 94 veces sobre el límite para riego - CNN Chile",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWWtSRXFubnlaelJWanowRzg0ZERRYVJIUzh2dlhtdVlRUm03OGpKcWF2V1VDV3VQOTdoNV9fZ01iZlhpMHZKd2VGVkRmTXB0OUhoYkkxOUR3SU96Q0MydEdGOHB5MlpfT3ZudmdVN0tCejlENHY2SWRDbV80SEt6dGVGajBrM0NsQUVYYU5LNUE1c0dlLWpLQkZ0Rm5ObW5WRDZxb3ozTlFtR1NTVk1tRG5JZDFOemNjSHlpNGtpZ1RXbjdFbmFpYTRrTHlnb01tR3B4R0tCTERnVzZhUUU0?oc=5",
+      "fuente": "CNN Chile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Estudio encargado por el Gore de Santiago detecta manganeso en el Mapocho hasta 94 veces sobre el límite para riego&nbsp;&nbsp;CNN Chile",
+      "categorias": [
+        "Gobernadores regionales"
+      ],
+      "fecha": "2026-12-15T19:42:32+00:00"
+    },
+    {
+      "titulo": "¿Adelantar cambio de gabinete? La presión que se reactivó en la derecha pese al plan marzo de Kast",
+      "link": "https://www.theclinic.cl/2026/12/15/adelantar-cambio-de-gabinete-la-presion-que-se-reactivo-en-la-derecha-pese-al-plan-marzo-de-kast/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "Pese a que el Presidente se ha fijado marzo como el mes para iniciar una nueva etapa de su administración, en los partidos oficialistas persisten los cuestionamientos al desempeño de algunas carteras y al diseño político del Ejecutivo. Las voces que plantean adelantar los ajustes volvieron a instalar la discusión sobre los tiempos de un cambio de gabinete, que se pide para enero. \nThe post ¿Adelan",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-15T19:36:39+00:00"
+    },
     {
       "titulo": "Caso Embotelladora Llacolén: Alcalde de Coronel queda con arresto domiciliario total - BioBioChile",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTHIyNzlBWEpTRkVQVFdydkxUbXdhSjA2Mm9ldUwySzdlRVFJRW1tbVNIZmIxdlJobHhkN2FiUXlVOTJpcndYZGxNMC1QU1dJZzhuMXJIVVJTbHpmQndRV18weHNQN2wwSXUwbHp2XzRWZFZCYnJVX3N4aVpWTDRieGw0QVZtSzNtOWRjWURKLW5zTE0weWtFM0pUNWs4M1pKQ0s4LU40aU5BQTRGeHlId1RSajZ2S0JndmlKRVBrdE0xbXlpT0h0NEdNakdXcExvd25tRDl2YUpkQmhhVEdNd1VaeThmc0RGZWZyOGZQYlBKNDdMaHo4?oc=5",
@@ -79,6 +101,17 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-15T19:00:00+00:00"
+    },
+    {
+      "titulo": "Ministro Arrau sale al paso por llamado a sesión de senador Mirosevic el 24 de diciembre: “Es un día hábil” - Teletrece",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWZRZWliN0NKQzNLOGZKMDctdlFlZEFYZncwanp1a21NV3pNaEtXUjlVVlpXVjlzSkxkU1pkRUhHYzV2a3BaWmREM3dmWEdLWUpfYnZZS1JCdHM5eVN1NVRsVkM2RERSWHVjM3FMQ1BfVWtlcm81eUlkblFIRlVaUWtVSzlBc2I1d1ZUdUM1Q2hRQ0xzcGtsZlhGOXIwNHZzY3FBWFM3N0dHSEg1NHRv?oc=5",
+      "fuente": "T13 (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Ministro Arrau sale al paso por llamado a sesión de senador Mirosevic el 24 de diciembre: “Es un día hábil”&nbsp;&nbsp;Teletrece",
+      "categorias": [
+        "Senadores"
+      ],
+      "fecha": "2026-12-15T18:50:00+00:00"
     },
     {
       "titulo": "Cámara condena opacidad de Kast por cita secreta en La Moneda con el dueño de Palantir, Peter Thiel - El Desconcierto",
@@ -5626,40 +5659,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-11T10:09:28+00:00"
-    },
-    {
-      "titulo": "Caso Rosas: formalizan a tres imputados y Quiroz contradice a la UDI por medidas de empleo - El Mostrador",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbl9KWndHRUJMT2hFNW43cmpaeUN4aEVFdXgteTNLejNiVEM1bUpiVDFiNzQ0aUd1RTd3bms4Z1JzZVp2bkMzSkZpR1pFOVNVQlo2SXlpNGE3MVlTMUdDaFRvUThoVFFaWXdkNEJvX3BZTTdwUkZRSzRqMlgxUTZ3RW5EZGhzcG5nTjJta0JPNGVHZzJtU0R1Ri1PZUlNc1FZNTZ6M21FclROVUVuaEM4aEl4ZTFyWUhoYjJXcmktZkNDMklzaUpzUVFtd1RrTmQtVHJzbjA0eC1LZw?oc=5",
-      "fuente": "El Mostrador (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Caso Rosas: formalizan a tres imputados y Quiroz contradice a la UDI por medidas de empleo&nbsp;&nbsp;El Mostrador",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-11T10:00:54+00:00"
-    },
-    {
-      "titulo": "Kast reunirá al oficialismo para alinear prioridades / Las reuniones con autoridades para alertar sobre inseguridad en Bellavista - El Líbero",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNaHBMSk1OUmpNRkRTUmNMU21jUEIyWU1McTRneHBHNWJ3ZnJRWGtkZmJxczE5ODhvMW1GWm9wTDh4NkN1TkppLVR6eV9RU0t2aHZmdWFoTFV1aUxKamdnbjdCcGtfZ0IyNjlFX2tuZ3M0ZFRfbWt4d1dyNVc1MkJSc09KUVVKaUZsSW5JZTJkNHZLeVhCWnJKMldpTm5qNHJPS2plb1N4enc3MjZLX2pwMWlJcGdJTXlhM0N2VnlqQ3pNV0FiU3E1ZEMzSGpiaU9jdXVaUHgzZG1raXJ3Y0dFMFNBdHlpbkVOdlptNWRrVDA2Q0lqVDNmUjVqLVItS1luQkswRFBfeXVBUQ?oc=5",
-      "fuente": "El Líbero (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Kast reunirá al oficialismo para alinear prioridades / Las reuniones con autoridades para alertar sobre inseguridad en Bellavista&nbsp;&nbsp;El Líbero",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-11T08:54:42+00:00"
-    },
-    {
-      "titulo": "Diputado Briones (PDG) insta a prohibir casas de apuestas online: \"Regularlas da mala señal política\" - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQN1pwbnJHb3lrYlZlX0E3Q3hkOXYxQ1NPc1JMSXlqcExsREYxTS1OdjEtMndUei12eW5MdHd6U1k1eEFLTm9VT3RYNTZoOE9iLXA1WWMzZW9RMUJPbFZoTzJDNXotN0ZkaGtUaVFCbkl5SnA3THgzVHFIT1p4V2I1R3dMTV96N19sVkw5NnlQOVpZVF9OZlpiM1ZxeklYVzNlQVBUZS0tWlBNdHdKX0VMR0FQZnpmTUV0TmMzYmJaZmd6QWIzYlk3Z3o4X1NZdy1TNEg1ZjdCMUtsUHVDdFBhZW1NZUszbkxHaHlJWW9OcVh5WWJVZmJVWnN6SnpyM3RTU19GcU5FZkY?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Diputado Briones (PDG) insta a prohibir casas de apuestas online: \"Regularlas da mala señal política\"&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-11T08:25:08+00:00"
     }
   ]
 }
