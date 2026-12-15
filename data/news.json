@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-15T16:46:36.570942+00:00",
+  "actualizado": "2026-12-15T17:01:25.187391+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Gonzalo Arenas asegura que el desempleo los “pilló un poco de improviso”",
+      "link": "https://laprensaaustral.cl/2026/12/15/gonzalo-arenas-asegura-que-el-desempleo-los-pillo-un-poco-de-improviso/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "Con esas palabras, el ministro vocero de Gobierno, Gonzalo Arenas, reconoció que la administración del Presidente José Antonio Kast no anticipó la crisis del desempleo, que actualmente mantiene a cerca de un millón de personas sin trabajo en el país. En entrevista con Radio Pauta, el secretario de Estado admitió que la desocupación no figuraba...",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-15T16:52:57+00:00"
+    },
     {
       "titulo": "“Primera Oportunidad”: Manouchehri impulsa plan para que las municipalidades ayuden a los jóvenes a encontrar su primer empleo",
       "link": "https://www.elciudadano.com/actualidad/primera-oportunidad-manouchehri-impulsa-plan-para-que-las-municipalidades-ayuden-a-los-jovenes-a-encontrar-su-primer-empleo/12/15/",
@@ -5651,17 +5663,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-10T22:29:13+00:00"
-    },
-    {
-      "titulo": "Senadora Vodanovic (PS) cuestiona frase del ministro Arrau sobre los años 80-90: “La verdad es que esto es aberrante” - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbFBmODVza09RRmNwLXpSdDRvUWZWRDNwMmtkWmlYRVVWcDZQV2pDNU9SZ0o4dW82YzZkdk4zZ29EQ3Z3UEJDQy0tXzZEN2FxcGJ5T09TbkZyLVZDQVpzZHMxdUNSY2J3cVF2UWlWUHZlTDNyMW42LUYwZm1ZWmZTUlBKMnlDXzh2QkdmY19VNDU5X1drSVVpXzVESFM?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Senadora Vodanovic (PS) cuestiona frase del ministro Arrau sobre los años 80-90: “La verdad es que esto es aberrante”&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-10T22:24:50+00:00"
     }
   ]
 }
