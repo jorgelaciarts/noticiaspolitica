@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-15T02:31:41.183699+00:00",
+  "actualizado": "2026-12-15T02:46:38.094473+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Tras Caso Firmas: Senador Castro dejó jefatura del comité del Socialismo Democrático",
+      "link": "https://www.cooperativa.cl/noticias/pais/politica/senado/tras-caso-firmas-senador-castro-dejo-jefatura-del-comite-del-socialismo/2026-12-14/233205.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "En medio de la controversia por el llamado Caso Firmas, el senador socialista Juan Luis Castro decidió dejar, a partir de este lunes, la jefatura del comité del Socialismo Democrático, instancia que reúne a su colectividad, al PPD y al Partido Liberal.\nMediante una carta dirigida al vicepresidente de la bancada, Ricardo Celis (PPD), el legislador señaló que su determinación apunta a \"contribuir a ",
+      "categorias": [
+        "Partidos políticos",
+        "Senadores"
+      ],
+      "fecha": "2026-12-15T02:32:05+00:00"
+    },
     {
       "titulo": "Caso Firmas: Senador Juan Luis Castro (PS) renuncia a la jefatura del comité del Socialismo Democratico",
       "link": "https://www.theclinic.cl/2026/12/14/caso-firmas-senador-juan-luis-castro-ps-renuncia-a-la-jefatura-del-comite-del-socialismo-democratico/",
@@ -5651,17 +5663,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-10T11:19:00+00:00"
-    },
-    {
-      "titulo": "Senador Bianchi critica que “Chile se ha dejado faltar el respeto” ante tensiones con Argentina - Radio Pauta 100.5",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbU5NLTFJb212VGJ1YmI5eXUzZXN1dlV5czlSTnBtWGRseTd5LXNBWGhVQllnaTRQSE1wYlNwMXI3TXRXbzBjR0NhY1FRbXBiVzBJR0hBX3N0OWpqdlhUV0E4NnJOQVlPUEtFaFZxdnZISG40SWozNzZaaTkzYVNaV0NqOUhWMl9adzRIOWpCOUZScEFXMWVENVdRbWNjdWpCUHhHZ3U3MmFJaTdnMUZNZjFrbWRPVGtDY0JhSFBQOFVwTHpyUHJuWHZGbTJzaWZzLThGUVNXams?oc=5",
-      "fuente": "Pauta.cl (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Senador Bianchi critica que “Chile se ha dejado faltar el respeto” ante tensiones con Argentina&nbsp;&nbsp;Radio Pauta 100.5",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-10T11:18:12+00:00"
     }
   ]
 }
