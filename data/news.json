@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T03:46:36.466291+00:00",
+  "actualizado": "2026-12-15T04:01:19.345443+00:00",
   "total": 500,
   "items": [
     {
@@ -1084,6 +1084,17 @@
         "Elecciones"
       ],
       "fecha": "2026-12-14T15:31:40+00:00"
+    },
+    {
+      "titulo": "Empieza x Acá: Kast enfrenta crisis de liderazgo mientras Bachelet y Boric buscan activar al sector - El Mostrador",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUlJqYUU3LXNGaGtFaWthUGs0bnZQZ3ZVdGtJa1oyOFJnd3lMYWpEb0hETzU5QjY4d0ppZVVnYXRNa0J2aTFNaUlUUUxNYk4xX0tzUzBNSFMtRmhieVBxN0E3ZkttNnJmUUJFR0N5QVJ1YWlUNEZEcG1CSVFHa1o0UmFSSVFSbXBMbDdyLUpQamtxeUtFTFJ0THhLOTVpVmZIazR1b0o5d19qQTRtNU9Kb2xzV2pqeXk1MHJjMnVwcUNhV0oxRU5tQ1lrcHR3RG1rSUNWMDdXMVRnekRIY3dIYURzbDdUdFlCR3l5LTVnUGFubXVGd0k4cU1qSUVwVkJI?oc=5",
+      "fuente": "El Mostrador (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Empieza x Acá: Kast enfrenta crisis de liderazgo mientras Bachelet y Boric buscan activar al sector&nbsp;&nbsp;El Mostrador",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-14T15:20:23+00:00"
     },
     {
       "titulo": "Solari acusa \"tozudez\" y \"visiones mesiánicas\" en el Gobierno",
@@ -5652,19 +5663,6 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-10T11:48:42+00:00"
-    },
-    {
-      "titulo": "Ajuste ministerial \"puntual\" reaviva el roce entre Chile Vamos y Republicanos",
-      "link": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/ajuste-ministerial-puntual-reaviva-el-roce-entre-chile-vamos-y/2026-12-10/084831.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "El reciente ajuste ministerial del Presidente José Antonio Kast volvió a tensionar las relaciones entre Chile Vamos y el Partido Republicano, luego de que dirigentes de ambos sectores manifestaran distintas posiciones respecto del diseño político del Gobierno y el papel que deben desempeñar las colectividades oficialistas.\nEl jefe de bancada de diputados de Renovación Nacional (RN), Diego Schalper",
-      "categorias": [
-        "Presidente",
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-10T11:48:31+00:00"
     }
   ]
 }
