@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-15T17:46:33.976137+00:00",
+  "actualizado": "2026-12-15T18:01:37.772220+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Elizalde allana su camino de retorno al poder en el PS: reaparecerá en cierre de conferencia nacional con históricos dirigentes del partido",
+      "link": "https://www.theclinic.cl/2026/12/15/elizalde-allana-su-camino-de-retorno-al-poder-en-el-ps-reaparecera-en-cierre-de-conferencia-nacional-con-historicos-dirigentes-del-partido/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "El exministro del Interior está considerado para el último conversatorio de la conferencia nacional del PS, donde compartirá panel con Osvaldo Andrade, Gonzalo Martner, Isabel Allende, Ricardo Núñez y la actual timonel de la colectividad, Paulina Vodanovic. La actividad tendrá lugar en momentos en que el nombre del exsenador comienza a tomar fuerza como el favorito como propuesta de consenso para ",
+      "categorias": [
+        "Senadores"
+      ],
+      "fecha": "2026-12-15T17:53:10+00:00"
+    },
+    {
+      "titulo": "Los descolgados del oficialismo: 15 diputados apoyaron el IFE para cesantes pese a negativa de Quiroz - BioBioChile",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQThMdm8ybGt2NUVaMTh3T25ZZ1p4dTlkRWlubEFEWmk1d1RsMWxzVkpCY1dUX0ZCSU4zTzZ4M3BjT1lpWDNySTB4UUo0dEIzdWtUdTR5MFNjc1N1eXlxSm5jb3IyUWVNZVVubjFOcko0MjFUcnFZdFZDUE9KblQ3TWI1RG5oWTkyV3pOTzNsMEFZaWhndUM3ZkFCUWlnY0hhTnY4alFfVjdlU1FCbVhPQUFLUXd5eGVMTEFRZXl4aVVlMTVfSHhEZWZzNU9LdlhsQ1gyNDVaWmdPd1BUTGRwTHRFY2lBNXllRmZJM3N0dDc5SlkzSXNQTmFGbkw?oc=5",
+      "fuente": "BioBioChile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Los descolgados del oficialismo: 15 diputados apoyaron el IFE para cesantes pese a negativa de Quiroz&nbsp;&nbsp;BioBioChile",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-15T17:46:08+00:00"
+    },
     {
       "titulo": "Gonzalo Arenas asegura que el desempleo los “pilló un poco de improviso”",
       "link": "https://laprensaaustral.cl/2026/12/15/gonzalo-arenas-asegura-que-el-desempleo-los-pillo-un-poco-de-improviso/",
@@ -160,6 +182,18 @@
         "Diputados"
       ],
       "fecha": "2026-12-15T15:23:49+00:00"
+    },
+    {
+      "titulo": "MOP entregó Hospital del Salvador al Minsal: Prevén inauguración en segundo trimestre 2027",
+      "link": "https://www.cooperativa.cl/noticias/pais/salud/hospitales/mop-entrego-hospital-del-salvador-al-minsal-preven-inauguracion-en/2026-12-15/122348.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El Ministerio de Obras Públicas dio por terminada la etapa de construcción del Hospital del Salvador, en la comuna de Providencia, e hizo su entrega al Ministerio de Salud.\nEl titular de Obras Públicas, Louis de Grange, entregó este martes una llave simbólica a su par May Chomali, dejando a cargo del Minsal la etapa de habilitación del recinto, que espera abrir sus puertas en el segundo trimestre ",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-15T15:23:48+00:00"
     },
     {
       "titulo": "Tensión por la ruta Punta Arenas-Malvinas: un diputado de Kast pidió que se retire el apoyo de Chile al reclamo argentino por las Islas - Infobae",
@@ -5628,39 +5662,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-10T23:33:55+00:00"
-    },
-    {
-      "titulo": "Gobierno cierra la puerta a un nuevo retiro del 10% de las AFP que propone el PDG - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdW1BM3Y3cWxlNHFkWi1wd1h3aHdTSS1VaDBFbnllcVpNMF9VRTdwbFFhWEg1dE9yVGhYNlN6aDhLdWZkZ0w5MUp4VW1PV3NoSjdVamxaX2JRSXNMYnlKMGpyOFlUR1Bvb3BLb2RhMTkwS3ZkdGFPMmdIcVFtdFNtaUdwLXFaSl9uRGVUbkNHemJTU3gzZXM2OUVqRjRuTzZnOGg5WUtYenJra2RScEU3N2RrVll6LVI3eGxaLTlFQnZsUdIB4wFBVV95cUxQNEx6SHBaYm9ZMFBmT05aMlRRTER5aDJWRTRuNmV4VzFOUWt3clBCeVpPNDZjUmh6SEZmck5mSGtkaXNzd2dSUTFNcVEtUXdVUlAxUm1mOVpqRDJsaFk3UVEwS0xobV9XaUs0V2FpTnYxUU1UNVV0YndKb2NRaS1jcUlSZG1mWGlSelp3VVBhcUJUc0xiLWhiZHZwNlZEajM2WnoydmdDaW11UzFLS3pxM0hPOWl6WU5XTTZZMlNpaDJ2U1lNV1N4WXpPR1BPVEl3SWNsMkFVYmZaVDA0b3JrcGlSRQ?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Gobierno cierra la puerta a un nuevo retiro del 10% de las AFP que propone el PDG&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-10T23:26:11+00:00"
-    },
-    {
-      "titulo": "Bachelet y Boric encabezan cónclave opositor en medio de crisis PS-PPD y debate sobre políticas de alianza en el sector - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOM3drc3JXcGdSRXVPdWtFV1JxZGdpUkVPWVBqTGNlaWhNTGt1T3c4RUozVm8xWk1uTjJNTXhVNHVMZXJzU3JjMlBCUEpaSGxuclZpSVdrMW1vZFpReEFzVGdnMk5XYUY2LU85eV85M2E4NDNFQzVCSGh1MUlRMGN3MG56dXV5ZVdDYi1yOUJPWTFRRHJoWEttRkdvTUw2clNkd2ZkajNXbkNadWNMLUFWdVYyYWtwdlZPT3BCM29wa21jRUhBemZSajhNSkwweVBTaDB4MGs0ZUp0Vzl4VTdsZzRuTkU1cGhLbVVLbGtCZnVNdFVmcGfSAZcCQVVfeXFMTWlRYW9YdEFXQThaaWQxNW4zdkRadzJQeDVrRUlaVENDUloxRlRITDdMckkzNVdFMllSeUpqM0J4YjUwaERnV2tfMVcyWjZmeUxjUUJWOThRMmRIOWVuZFlKT3VDUlpOUEVpQXJlUzg4ZXlfaU13TlowSzZMV0JoU3h2ODZkbGhtdHBYdFAyOXIwLW1GX29rZXhJc0drZ05SMnNRYUhkSmt5UFE5cG1GYUZBb0hMeDhNV1YyNXZCSTctTVZaZmVrRUpvQm9wR3ZSV0NPU1gtdEZTaHg3Z1JhVEUySTZ0Rm5mQi0zaXlpYmxLT2JuS25KbUpGM0Y4OVBhUm5wOWJvOHpoR2JlbTM3eGRmU3BIa2hn?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Bachelet y Boric encabezan cónclave opositor en medio de crisis PS-PPD y debate sobre políticas de alianza en el sector&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-10T23:24:39+00:00"
-    },
-    {
-      "titulo": "Tocaban timbre y, si nadie atendía, forzaban las puertas: la caída de tres chilenos acusados de robarle a un senador - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPOXBnRzZpZGV4OWU3cDZOc1lXSHVKei1felJJRXR3TlpHUU9HNXZiVVpuT1JHMWRVSEhqUERJUFZJLWZTZEF6dHpacmx3NXlpdk43UVg4Vmh4RTA0RWVtMDRCeVlmU1BMRG05UGRCZXloazFTNXJqLWhkNnF6Sno3YmVQVkxvOGxndkxFOFVzUEwwcnRlc0Y0aGRQbThIR09uT3dUaC1YYlk1SGwwTmxlaGhKVjZjSDE4U1hiNW9xMHVtd3A3LXBETjZ6MGRlN1VUSm9heHl4dmVFVzRhYjRxeG12WWN5bHhycHhkdV9hVERta29Rbm5taFI2MG1BUdIBmAJBVV95cUxOTk1sMk9SakVpdDlHTnNSN1VTSHZ1UjZUdW0wTE1rOS1xa05xOGViTFFkWDYxNzJWbjF2TndVOHhEMlVBVHZ5akpVRTNLVDF4RHN0OThIaEtmYXNJR2M3UllESDNYeDdINEVuZ21RaFNlMU92OThfTDVpd2l0NW1GQ0hkWHdjTnVRcGZfZ29va3hsdGhwcGd1VTVta2Z5dVVaN0w4b1lwRl9nTTh1dmlkODBOOEN2dm5QNHNNbjNLcEw4VGNlWVBJaV9RVGtPbmNfRzd0NTdUY0hOYWlvcFdMci1YcGQxS1lkSDdUSmlsOE4zTG9SWGQtRHVFUmdBaEhZcVVTRFhVNGZhVDdqQnZHTzJ2cEt4UTZj?oc=5",
-      "fuente": "Infobae - América/Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Tocaban timbre y, si nadie atendía, forzaban las puertas: la caída de tres chilenos acusados de robarle a un senador&nbsp;&nbsp;Infobae",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-10T23:13:00+00:00"
     }
   ]
 }
