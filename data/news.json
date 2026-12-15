@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-15T14:16:11.936483+00:00",
+  "actualizado": "2026-12-15T14:31:35.850612+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Instalan alarmas comunitarias en el sector Parque Cordillera de Chillán",
+      "link": "https://ladiscusion.cl/instalan-alarmas-comunitarias-en-el-sector-parque-cordillera-de-chillan/",
+      "fuente": "La Discusión (Chillán)",
+      "region": "Ñuble",
+      "resumen": "El alcalde de Chillán, Camilo Benavente Jiménez, visitó el sector de Parque Cordillera para comprobar en terreno el avance de un nuevo proyecto de Seguridad Ciudadana y Desarrollo Vecinal, que está transformando la forma en que los vecinos se cuidan entre sí. Se trata del proyecto “Una Comunidad Unida, Una Comunidad Segura”, ejecutado por la [&#8230;]",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-15T14:30:27+00:00"
+    },
     {
       "titulo": "Kast llama a \"pedir por aquellos que buscan trabajo\" en vísperas de Navidad - BioBioChile",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ2dOMmRsNlNXajN3WUp2NGZFS2sybkhjR2s2eXNlWXR0MEI2NzhuMDlvRzd3UEtrT1NjNHBrcE9Pb0M2aDZYekNWbXQxbkpQeFRhU0hRbHhJX09pRlIwNVc0NE1MNWlrbTR0OEdmZUZEajNqazJxdjVjVXlBLWpOekdzOWRmNEZ3SVRocWhmQ1g2QVJibGM0YXZwN3VQWEtvajEySWJ0N0xab2I3aGpaSlhBdThncW1IRUo1SFJTUFZDQ2dqaDVfUS14UHRkWEJBVDgzZmVuS3g?oc=5",
@@ -37,6 +48,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-15T13:52:49+00:00"
+    },
+    {
+      "titulo": "Kast pierde respaldo entre sus propios votantes: analista advierte desgaste en la conducción del Gobierno - El Nortero",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbnR2WGV0VEU2SlVpZzllVU95SFVPLXFwak9rSTVQOXNvOXFpUGRNalF3c3NNWkhkYjZFVmhZd2Z5TnRaTHZfNi1GSEwtRnhWY3hFOVV1RTZyRkM5OENoc1lHSkJuMzc5eWNVVjQzcXhtNlhZRXVYd0JqSk1PQ1Y2RTFtVHF5QVR0MU5Ob0FfaGowSEE5VU5takp4UW9ESGVkVHVycmIyQVZiejZGQ1BVM2JocVlCRGo5WF9WeXkzOVF5bUU?oc=5",
+      "fuente": "El Nortero (Antofagasta, vía Google News)",
+      "region": "Antofagasta",
+      "resumen": "Kast pierde respaldo entre sus propios votantes: analista advierte desgaste en la conducción del Gobierno&nbsp;&nbsp;El Nortero",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-15T13:46:45+00:00"
     },
     {
       "titulo": "Kast pierde respaldo entre sus propios votantes: analista advierte desgaste en la conducción del Gobierno - www.elobservatodo.cl",
@@ -438,6 +460,17 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-15T11:22:23+00:00"
+    },
+    {
+      "titulo": "Kast reconoce que Chile se desilusionó de su gobierno en sólo 9 meses: Lo veo en las encuestas - El Desconcierto",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdkROQ2xVdzdZZ3g0a2x4cWI5UnVHVGNCRVJvSVNoN1BoUW94X1NVc3Z4SF90dGNDTFhqYUlzcFZaOUJqVE1GbGNBdkhIUjk5MEI2dE9xR1BLaDYwbHdPclJySk5TVDJQTHRXOXZnZUpYdk1PMlpCVjRSSXIzMlk5N0wySlFwQ1VTN0RrWnNsSGpxb01GbV9RZFZ6aWZqbWFfOXl4SDNIRzJ6X191Rjd4N09Ua3FzbmVWM2o5d2cxQU5vVnJhN3M3NTFB?oc=5",
+      "fuente": "El Desconcierto (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Kast reconoce que Chile se desilusionó de su gobierno en sólo 9 meses: Lo veo en las encuestas&nbsp;&nbsp;El Desconcierto",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-15T11:18:00+00:00"
     },
     {
       "titulo": "En medio de reparos, La Moneda promueve \"proyecto político común\" de la derecha para 2030",
@@ -5635,39 +5668,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-10T18:35:52+00:00"
-    },
-    {
-      "titulo": "Kast llegará a la región para participar en la inauguración del Observatorio Vera C. Rubin - El Día",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQa2tvMXRZSmU3YWh6WVBhWVYwbmRobFEtaVRObVNmRkpxUXVHcFJwb2ZpMGdoVFduZk5LNXBHU3F1LWNZQjZxbExUOVM5a2pwQ1lXa2FtVzR4Qjd3YWFfRVJoNUxSazJscVhjVXgxM05NYlFFLXhWZXFPem42ZGV0V2VRLXplTUtfaXpXdF9lcTFrNXowRkNwYm9qZTZUWmUzSENfdVc1RUwxeEFkREl2WWxVTmFuV0tBSHNScG9BNERsUGw5XzhOOGNZMHFaNHVpZF91bVJ5Q1dvcnA1cWc?oc=5",
-      "fuente": "El Día (La Serena, vía Google News)",
-      "region": "Coquimbo",
-      "resumen": "Kast llegará a la región para participar en la inauguración del Observatorio Vera C. Rubin&nbsp;&nbsp;El Día",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-10T18:29:50+00:00"
-    },
-    {
-      "titulo": "Feriantes de Diagonal Las Termas piden ratificar uso de veredas y mejorar condiciones de trabajo",
-      "link": "https://ladiscusion.cl/feriantes-de-diagonal-las-termas-piden-ratificar-uso-de-veredas-y-mejorar-condiciones-de-trabajo/",
-      "fuente": "La Discusión (Chillán)",
-      "region": "Ñuble",
-      "resumen": "Los integrantes de la Feria Libre Diagonal Las Termas solicitaron a la municipalidad de Chillán autorización para seguir trabajando sobre las veredas tal como lo han hecho desde marzo de este año, medida adoptada por el consistorio para permitir el libre tránsito de vehículos particulares y de emergencia en esta importante avenida estructurante. Según las [&#8230;]",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-10T18:29:43+00:00"
-    },
-    {
-      "titulo": "Senador Mirosevic desmiente al Gobierno: ocho de nueve iniciativas discutidas en la Comisión de Constitución tenían urgencia - ADN Radio",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdDRLTHNrSWlEZ0dscVUwZE41VUU0UjZxSVdlcS1GM0VhLWpBc1NySHdjaFBtQV9TZHdXVTFnb2tlcy1CcG03VVJrY0tBRmp3UlY5dl9zc2p3VzFVTEJIZ2pSZkZIanJCaTdxUENSMThwNlQ0dHhXWU9RYks3cDAwWDF4amYtVElhb3NkVXVxS283MTNlUHlZM0dRTWhrNGtDQXBfSHhiS2RXMzhSMTN3Q1M1YTdfLTJJUFJBSVNiZUR6N0NPMzNJdW41OEw3MUl0V1J6Z3ZKd0dTUGR4WktUWFdBSjR3Sko3ZUtFa280VUzSAYQCQVVfeXFMT3RWbWhhQzYtUDFPRlNQOGFUYlpXY0dDUU4xVDhiUmxmcGlFSGozU2JhMEhZZnNhRFFHWHlYVEkwUzBUcUdJMzh3UU5YM0hFMzJSSnJGV1JmVmFuNW9SMURkMWliWnZlZ0d5UVN4VDRHTWlUZTBoenlYX1QtVjVrZnlHTHVDcVZ6bDNIWE1kUmtNUGM3cUtDZzVCc0tpVFVFbllONGx2LUxwMDZfVHlQNUk1c0QwbTBHbzJHejJUT0RadFYxUG5hUy02ZkJRQTREY1Z4NndjZVktSVJyUXlsVjk5aGpkOC00Zk5CSDVISkJpOFQ3SjltT2F6Y1R2UE1pNE9LS1k?oc=5",
-      "fuente": "ADN Radio (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Senador Mirosevic desmiente al Gobierno: ocho de nueve iniciativas discutidas en la Comisión de Constitución tenían urgencia&nbsp;&nbsp;ADN Radio",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-10T18:29:04+00:00"
     }
   ]
 }
