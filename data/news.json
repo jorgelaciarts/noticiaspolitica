@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-15T18:16:51.670780+00:00",
+  "actualizado": "2026-12-15T18:31:17.328640+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Cámara condena opacidad de Kast por cita secreta en La Moneda con el dueño de Palantir, Peter Thiel - El Desconcierto",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOem1saWpmMS1pcE1mUUVJaFVfS2hISVdkVlk0cGdJZmRST0xaUTBkWnRLc1AzTmZ1V1pOUTctaVMwazNYNFlkRUEyQXREWjdqUmRabWhlbDRaTlZKYm5UV1c5MlNkeW1KTmNtaW1RT3JKb1F4aEMtRWNCbGEyLTl4c3Bzdm5wejd5OEpJS3pjN1R5RmkwYXBGRUFIM2hWb0tYWnFJbFYwT3M4MUZ2cWw4elJuM0NTMk1Remd0bXNLTXJUOWZmMUE?oc=5",
+      "fuente": "El Desconcierto (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Cámara condena opacidad de Kast por cita secreta en La Moneda con el dueño de Palantir, Peter Thiel&nbsp;&nbsp;El Desconcierto",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-15T18:15:13+00:00"
+    },
     {
       "titulo": "Comisión de Minería y Energía indagará en condiciones de competencia y distribución del gas licuado (GLP)",
       "link": "https://www.elciudadano.com/chile/comision-de-mineria-y-energia-indagara-en-condiciones-de-competencia-y-distribucion-del-gas-licuado-glp/12/15/",
@@ -12,6 +23,20 @@
         "Diputados"
       ],
       "fecha": "2026-12-15T18:08:36+00:00"
+    },
+    {
+      "titulo": "Mirosevic vuelve a irritar al oficialismo: citó sesión para el 24 de diciembre",
+      "link": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/mirosevic-vuelve-a-irritar-al-oficialismo-cito-sesion-para-el-24-de/2026-12-15/150133.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "La decisión de la presidenta del Senado, Paulina Núñez (RN), de convocar a una sesión de la Cámara Alta para votar la insistencia del Ejecutivo por el proyecto que amplía de cinco hasta por 90 días el periodo de detención de inmigrantes irregulares, desató un nuevo cruce entre el Gobierno y el presidente de la Comisión de Constitución, el senador Vlado Mirosevic (Partido Liberal).\nLa iniciativa bu",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Senadores",
+        "Diputados"
+      ],
+      "fecha": "2026-12-15T18:01:33+00:00"
     },
     {
       "titulo": "Reforma a la SMA de Kast podría permitir que casos como el de Anglo American eviten multas por daño ambiental - El Desconcierto",
@@ -5637,29 +5662,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-11T00:35:54+00:00"
-    },
-    {
-      "titulo": "Diputado Sánchez (REP) defiende meta del Gobierno de expulsar a 330 mil migrantes irregulares: “El compromiso está y se ha ido cumpliendo” - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNYUF4Z1Q2cVpGaEFVSi1maG1tUGhjczJwdXVWaUF0UkEzVk1IWUZPRHdDcm5OMjQzOXQ3VzJNZGdQZUszZ2lyMUNmSnY2R3RRRnlXalE4Z2xRbHRkbG02NndabkdSazBlV2F4MWJTTWhTbHhXX1BaeVNwOTlyTTR3TnZ2Z01OVTdjUVN0cVdRcUdFTzZhQTRzRTFJOEpJZFdyZlBfOFlqMGhWT3ZZZU5ObVlxc3pFT1ExUjhoQi13c0dTMzBIOHFGeXVfdFJJd29Gb1RiMXBobmtPZEJGOUh2MWV3UkVMOEpzODd6S1V6aTM1QTcwbDY2MHE2N3ZVV0Fwb1BSVA?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Diputado Sánchez (REP) defiende meta del Gobierno de expulsar a 330 mil migrantes irregulares: “El compromiso está y se ha ido cumpliendo”&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-11T00:27:29+00:00"
-    },
-    {
-      "titulo": "Milei negó ingreso a Argentina a diputado español Enrique Santiago, invitado a Encuentro del Grupo de Puebla",
-      "link": "https://www.elciudadano.com/latinoamerica/milei-nego-ingreso-a-argentina-a-diputado-espanol-enrique-santiago-invitado-a-encuentro-del-grupo-de-puebla/12/10/",
-      "fuente": "El Ciudadano",
-      "region": "Nacional",
-      "resumen": "El Ciudadano\nEl gobierno de Javier Milei negó la entrada a Argentina a Enrique Santiago Romero (en la foto), diputado español, secretario general del Partido Comunista de España y exsecretario de Estado para la Agenda 2030 en el gobierno de Pedro Sánchez, quien venía como invitado internacional al XI Encuentro del Grupo de Puebla, que se realiza [&#8230;]\nLa entrada Milei negó ingreso a Argentina ",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-10T23:52:12+00:00"
     }
   ]
 }
