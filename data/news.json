@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-16T16:16:12.983180+00:00",
+  "actualizado": "2026-12-16T16:31:43.116223+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "A horas de la inscripción: Hube depone su candidatura a presidir la UDI y allana camino para el retorno de Longueira",
+      "link": "https://www.theclinic.cl/2026/12/16/a-horas-de-la-inscripcion-hube-depone-su-candidatura-a-presidir-la-udi-y-allana-camino-para-el-retorno-de-longueira/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "La diputada vista como posible contendora para presidir el partido frente a Jorge Alessandri sostuvo en una declaración pública que hizo \"todos los esfuerzos por alcanzar un acuerdo de unidad\". Ante el fracaso de aquello, definió no competirle a la lista que integrará Pablo Longueira, quien generaba mayor aprensión en un sector de la UDI. \nThe post A horas de la inscripción: Hube depone su candida",
+      "categorias": [
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-16T16:29:42+00:00"
+    },
     {
       "titulo": "Parisi desafía a Kast por rechazo a retiro para cesantes: ¿Bajará el sueldo a ministros para aportar?\" - BioBioChile",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMmhoSzg5UnVMSGUzdzlvMXFCc3JmYjZIQzIzcFNMd2c4anJudHRxdEQ5anY3RDZNU3FwcmdGZG5CaEFHQkNsLW9Pd25IQlMzZGxVNTkzSnJMaDVFamc5a3hCLW1BelZ4QnVza25xdFZoM3RjYnpNVjdkeDlISDN1UWlfb0lLNmFxRHBGZFFPNTlrcldCSUx3RndoNkE5RDZ4QnI0c1hTYWdkZUVfejdqWHdUXy1RZFdXQlJKLV91UXV4a0ZzcjJpLU1rdGZIM1BGd05FU2JLVkZocC1EbW9zMXh6Nkd5bS1kSEZxaklmVC1UbjZCaVBR?oc=5",
@@ -46,6 +58,17 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-16T15:56:12+00:00"
+    },
+    {
+      "titulo": "Diputada Pérez pide al Gobierno ampliar sus medidas económicas: \"Falta sintonía social\" - Universidad de Chile",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTWNiOXVrRjNSMGNraFdSUHJmTE1USXg4NV9aNnVSR0JzcTF6NEtsMUhXQTNJZ0pfU2plVWg4aDBTaDRsQUJ2Mk5kbG1lOUd0NmpHQ0FJYUNDOEM0TDd1LXpianpSMG5LOW9PYmZyVVFzWURWLXBCQlhvZ0lOdlpkdXhqckxGUURlc0VEaDNlcno3YlhUMG1GTEZwNExwYm5pWVA3b3RaUnJ1ZmVLQkNfc3RnclYxazZTTDBMMg?oc=5",
+      "fuente": "Radio Universidad de Chile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Diputada Pérez pide al Gobierno ampliar sus medidas económicas: \"Falta sintonía social\"&nbsp;&nbsp;Universidad de Chile",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-16T15:54:21+00:00"
     },
     {
       "titulo": "Ahora en DF | Kast asiste a puesta en marcha de obras en Nueva Centinela y critica: “Hay mucho ruido político, pero el que necesitamos es el ruido productivo” - Diario Financiero",
@@ -5641,28 +5664,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-12T01:46:47+00:00"
-    },
-    {
-      "titulo": "Mirosevic apunta “agresividad” de Arenas y emplaza a Kast: “Presidente, pónganse las pilas” - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRGRhNm9iSjJRdnZZbWNOSTB5STBPX3hJa3A3SktZWG90bmNYR240NjY0am5BdUwwVnN5ZElhN2NmaGU4MG1jSm1iT2RicGxwcnJaQmhkZk1nWWxrdG9Hc3p3b29DUEFhaXFiZmRMXzdKNzNrR2pZX1pZV0d3clpRZ1oteXNERXQwYXEwTE82dHVtZm5OY3dWTUwwZTNHZlUy?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Mirosevic apunta “agresividad” de Arenas y emplaza a Kast: “Presidente, pónganse las pilas”&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-12T00:47:41+00:00"
-    },
-    {
-      "titulo": "UDI de La Araucanía convoca a elecciones internas para renovar sus directivas - Diario Tiempo21",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYUNLdUlWaF9tTmNSMjJvNVpCTEhuWWNpaWRwLTJOZVFTcmdSSE1VSDJ3WEJacmlYbWpnbWI2bnlyemhONUt0bzhGTm9ic2ZUZDlhclM2eG9LT0lEWm5tM3BWYWlTaExEQkdvd2ZJUkdMaTljZDNXQUJYcnpGbFlzbXZGendGdFlhdWlReDVBeTFkVHNFdmZVbU9OZm9VVk5iNjRsdA?oc=5",
-      "fuente": "Tiempo21 (vía Google News)",
-      "region": "Nacional",
-      "resumen": "UDI de La Araucanía convoca a elecciones internas para renovar sus directivas&nbsp;&nbsp;Diario Tiempo21",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-12T00:22:34+00:00"
     }
   ]
 }
