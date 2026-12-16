@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-16T22:01:26.631821+00:00",
+  "actualizado": "2026-12-16T22:16:31.754372+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Kast dio vuelta el meme: Somos el peor país de Chile",
+      "link": "https://www.elciudadano.com/chile/kast-dio-vuelta-el-meme-somos-el-peor-pais-de-chile/12/16/",
+      "fuente": "El Ciudadano",
+      "region": "Nacional",
+      "resumen": "El Ciudadano\nLa Cepal, en su Balance Preliminar de las Economías de América Latina y el Caribe 2026, señaló que Chile es el único país de la región que terminará con recesión: presentaría un -0,5% de variación del PIB. Es decir, nuestra economía decrecerá. Algo completamente inédito, pues las proyecciones cuando asumió Kast arrojaban un crecimiento de [&#8230;]\nLa entrada Kast dio vuelta el meme: ",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-16T22:13:57+00:00"
+    },
     {
       "titulo": "Presidente Kast propone a Juan Andrés Fontaine como consejero del Banco Central",
       "link": "https://www.lanacion.cl/presidente-kast-propone-a-juan-andres-fontaine-como-consejero-del-banco-central/",
@@ -35,6 +46,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-16T21:18:44+00:00"
+    },
+    {
+      "titulo": "Agencia Uno denuncia restricciones a la libertad de prensa en el Senado por foto de Camila Flores - El Mostrador",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZUJQbTVxVWNtRWZUOUZJSzl0cWhRa054NUt2YVY1MHFjX3lwQnRQQTc2dE02bjRzUFlKVERseEtoQXdoY1VRT2RWeXBnNmhTaTV6cU5XdkZDcWpuQ0J5cno4Y1FQRTlLblhCd0R6M2l4Y1dncktMaWN6cjhTNGdnckxIYzFCdzR4ckVuN2xta0lFU0ZZaENUaE8ydGw4bWV5Q1pabjNjUFdPVVhoQ1NpZEpOaGtBWmIzZzRzTGM4NGxoNkpScldjRjd2YzR2SVpSeXRubzZ4b2NuOTkwMW9DVnlvRG4?oc=5",
+      "fuente": "El Mostrador (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Agencia Uno denuncia restricciones a la libertad de prensa en el Senado por foto de Camila Flores&nbsp;&nbsp;El Mostrador",
+      "categorias": [
+        "Senadores"
+      ],
+      "fecha": "2026-12-16T21:18:16+00:00"
     },
     {
       "titulo": "De “entendemos la compleja situación de las familias” a “fue un error”: Las contradicciones en el Partido Social Cristiano tras apoyar el IFE laboral",
@@ -5646,28 +5668,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-13T12:26:43+00:00"
-    },
-    {
-      "titulo": "Columna de Kike Mujica: Remezón en Vivienda: el ministro sin apellido",
-      "link": "https://www.theclinic.cl/2026/12/13/columna-de-kike-mujica-remezon-en-vivienda-el-ministro-sin-apellido/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "Así llamaba el presidente Sebastián Pínera a Guillermo Ronaldo, su subsecretario de Vivienda, hoy ungido como ministro de la cartera. La decisión del presidente Kast es aplaudida casi por unanimidad debido a las credenciales y la biografía del ingeniero civil de la UC. Desde el “podujismo” pronostican que Ronaldo tendrá los mismos problema “estructurales” que el ex ministro tuvo con Hacienda. ¿Cuá",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-13T12:03:11+00:00"
-    },
-    {
-      "titulo": "Rechazan otorgar asignaciones especiales de sueldo a directores de Cesfam y cargos clave de la salud municipal",
-      "link": "https://laprensaaustral.cl/2026/12/13/rechazan-otorgar-asignaciones-especiales-de-sueldo-a-directores-de-cesfam-y-cargos-clave-de-la-salud-municipal/",
-      "fuente": "La Prensa Austral (Punta Arenas)",
-      "region": "Magallanes",
-      "resumen": "&#8211; El ente colegiado frenó la entrega de bonos extraordinarios a 16 directivos y profesionales. El Concejo Municipal de Punta Arenas rechazó el viernes, por cinco votos contra cuatro, la asignación del artículo 45 que la Corporación Municipal (Cormupa) propuso pagar en 2027 a 16 cargos de la atención primaria, entre ellos dos directores de...",
-      "categorias": [
-        "Concejales"
-      ],
-      "fecha": "2026-12-13T11:25:15+00:00"
     }
   ]
 }
