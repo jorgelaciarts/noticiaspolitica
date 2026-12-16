@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-16T23:31:28.425684+00:00",
+  "actualizado": "2026-12-16T23:46:39.443001+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Gasto del GORE en La Serena supera por amplio margen a Coquimbo - www.diarioeldia.cl",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdm9wYWJyNFFNTndTaUo3SFp3SFA0UmpzMEZZSDlBVXJjOGh6WWRLZm1CT2U0S1MtenNJcnozOHhmLUo5TE1BSGYtTUVfWWNnTHE3Vnk0R1lMbUlKcDZsNlFEUzFrV1pGajQxTG5xWUt5SnN2eWxNbk92dG5mQWdQdVVUOWZjUjRITVQ4MXBPZlBRV2QtYmx0TzhfQVpXcklkWVlBQWZhQld1TkFGa24xa0U0SVVUQjllblNv?oc=5",
+      "fuente": "El Día (La Serena, vía Google News)",
+      "region": "Coquimbo",
+      "resumen": "Gasto del GORE en La Serena supera por amplio margen a Coquimbo&nbsp;&nbsp;www.diarioeldia.cl",
+      "categorias": [
+        "Gobernadores regionales"
+      ],
+      "fecha": "2026-12-16T23:33:44+00:00"
+    },
     {
       "titulo": "Del exabrupto en el Congreso a la complicada relación con Quiroz: Los turbulentos 10 meses de Tomás Rau en el Ministerio del Trabajo",
       "link": "https://www.theclinic.cl/2026/12/16/del-exabrupto-en-el-congreso-a-la-complicada-relacion-con-quiroz-los-turbulentos-10-meses-de-tomas-rau-en-el-ministerio-del-trabajo/",
@@ -5659,17 +5670,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-13T14:36:15+00:00"
-    },
-    {
-      "titulo": "Encuesta Criteria: aprobación de Kast cae a 19% y desaprobación vuelve a su máximo de 72% - Diario Financiero",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSlRUS1czckhfSVY4ZHhrQjZvZWdsczg5M1R2LXc2ZWc5c0prazFiTllOR0V4MWdxOG1GUWR5cGZMdXRFX0NkSWhvV2NYU3RYUlpKSEVXT0NzMGNJOXhUOGhLLWxjX3BtaFU3cWNIeHZXRElsc280bkMzQ0kyUnM4RjhyNmNqRE9LbzdMNy1LVnk5S2s2ODhvSldZZEx3WkE1ODJLekZlSkRmakNoUklZaGw2MkJuMW50aUxpSQ?oc=5",
-      "fuente": "Diario Financiero (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Encuesta Criteria: aprobación de Kast cae a 19% y desaprobación vuelve a su máximo de 72%&nbsp;&nbsp;Diario Financiero",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-13T14:24:00+00:00"
     }
   ]
 }
