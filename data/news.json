@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T12:16:14.971225+00:00",
+  "actualizado": "2026-12-17T12:31:25.842836+00:00",
   "total": 500,
   "items": [
     {
@@ -48,6 +48,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-17T10:46:45+00:00"
+    },
+    {
+      "titulo": "ClicAM: el fantasma de SQM vuelve a la UDI, duro IPoM y Rau en la cuerda floja - El Mostrador",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSDE4NDBsa1l1cElNZGR2NGUyMUNfVUJUajNwaHYzWWRkT0RyN2hJQ2JNVFk5WF9EZmdWemFscW02S0UzdThvQk5uOUQxTUpBR1FRVjB0dnhOczFSdllpX0FwY3FEUFFZNElPMVlxbjdGaGhlNmZNOTFOLUhyMElwTTFSZUhQQzJxcVZRTzZWYkNOMEQ5Q1NVdjZIUDNTVEw1WEJvcFBuV1c0ZjE1WTlXUEl3bjRrVmdrU2M2MFd0QW9iVXd6aEZOWA?oc=5",
+      "fuente": "El Mostrador (vía Google News)",
+      "region": "Nacional",
+      "resumen": "ClicAM: el fantasma de SQM vuelve a la UDI, duro IPoM y Rau en la cuerda floja&nbsp;&nbsp;El Mostrador",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-17T10:00:34+00:00"
     },
     {
       "titulo": "Kast alista la salida de Rau y abre un nuevo ajuste en su equipo económico en plena crisis de desempleo - Interferencia |",
@@ -5653,17 +5664,6 @@
         "Elecciones"
       ],
       "fecha": "2026-12-14T00:56:31+00:00"
-    },
-    {
-      "titulo": "\"No tenemos la capacidad para expulsar a todos\": Diputados respaldan proyecto que fomenta salida voluntaria de extranjeros - Emol",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVUZjblFoMUo4R1AxdXdCVjFVWkpZNWNaR3ZyN0xhTV9xOXlmNXVsR2thdThWYlJfNXljSTlIV1YwVDZzcnNJbjlpQzVhZnF3MERHcl85SUZrNE5sZ2hzZnNTOXBqUEJ3Z0pxX0tSaGVVbHVPSFY5dU9UYlVidk4wVlMxbFFxRVF5LXBRelRXQkE3MTVnYk12TnZnV0FmSkNiNEFUd3NhZzRxSk85QXBJ?oc=5",
-      "fuente": "Emol - Nacional (vía Google News)",
-      "region": "Nacional",
-      "resumen": "\"No tenemos la capacidad para expulsar a todos\": Diputados respaldan proyecto que fomenta salida voluntaria de extranjeros&nbsp;&nbsp;Emol",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-14T00:32:22+00:00"
     }
   ]
 }
