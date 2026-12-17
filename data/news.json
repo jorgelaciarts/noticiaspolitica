@@ -1,7 +1,41 @@
 {
-  "actualizado": "2026-12-17T01:16:38.619927+00:00",
+  "actualizado": "2026-12-17T01:31:34.308735+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Senado declaró inadmisible el IFE para cesantes",
+      "link": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/senado-declaro-inadmisible-el-ife-para-cesantes/2026-12-16/222228.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "La sala del Senado declaró inadmisibles las indicaciones que apuntaban a la creación de un Ingreso Familiar de Emergencia para desempleados, que habían sido aprobadas por la Cámara Baja el lunes.\nLa iniciativa, ingresada por el Partido Comunista y el Frente Amplio, proponía aportes mensuales de hasta 250 mil pesos para quienes se encuentran sin empleo, que de acuerdo con el último informe del Inst",
+      "categorias": [
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-17T01:22:28+00:00"
+    },
+    {
+      "titulo": "Anglo American observa \"mejora sostenida\" en calidad del agua del río Mapocho",
+      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/anglo-american-observa-mejora-sostenida-en-calidad-del-agua-del-rio/2026-12-16/221628.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Anglo American aseguró este miércoles que las concentraciones de manganeso en el río Mapocho, detectadas después de que la faena Los Bronces realizara descargas de agua ácida en el estero San Francisco, \"han mostrado una evolución favorable\" desde el 8 de diciembre.\nEsta actualización se basa en registros de monitoreo hechos por la compañía en el sector de Puente Ñilhue, cercano a las seis plantas",
+      "categorias": [
+        "Elecciones"
+      ],
+      "fecha": "2026-12-17T01:16:28+00:00"
+    },
+    {
+      "titulo": "Crisis de empleo: lo que entregó (y comprometió) Kast tras la rebelión de los partidos - Ex-ante",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45WVlLRHlwMzZvMmJzWEl0UjNtZ2pMd3BWeUhLVGVyWTJ4XzR5OTh2T3AxcWRZQWJmeHh2NkpkT3N4TzZMYlMxU3UwQzJzLU9sMllfQlFSenVlQ2tJNFRhXy02UmRyZ19TcERFdHcwbGJGN3dkd3V3OWZB?oc=5",
+      "fuente": "Ex-Ante (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Crisis de empleo: lo que entregó (y comprometió) Kast tras la rebelión de los partidos&nbsp;&nbsp;Ex-ante",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-17T01:16:11+00:00"
+    },
     {
       "titulo": "Camila Flores: la polémica foto que habría provocado su enojo y generó escándalo en el Congreso - www.elnortero.cl",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWDVuNHlhSl9NQy1udFpXc3FacmlUNFdyenFmeXE1a3FyYmpkbnVhbkZmQW43TWNjdG1aUzgtY1FFdy1CaGFnRzBCUU5Pc3ktVWJJcl9fV3R0SERoa1kxR25pcDdSNWpXemp2bnI5aUp5UmRFMHFtNkNFdUVHSDlIbTgtcnhkNjNRYjJ6MF9fMEZIcFU3TFB2dmc0SE9lT2dZZUJKVHRGUTZwNGM0QzJKd09lbDV1cFY1blNzQ1ItUmtnQjQ?oc=5",
@@ -5635,40 +5669,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-13T15:47:29+00:00"
-    },
-    {
-      "titulo": "Puerto Montt reforzó seguridad en terminal de buses y llamó a la calma ante hechos violentos",
-      "link": "https://www.cooperativa.cl/noticias/pais/region-de-los-lagos/puerto-montt-reforzo-seguridad-en-terminal-de-buses-y-llamo-a-la-calma/2026-12-13/124328.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "La Municipalidad de Puerto Montt, las policías y la Seremi de Seguridad realizaron un despliegue conjunto y llamaron a evitar una alerta desproporcionada en la comunidad frente a hechos puntuales de violencia registrados en las cercanías del terminal de buses y otros sectores de la capital de Los Lagos.\nLa declaración surge tras una reunión de coordinación entre las autoridades, instancia en que s",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-13T15:43:28+00:00"
-    },
-    {
-      "titulo": "Senador Mirosevic tras emplazamientos del presidente Kast: “El Gobierno no tiene por qué desesperarse, no soy un antiagenda de seguridad” - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWEJCYnUyQlYwdkMtSkZtZEh2VC03YThvMDhOaFBvVGhwS2FLbndCcHBzTnVMaDN5VWRBYkNkWmlVZTIteWpvMlBYcnA4NmJiQzJCbVpMSkFxNVlmUDEzeVFsTDIwOW5UdTB4Yi1nZTRpemFWSWpWM2pUX2Y2Um42Nm45aFdxSG1LUVpjVXRVejRNX0d1d21zcjlLYmtCUGpMSVhrTG5nQ20wRFpJdkdOdm94QUduMjcwNzZlZ1p5YTdBTV9kbWtqZkNvb05RTmJWVklLNVRRM0NmUDR4eldlc3hiOUZDbng3WWlkM1RhTFQycHZYQVVr?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Senador Mirosevic tras emplazamientos del presidente Kast: “El Gobierno no tiene por qué desesperarse, no soy un antiagenda de seguridad”&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Presidente",
-        "Senadores"
-      ],
-      "fecha": "2026-12-13T15:25:28+00:00"
-    },
-    {
-      "titulo": "Caso Firmas: Karina Delfino plantea que senador Castro “debiera dar un paso al costado” de la jefatura de comité - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMGVRcl91Qm04OUoyTWtxeERrUUZiZGk2akFfbUVCS3FlaTg4aVptaS1XWU9FYy1Fd1VtTUZPcFBPYmRSV01QZWs3Vmg1WTNXQUQ3RDBzM0ZGR3ZpS3hWeDFPcVducllQQzJDbXNpaE8zQXpiTzdIWGlDZm83bGlzcWZpQ2hmb3hqYjFrOU5DS0xpV05ualZiTkRoNTlDZUotd0kza0dvaXYzTkxhQzNWd2dBTTAtVXpqaG90bldvUkhseENVaHVDWGtQRzViY2V3bGpGTVBZdUxjQ1lXOVJPc1JvNzBwUU1w0gGKAkFVX3lxTE1xVzFibkZDSi05SDdHOTJrSi00bEZqb2FrOHl1NE91U0RsaHJ0WHdVMHplcE1IQXMwT1VUVEhNekFNVFNEZW9DWk1XZmY0ZTJ5VjBubzdMVEpjQlpDa3M4NDI2ZHR1M3puUWpGR2x1LVdiSjdRNEdvNHl2azNCLTc4MVY4WnF0TUNXaWdaeTJza3dTZ1oxalc1QjVHOENMWk43UFdFdENsUC02NGtPZnFvcEhEWWJTRG11QW4xUTEzanFEZnMzRkpKZlZ6TG1Ja3IwT29QWlhENXRPWUdFSU1YMGFoMGl5aFpJOFFYd3RIREUwdWxUYUJFVENJWGFkX3BlcTVJODl0cm5n?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Caso Firmas: Karina Delfino plantea que senador Castro “debiera dar un paso al costado” de la jefatura de comité&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-13T15:23:59+00:00"
     }
   ]
 }
