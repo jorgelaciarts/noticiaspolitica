@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-17T21:01:48.594403+00:00",
+  "actualizado": "2026-12-17T21:16:29.551486+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Diputado Bernardo Salinas cuestiona eventual cambio de gabinete: “Lo que tiene que cambiar es su política” - El Observatodo",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSWQxcGRCall3N3lLdEpwQnNiSFM5RTdlVHZoaFYtaFVzb2lqal9UeHpxZzh4Tkt0YkMzOHprZFVjaXlGTmZCN3FhU1RtSmI1R1VDU25qbGdENTVjMG5rMGhYVENHQklIU0dGWVlsTlVBWmlZcGJkN0ZzSWFiVklQaTB4cERxa1ZEbDhCMTc0QXA4Rk9WS0ZUMUlyM2x2TEZ4eGZfUnNoeExyVlhkTE1CU3NIblNDdEdVS29GSFlrZHRBQVFzRXJEWQ?oc=5",
+      "fuente": "El Observatodo (La Serena, vía Google News)",
+      "region": "Coquimbo",
+      "resumen": "Diputado Bernardo Salinas cuestiona eventual cambio de gabinete: “Lo que tiene que cambiar es su política”&nbsp;&nbsp;El Observatodo",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-17T21:06:33+00:00"
+    },
     {
       "titulo": "“Schalper no es un hombre que se vaya a quedar callado”: La respuesta de RN a la molestia republicana por ingreso de Chile Vamos al gabinete",
       "link": "https://www.theclinic.cl/2026/12/17/schalper-no-es-un-hombre-que-se-vaya-a-quedar-callado-la-respuesta-de-rn-a-la-molestia-republicana-por-ingreso-de-chile-vamos-al-gabinete/",
@@ -26,6 +37,17 @@
         "Senadores"
       ],
       "fecha": "2026-12-17T20:50:35+00:00"
+    },
+    {
+      "titulo": "Alcalde de Puerto Montt exige despliegue del Ejército tras tornado: \"Lo que necesitamos son manos\" - BioBioChile",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUFNpd0Q1ZGszM296Z0dfRjJlT2JLZUdPWnhTT1FtMjJKbW5Tbm1OdmZkNXgzdkpuSWh0bDY4dWhYMDBmdjNXeGdZNzFxcXppSnVWMkF5Sm5SdEZ3NlR4YXR1dlNWWmR5ejVKdDh0RVg3MFd3dGFqVlhTbkdISXhqRlNsRDVTX0FFVHNrTmw2Nzg0QTNSUHNaeFBSS08yRFpDTUJFbXBpTFFXWk9SOVN2SHZPRW1BOWVRUGxvQWZvMHJrODhsN3FmbENDOHdsWGR2aXF3SERhNEpGNUFVNGVGS2I5VXZoUDFqSk82b0ozUFNDNFBldHpmdlYwWDhsX3Vra3V2M18yZmw?oc=5",
+      "fuente": "BioBioChile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Alcalde de Puerto Montt exige despliegue del Ejército tras tornado: \"Lo que necesitamos son manos\"&nbsp;&nbsp;BioBioChile",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-17T20:49:07+00:00"
     },
     {
       "titulo": "Quiroz rechaza prohibir la publicidad de casas de apuestas online: «La gente va a participar en la ludopatía igual»",
@@ -5632,29 +5654,6 @@
         "Senadores"
       ],
       "fecha": "2026-12-14T21:09:46+00:00"
-    },
-    {
-      "titulo": "Diputada Santelices (Ind.-UDI) denuncia ataque contra su vehículo camino al Congreso: “Yo solo sentí la explosión” - Radio Pauta 100.5",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRm5ES0tja0JRQ1I5aVlBWmR6a1hTcmpEb0xCcktRRTVpREVZVTN0eTdTY2NfYmVVdGFVcld1SVZTMTRrZ0JYQ1psdGVBekRMMVg3Z0hhT1BPSnV5aGNmcVJFekZuM2lYWjljSGx0ekhkMlA4d0JBR25RVVg5UnFvSHQ3cjZGQXFONURzdmdsa1Zrdk5RWnVmc3RzSlVRNXZpOVdEOVgzVW9XQ3htdk9idFVFSUxEdTZZMnlZZjF2ekxySUNUcDBpYw?oc=5",
-      "fuente": "Pauta.cl (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Diputada Santelices (Ind.-UDI) denuncia ataque contra su vehículo camino al Congreso: “Yo solo sentí la explosión”&nbsp;&nbsp;Radio Pauta 100.5",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-14T21:08:18+00:00"
-    },
-    {
-      "titulo": "Cámara aprueba solicitud opositora para crear comisión investigadora por rebaja de penas: diputados podrán citar a Rabat - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZGF4ejNDTklvQ3E2ZEpoSi1TS0hCTmhhc0luYTNnbVBQeDVRbVFsOFN4ZkU0cjFBQU9fNkxQVHFjVFJ6VW9wU0pxeE00SzUwSXlCaGpJUDZaUWl0cGRzSEd5TGJmZ0h0cmlMa2ZMMVZtRkVNME56X2FXbTlhaURIZlgtX2plMVloMEtFSS0ycUR0b0NIRDNONC1RYjdqbzQzcG1RNTFFUXpreEc5ZW1BVDFONTF0dmU2bkQwX0xfWnRrM3E1VzRKOVQ1QkV3bkVhQkplWWkzT0VlSV9FNVNrWERocV81bG5xYVNjSzNqS3ZPNnpPMXfSAZcCQVVfeXFMTkxzYk9BenU0VTROOXREbDBjMHg5N3RCc0EwclRBWEJzRDFiS25xdEMwQTJ0Q3Y0NjdmT0phc1NCRHhsRmtHMWxSamtRQ25pOHd0Q3FuQTQycUtEN3BiYXlGc1R0QUxJOXg5NUtQQlU0em5TOVl2bHloaHlXOFZVRURfeE1zNGNxRWtZTUZyWnREbU9HZUtpMTJfazRrRVoyZmg3UnlvM0lQWHotU2pQcXhCdi15VklhdUplM1Z5ejZ0NG9nanY5N1JyZlhqWjhWdHVkekRpc01MX1poT1d5anU5SkZUWW9RMGxwc1VyLXRfVVp3bnhiaEh5OV9mTGlTbG9XQTcwbE1ieVJ6d0RURWlBRDdEaVZz?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Cámara aprueba solicitud opositora para crear comisión investigadora por rebaja de penas: diputados podrán citar a Rabat&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-14T21:00:34+00:00"
     }
   ]
 }
