@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-17T22:46:28.380777+00:00",
+  "actualizado": "2026-12-17T23:05:16.909344+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Marcel: La ciudadanía no aguanta esperar hasta que llegue el largo plazo en la economía",
+      "link": "https://www.cooperativa.cl/noticias/economia/crisis-financiera/marcel-la-ciudadania-no-aguanta-esperar-hasta-que-llegue-el-largo-plazo/2026-12-17/194822.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El exministro de Hacienda y expresidente del Banco Central, Mario Marcel, subrayó en Cooperativa la importancia de que el Gobierno implemente medidas de corto plazo para ayudar a quienes ya sufren las consecuencias de la crisis económica que afecta al país.\n\"La demora en responder, y el fijarse solo en el largo plazo, un poco como haciendo hora hasta que llegue, creo que es algo que ni la política",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-17T22:48:22+00:00"
+    },
     {
       "titulo": "Elecciones en la UDI: Por qué Longueira corre un alto riesgo de quedar inhabilitado - Ex-ante",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tOE1OOEc4Ui1McjlZYkVreU92ZmstYTMwNzVDWm5UY0YyZkNFRlhzV1B2MlA5dEE1VGNjaW9LUThyam9EQzBhUHZBdnRYbVhVX18tcFlDN0R5b3g4ZWk4bm5WbVRSQ094bzl6QUpLeUNmeTkyRUYyNHlB?oc=5",
@@ -5638,17 +5649,6 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-14T22:50:44+00:00"
-    },
-    {
-      "titulo": "El Coyhaique que sueñan: Niñas y niños del Jardín Sobre Ruedas presentan sus propuestas al alcalde - El Divisadero",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPT2ZMdFVVeE55azR0V2dDaUhreGVuTG84QVBNTnNWdWxDakg1R1hoYmpZVEdNWEtFMEwyTEN1ZmNYdkhkVHg4cTZfaHkzMnM3aDNwa2pJbVB0UDZ5RHFaYU9BOWk5NUVDeGQzYmstbjA2cGNqSFFlZDJCb0tmWHBHRElHUXlhREliTnMyS0ZOZXJnUEp0TnNWcDZlb1VqMy1qNUZHV1BwNkpZSHU3bkROX2JsblhxSlNBSlBTajEwbDYtTDlCQzRsTkZCZkRmbWQwb2MyOEY3WUZpbWU1TEdOZzVuLU9sZDdUbW80VkdYdXZSZEhtZWc?oc=5",
-      "fuente": "El Divisadero (Coyhaique, vía Google News)",
-      "region": "Aysén",
-      "resumen": "El Coyhaique que sueñan: Niñas y niños del Jardín Sobre Ruedas presentan sus propuestas al alcalde&nbsp;&nbsp;El Divisadero",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-14T22:47:10+00:00"
     }
   ]
 }
