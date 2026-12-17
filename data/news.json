@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T22:01:37.508494+00:00",
+  "actualizado": "2026-12-17T22:16:24.560613+00:00",
   "total": 500,
   "items": [
     {
@@ -45,6 +45,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-17T21:27:03+00:00"
+    },
+    {
+      "titulo": "Bancada PDG acusa \"improvisación salvaje\" del gobierno tras salida de Rau y anuncio de cambio de gabinete - Teletrece",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ295dkI5SjFMU2dDR2pBeE0tdkZsejdOZkxzcWdUbjBJQWQ0aGdXQlZoLVduNzFIdWN6VFdLWXhYWXlmajdhVTBGMGYzSnN5ZFlhWFhxYmJXNGVneUxLdmFkQ01KcVV0WERLWlNycTNNX09WWU5vVGdxOS1PLTMxZ2FQenFnZlZzWWhJd0NtTklVS0JqZmZxSkNubW5ROElnaEVDOVYzeHQzQWgzRnJHdzZNbmlXWWJ4UGRFUEUzMlo?oc=5",
+      "fuente": "T13 (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Bancada PDG acusa \"improvisación salvaje\" del gobierno tras salida de Rau y anuncio de cambio de gabinete&nbsp;&nbsp;Teletrece",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-17T21:20:00+00:00"
     },
     {
       "titulo": "Diputado Bernardo Salinas cuestiona eventual cambio de gabinete: “Lo que tiene que cambiar es su política” - El Observatodo",
@@ -419,6 +430,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-17T17:37:32+00:00"
+    },
+    {
+      "titulo": "Evelyn Matthei asegura que Quiroz es culpable de crisis en gobierno de Kast: Se ha equivocado una y otra vez - El Desconcierto",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVnRYOFlyX085X0E0OElxUVV5Nm4ySnZJZVU0QXVKVjdEeVpPS1owNkFQWkpVOU1VZXMyYy1nOTZ3VlBCRVM5TEdYTU5RbXVWb01lZ0NFeTB1RDFobWZsc2k0U0U0OWpnWE9RNTF3eVZjSHFwaGlBSHp3V2l1MEtXcFFfLUxkRGVKaVNSTW90cC1QeVNRYzJ4TzlMWkt6LWVlS2c1ZVhVUkE0MzNhNmcwb2M4OHRwTTAtbm1pX3l5ZFNnYWxKdzJEVzE5X0FGdVVEV0lrQ0MxcE0tSzZI?oc=5",
+      "fuente": "El Desconcierto (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Evelyn Matthei asegura que Quiroz es culpable de crisis en gobierno de Kast: Se ha equivocado una y otra vez&nbsp;&nbsp;El Desconcierto",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-17T17:36:00+00:00"
     },
     {
       "titulo": "Presidente Kast prepara cuarto cambio de gabinete con llegada de Schalper y Ramírez y eventual traslado de Rincón",
@@ -5627,32 +5649,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-14T22:40:14+00:00"
-    },
-    {
-      "titulo": "Diputada valora respuesta del MOP a requerimientos de vecinos de Alto Baguales - El Divisadero",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVnlMS1lwS3BHLWw1d25QYnlhcVEzbTRRNDJQOUxTYTUtLXgxS0pRZnl5OGlqWEg4M0hTTXZmejIyZVFWOEN2MkJraGtOcWQ2c3VpaW1OMU9yTkVIUlNQeVNZRWU4MDBvMHVBOThHQnZTaGdXMXA2MXpPYjdwMXRoS3g2anN0bHJ2U0hrN1VmMDFjazE4OGktZjc2bmhwakxzZE9pMUdXOFhWaVlxUW1UZGQzQTl3NkRTM3pLTVE2Rlc?oc=5",
-      "fuente": "El Divisadero (Coyhaique, vía Google News)",
-      "region": "Aysén",
-      "resumen": "Diputada valora respuesta del MOP a requerimientos de vecinos de Alto Baguales&nbsp;&nbsp;El Divisadero",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-14T22:37:26+00:00"
-    },
-    {
-      "titulo": "Desempleo: Chile Vamos exige subsidios laborales y Hacienda evalúa nuevas medidas",
-      "link": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/desempleo-chile-vamos-exige-subsidios-laborales-y-hacienda-evalua/2026-12-14/192259.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "En medio del cónclave oficialista realizado este lunes en Cerro Castillo, en Viña del Mar, las cifras de desempleo se instalaron como la principal fuente de presión de los partidos de Chile Vamos hacia el Gobierno.\nLas colectividades del bloque consideran insuficiente el alcance del plan \"Chile Despega\" y exigen al Ejecutivo implementar a la brevedad medidas complementarias, entre ellas la creació",
-      "categorias": [
-        "Presidente",
-        "Partidos políticos",
-        "Senadores",
-        "Diputados",
-        "Elecciones"
-      ],
-      "fecha": "2026-12-14T22:22:59+00:00"
     }
   ]
 }
