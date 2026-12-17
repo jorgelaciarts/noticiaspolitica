@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T15:31:21.181708+00:00",
+  "actualizado": "2026-12-17T15:46:47.419622+00:00",
   "total": 500,
   "items": [
     {
@@ -68,6 +68,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-17T15:03:55+00:00"
+    },
+    {
+      "titulo": "Interceptaron un auto en Cerrillos y mataron a tiros a un empresario chino",
+      "link": "https://www.cooperativa.cl/noticias/pais/policial/homicidios/interceptaron-un-auto-en-cerrillos-y-mataron-a-tiros-a-un-empresario-chino/2026-12-17/120308.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Un empresario chino murió baleado en medio de un asalto ocurrido la mañana de este jueves en la comuna de Cerrillos, donde un grupo de delincuentes interceptó el automóvil en el que viajaba junto a otras dos personas -de la misma nacionalidad- para robarle dinero.\nEl ataque se registró en avenida Pedro Aguirre Cerda, en la intersección con Escobar Williams, cuando las víctimas se trasladaban desde",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-17T15:03:08+00:00"
     },
     {
       "titulo": "Codelco descarta cierre de Chuquicamata y evalúa extender operaciones del rajo hasta 2038",
@@ -149,6 +160,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-17T14:18:12+00:00"
+    },
+    {
+      "titulo": "Cambio de gabinete tras salida de Tomás Rau: Diego Schalper y Guillermo Ramírez dejarían el Congreso para integrarse al Gobierno - Meganoticias",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSTVpaXEyYTVMUVIwYVVrZnMtdnluanhYVXVJT3F0dWhONEtsWnlLTy0xZnRGVTJoalVqZ01aWi01eUdKa1lick1aSU5YRjlReVE3bUdYdDhzR29uYnh2OTZtcWh6VHEzVVJiU0ZRMWhhRWxqYkhZWUJUWkd6Q2pPakpGY3plUGxQUjFyVW90Z2FpbmoybWNaOGNrekttRzdQcm9ZS09udWJMbmp3azBjd3M1aUhfNzNjaHBQOTViT0wxNHlPaUt6RDBwLWlOQ1JsV0NlVnZjcVUxdUJySl9QS3dNcFRXWTBKS0dxYldNREhxTEHSAfgBQVVfeXFMTUxkS0JSMERuU1BmNTFTNDA2LWRHakd2MkpfbDFIRTc0dFdQVkFvX3ZIdUlYb1I4RTgwU05zdndvYVduMGhuUU9qU1cwVzdBWkVpTUhuRVJOV2R4R2V0MTVQQ3RqMlhwb2tKelFrX2RkMVg2bDhTMWNwclJfS0hHZWNjaERpNlB0X01hUkFucV9acVMwQ005bVJRaDJjNUYzYW1QbENNYkZGd0hCSWpYcGtRUlZoMTNmYUVTblJPYUFpZDdvMXA4SEdJcThBSnRUMWQyMHlvTTgwOURtOVVwMXliQWFrRnBoVThKcjJjbURTZHdscWhiRHE?oc=5",
+      "fuente": "Meganoticias (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Cambio de gabinete tras salida de Tomás Rau: Diego Schalper y Guillermo Ramírez dejarían el Congreso para integrarse al Gobierno&nbsp;&nbsp;Meganoticias",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-17T14:07:00+00:00"
     },
     {
       "titulo": "No solo sería Trabajo: los tres nombres que suenan para el cambio de gabinete de Kast - ADN Radio",
@@ -5637,30 +5659,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-14T14:28:07+00:00"
-    },
-    {
-      "titulo": "Fundación Jaime Guzmán: \"No hay que ser mezquino con el Gobierno\"",
-      "link": "https://www.cooperativa.cl/noticias/pais/gobierno/fundacion-jaime-guzman-no-hay-que-ser-mezquino-con-el-gobierno/2026-12-14/110228.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "El director de Formación de la Fundación Jaime Guzmán, Claudio Arqueros, abordó en El Primer Café la baja aprobación en las encuestas al Gobierno de José Antonio Kast, frente al que llamó a \"no ser mezquino\", teniendo en cuenta que lleva apenas nueve meses de mandato y tiene éxitos legislativos que exhibir.\nDe acuerdo con los últimos sondeos de Criteria y Cadem dados a conocer el domingo, el recha",
-      "categorias": [
-        "Presidente",
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-14T14:02:28+00:00"
-    },
-    {
-      "titulo": "EN VIVO: Presidente Kast realiza anuncio de rebaja de tarifa desde el peaje Troncal Quillota - Emol TV",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeTJfUHhOZkh1QVRPNHo4NXNOWWloTmItblN4ZkgzcVY5Z2szdmF1NGczaDJXaHc1ZWdhdjI5ME8yMUhfcHlRRXctRUFJRHZSczlSS3RubFRBSDlvcmkxM1djdGMzajM5b2hZdk5XbkZjbm03TndjMEozTWx2amdzczhwNC1lQ2VYcDREWTVVenJTeHlQMEYyMW1PZ3dVNUVtN1lmeFJpR3JKa0duZjRqWC1QY2FPNHFmTWZoSFNDX0tIVUo0RFV1LXZLWU1NRmZzcHc?oc=5",
-      "fuente": "El Mercurio (vía Google News)",
-      "region": "Nacional",
-      "resumen": "EN VIVO: Presidente Kast realiza anuncio de rebaja de tarifa desde el peaje Troncal Quillota&nbsp;&nbsp;Emol TV",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-14T13:59:17+00:00"
     }
   ]
 }
