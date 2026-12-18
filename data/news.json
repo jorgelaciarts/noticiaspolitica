@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-18T10:01:24.031887+00:00",
+  "actualizado": "2026-12-18T10:16:25.692458+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Docentes protestan por desvinculaciones y fusión de cursos",
+      "link": "https://laprensaaustral.cl/2026/12/18/docentes-protestan-por-desvinculaciones-y-fusion-de-cursos/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "El Magisterio manifestó su preocupación por la reducción de horas y funcionarios, mientras que el Frente Amplio Magallanes cuestionó las medidas contempladas en el Plan Anual Local 2027. Distintas comunidades educativas de Punta Arenas se movilizaron este jueves en rechazo a los recortes de personal y la fusión de cursos contemplados por el Servicio Local...",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-18T10:04:33+00:00"
+    },
     {
       "titulo": "Quiénes llegarían: Presidente Kast realiza este viernes nuevo cambio de gabinete - 24horas",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92MWMxb3FZTjUtLVl4cXVRLUlwcm9SZE1RblB0T1FNSXJuVHgzXzNaUTN0cHRGd0N1R3lCME5La2hrdktiSFR6TENJWGdGNl80OEpKclYxeXhNRmxReVh1UlBkSmQ1aHJWSXV2QWhzWnJUUdIBd0FVX3lxTFA1NW9QdHh1NXBDMHFiQnR0NUdXM2VUeThRazBIMnNXV3FnNDVKS2tVVk0tLU03dFVOZU80TDRqQS11eUd1UFpqQUFBU3NJTUR0eDRtdzFEWUpmWXoxcGVlUUpaZ1ppaUFVdVdSWk1Ja2ZaNlo2NW8w?oc=5",
@@ -1202,6 +1213,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-17T15:47:31+00:00"
+    },
+    {
+      "titulo": "¿Por qué no se fue con Poduje?: Las razones de Kast para separar cambios y conceder a Rau un espacio de descargo - Emol",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYlpjbk5GUTY1UDZoNTg1dXJjNGRHYUw2Unh2bjRhYUxRWTl1U2UwSDVOSHd5TkpqME9iS3Z5S1dYZHE0U0NSZk94a0lEeEhRZExIeGJjOUpneWFheEVlZTRHa2N2cnJISmdlYkxPNEJaUjIyYmVUSWxtSUtxUlNYWVFrRVdiM01wTzdRQnlJcERSdEt5RmFaVA?oc=5",
+      "fuente": "Emol - Nacional (vía Google News)",
+      "region": "Nacional",
+      "resumen": "¿Por qué no se fue con Poduje?: Las razones de Kast para separar cambios y conceder a Rau un espacio de descargo&nbsp;&nbsp;Emol",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-17T15:37:00+00:00"
     },
     {
       "titulo": "GORE de Santiago en alerta tras contaminación del río Mapocho: “Hay que saber si los alimentos son aptos para consumo” - ADN Radio",
@@ -5627,29 +5649,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-15T09:12:17+00:00"
-    },
-    {
-      "titulo": "Kast fija el empleo como prioridad y hace autocrítica / Auth dice que el Presidente “debe asumir que es un gobierno de sacrificio” - El Líbero",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQQTRDcVBpcEFmRk1wd1daUHVPc1J6bU9TNW84Q05XQVhvNGNycXBzVTY1WlFFV1V4b2JyTjcyTUV5QUdsMWFiSE1hSHI0b1lHempYemExZVVEc3FvM0RBZUxvVVRfNDNzTjFkX2ZrbTFVcmRfdERtRVdtZm02MHNoR2h6SWRqLXZ4Q2YzTC1wblhPLXF2R3NuemFKQ0tjNXE4amhORnpWU2tybmx3R0FUdHNhUGk1bWVKTHI2alFMWjItRU5DR1FXSVc3ZjlpR1dsVWd4NmdrQ2xjVE00a3RKaXdhYk5SN0ZvcjVFWEQ3UlZIMmpSYnFrUG1QRnFJUXdmWThZVXpBSTY?oc=5",
-      "fuente": "El Líbero (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Kast fija el empleo como prioridad y hace autocrítica / Auth dice que el Presidente “debe asumir que es un gobierno de sacrificio”&nbsp;&nbsp;El Líbero",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-15T09:05:32+00:00"
-    },
-    {
-      "titulo": "\"Estoy en contra\": Diputada Weisse (UDI) por proyecto del Gobierno para legalizar casas de apuestas - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPal9OV0xXUFBORDByeUNLOFpVcWsybmM0Wk1JRGxXVlBYRFBvQXZ2ZGYxLXpJYV83cThjSC1FMFUyNE1sbDR1LVE4SnRXcFFmMXh4eGFDUHdFWnEwNTcxQ283WkUtT21hRDVzZmpkeEQ2LTlUTG0wMElLckZfendTVlBrWkhKZDU0amMzY19NdXlEbXNTd3Z6TzBNaFFMMzZ5WDBseU1nWlJIcGN3WjI4QUlJRXZ5UEt2NWxkTlhVSmgyeE5qR3lnMkVfbGlGSWIwZXJGTUFDVEJiM191ZTZnNUo0Vks4ZzFyeFNVU0RUbV9XRUFHUEpwbno2bGJkUHhPaURIMFpR?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "\"Estoy en contra\": Diputada Weisse (UDI) por proyecto del Gobierno para legalizar casas de apuestas&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-15T08:51:53+00:00"
     }
   ]
 }
