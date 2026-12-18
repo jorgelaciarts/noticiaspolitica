@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T03:46:20.120390+00:00",
+  "actualizado": "2026-12-18T04:01:31.694197+00:00",
   "total": 500,
   "items": [
     {
@@ -711,6 +711,19 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-17T18:04:32+00:00"
+    },
+    {
+      "titulo": "Temperatura del mar llegó a 26 grados y pescadores de Tarapacá exigen declarar zona de catástrofe",
+      "link": "https://www.cooperativa.cl/noticias/pais/regiones/zona-norte/temperatura-del-mar-llego-a-26-grados-y-pescadores-de-tarapaca-exigen/2026-12-17/150330.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "La temperatura del mar en el norte del país alcanzó máximas de 26 grados, en medio de una crisis que afecta a los pescadores artesanales de la Región de Tarapacá, quienes denuncian la muerte masiva de especies marinas.\nEl fenómeno, asociado con El Niño, se ha intensificado durante los últimos cinco días, con temperaturas que superan los máximos habituales de entre 16 y 18 grados.\nAnte este escenar",
+      "categorias": [
+        "Presidente",
+        "Gobernadores regionales",
+        "Concejales"
+      ],
+      "fecha": "2026-12-17T18:03:30+00:00"
     },
     {
       "titulo": "Minsal presentó plan de inversiones 2026-2030: Tiene un costo de 4,6 billones de pesos",
@@ -5639,17 +5652,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-15T01:39:19+00:00"
-    },
-    {
-      "titulo": "Caso Firmas tiene su primer caído: senador Castro (PS) renuncia a jefatura del Socialismo Democrático - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSDFUYVc5NnJsSEI0R21Hc3lBUGRiWHBQYklPelhUQjdzWGtHRUxuZm9Sak82NWp5XzRvWG5DX3JwN1BZQmJrTlFrZnFXQnBuSFoxNWRKSmJfN2RmelBEaGFKejEtOGhuWDJVcmRyVFh6VlQ4a1dyVVpnSThGSWxTckFENm1FcnNybjBhOE9iT3FNTGdpSGZqRXpWQzJ1YlFrSndjOTFOUEVJVEtfNmJ5YWNaS1pTcldqd2FmVDRNazZYMU03ajA2XzFwWTBwcjM5Rm5iUURzRm5fNFZueUZBcnhXb3JIMi1URmVYVEJRU0FWUnowVjhzVjVnaw?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Caso Firmas tiene su primer caído: senador Castro (PS) renuncia a jefatura del Socialismo Democrático&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-15T01:11:11+00:00"
     }
   ]
 }
