@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-18T20:16:33.484178+00:00",
+  "actualizado": "2026-12-18T20:31:32.408718+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Sobre el primer año de Kast, la memoria selectiva y la resurrección de Boric y Piñera - Ex-ante",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3VzdGVl9DZ1o0Y3M2QzNwRk1UY29ST1BKWVZBMU9vQ1NlUlp0NF9wLXc3RldnRkNJemM3eEROMG9GM1FQSldSdVFLTnFxbldEX3VvMHRmZ0pMLU1MXzdjRXhSZEhCLVZpS1NpR040ZEZyeVI5OTJOM2Y0d0ZnZw?oc=5",
+      "fuente": "Ex-Ante (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Sobre el primer año de Kast, la memoria selectiva y la resurrección de Boric y Piñera&nbsp;&nbsp;Ex-ante",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-18T20:15:36+00:00"
+    },
     {
       "titulo": "Louis de Grange: el último sobreviviente de los biministros que se mantiene en el gabinete del Presidente Kast",
       "link": "https://www.theclinic.cl/2026/12/18/louis-de-grange-el-ultimo-sobreviviente-de-los-biministros-que-se-mantiene-en-el-gabinete-del-presidente-kast/",
@@ -12,6 +23,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-18T20:02:25+00:00"
+    },
+    {
+      "titulo": "Contraloría detecta pagos irregulares a Juan Andrés Lagos y otros exasesores del Gobierno de Boric - Teletrece",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaTZfQUN5VzRpWnBtcGxtQmNvZXpuc292enowSW9pQVBnOF9aNFFrX2pPcXJISV94TWJSRnZNa3lwckJpeWNGYWxyVVlnRlk4dkpMWnRpSzJnWWFuYUFJX2Y3T0xZZzRkQkpjbFJqaVhENUdkbUpvOS1YTHBfYXVCSDVWNGdxZmpFTk9qTm1mM2lvT29XUXJDQmI3elp3aEktS3lvVHl1T195dGtReGJWOGpOTmxIWGNZeWpkU2dUdVp6TDQ?oc=5",
+      "fuente": "T13 (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Contraloría detecta pagos irregulares a Juan Andrés Lagos y otros exasesores del Gobierno de Boric&nbsp;&nbsp;Teletrece",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-18T19:43:54+00:00"
     },
     {
       "titulo": "Cambio de gabinete reconfigura la UDI: Juan Antonio Coloma Álamos es elegido como nuevo timonel - Radio Agricultura",
@@ -5640,28 +5662,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-16T11:00:35+00:00"
-    },
-    {
-      "titulo": "El descubrimiento de dos pozos de agua reactivó el proyecto para levantar un nuevo poblado en Río Verde",
-      "link": "https://laprensaaustral.cl/2026/12/16/el-descubrimiento-de-dos-pozos-de-agua-reactivo-el-proyecto-para-levantar-un-nuevo-poblado-en-rio-verde/",
-      "fuente": "La Prensa Austral (Punta Arenas)",
-      "region": "Magallanes",
-      "resumen": "Un ambicioso proyecto urbanístico tiene entre manos la alcaldesa de Río Verde, Tatiana Vásquez, quien durante la última sesión del Consejo Regional, realizada en dicha comuna, mostró las imágenes virtuales de lo que será el proyecto Villa Darwin, nuevo asentamiento que se ubicará en el kilómetro 43 de la Ruta Y-50. La jefa comunal señaló...",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-16T11:00:26+00:00"
-    },
-    {
-      "titulo": "Presidente Kast encabeza entrega de los Premios Nacionales 2026: conoce a los cinco galardonados - Radio Agricultura",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTzFzTkIzN2swV3Z6YWxJLVlCMnlFNENlVmhqSWt5b3Noc0gxWFZnZzI5QkRzSEExd016YjZqZVNvcXVhajUtS0JBUlUxYWx5QXp2YnVJSnRHT1Vvb3NzVVZrRm1LZmRGbFpQd3c0OVM4Z3piaVU4V2E3QmZIbUFTbmFFb0RtemNDM3ptTFcyVG5yS0dIYlQ4YUJuWVVDYnY4ZE5VTi1xTUgya3RJU0NnMTdHN19vc05fTW9EeXdtQUFFMEpiVEdNOXA1eTVwbmJVOWYtVWZFaXNXRjRQUlozUVVZbkVsTGtYSEdV?oc=5",
-      "fuente": "Radio Agricultura (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Presidente Kast encabeza entrega de los Premios Nacionales 2026: conoce a los cinco galardonados&nbsp;&nbsp;Radio Agricultura",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-16T10:46:45+00:00"
     }
   ]
 }
