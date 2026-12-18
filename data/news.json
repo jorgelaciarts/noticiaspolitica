@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T03:16:28.259959+00:00",
+  "actualizado": "2026-12-18T03:31:47.662852+00:00",
   "total": 500,
   "items": [
     {
@@ -160,6 +160,18 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-17T23:09:43+00:00"
+    },
+    {
+      "titulo": "Remoción de concejal Alejandro Astudillo sigue pendiente en el TER - El Día",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObjYwb3NrbmJQQXFRNVZBOExDcVVMVGk0dEt5RklmcmZyamtpN3prN0E0cEVSaGI5dHdWbnYxTFY0ejZxcjdTaE5leGtjOTlNVHBkWEp6UVJQUFVVYzA0TjNWRmpvc095SDFZelJuV0ZHaG1aM29OekN1cUxwOE50QkpFWjJUZmc2QzZVRkt4cUZwWUlVenZ5SXBScDl1MVdqMlBsb2tvZHFOXzVjWEJlUHFiOVdwV1NCTWVBYTRQaw?oc=5",
+      "fuente": "El Día (La Serena, vía Google News)",
+      "region": "Coquimbo",
+      "resumen": "Remoción de concejal Alejandro Astudillo sigue pendiente en el TER&nbsp;&nbsp;El Día",
+      "categorias": [
+        "TRICEL",
+        "Concejales"
+      ],
+      "fecha": "2026-12-17T23:03:34+00:00"
     },
     {
       "titulo": "Presidente Kast designa a Francisco Lagos como nuevo Delegado Presidencial Provincial de Bío Bío - BioBioChile",
@@ -5638,17 +5650,6 @@
         "Senadores"
       ],
       "fecha": "2026-12-15T01:07:30+00:00"
-    },
-    {
-      "titulo": "Senador Juan Luis Castro deja la jefatura del Comité del Socialismo Democrático en medio del caso Firmas - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMWdUa3o1ZXM0RUdPbzhEOFZLRy1YdTREX1hxWUpTamRpTXg1aGNuRzhxRTg0am9sQWlkblBuRWRoYlY2UGRKT1R3UEtXRy15ZTVwbE55U2VVWHFRbFVFZkJXQW95R1JUSFpZVTVIcTRTODRoRjllQVk1QWtNb3BCVzJfNVM2WGtCMG9oWWxtVmxxNm8zYmdCUDh0YU01MTFwVDhGSmlxMWt5aGNYcDhGZm1vempyRHFXWGFBWUY5RlMwWk1WTEtvWXk1QkdHajdD?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Senador Juan Luis Castro deja la jefatura del Comité del Socialismo Democrático en medio del caso Firmas&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-15T01:05:51+00:00"
     }
   ]
 }
