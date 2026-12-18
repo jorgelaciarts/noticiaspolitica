@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-18T20:01:27.726356+00:00",
+  "actualizado": "2026-12-18T20:16:33.484178+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Louis de Grange: el último sobreviviente de los biministros que se mantiene en el gabinete del Presidente Kast",
+      "link": "https://www.theclinic.cl/2026/12/18/louis-de-grange-el-ultimo-sobreviviente-de-los-biministros-que-se-mantiene-en-el-gabinete-del-presidente-kast/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "Daniel Mas y Claudio Alvarado eran los otros ministros que, en algún momento de la actual administración, estuvieron a cargo de dos carteras de manera simultánea. Si bien el Gobierno había defendido este diseño como una alternativa para hacer más eficiente la gestión pública, lo cierto es que la fórmula ha perdido terreno. Hoy, el titular de Transportes y Obras Públicas, Louis de Grange, es el úni",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-18T20:02:25+00:00"
+    },
     {
       "titulo": "Cambio de gabinete reconfigura la UDI: Juan Antonio Coloma Álamos es elegido como nuevo timonel - Radio Agricultura",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdUhXbGlSNlNYcUxwOHM5djVzUnc4a19JeFVyNVB1VlBKby16UV9Pcm5yWk81eVVfQUVta19ab2tuMG83VU83dWloWTBSbE5oalBtQmpRZ0FuQVZoVmZNMTJXQWcxQjY1UEZCdW1wVEc4UUo2WHpJMzN6QnJ6RmdNbDgwUV9IUk5UeEM0d3V4YTY4NlRKZ0FZb1ZlRVlFTlktaFgwWFlBbVBVTEpCUEplc0NsQTZKdTktSEttQW9GOWItN0hVYmZicUZYUW9QdWZRODY3VHJrUXNJemNweWZCSmVJR3FuSlNaLWc?oc=5",
@@ -205,6 +216,17 @@
         "Gobernadores regionales"
       ],
       "fecha": "2026-12-18T18:14:42+00:00"
+    },
+    {
+      "titulo": "PPD presenta propuesta por el empleo en medio de enfrentamiento de la oposición con La Moneda - La Tercera",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVW1ZbHlodnVBNS1mekYwU1BCSHNTMm5VNFBFZW1oNC13OGdUcXdyTVhaTlI2R3B2Wk80OEc1azZrUmN0U0wtVVhyVDJVT1BicTV3eGNhdE55V1hJRlBOd3djYmlKOGhVV0RqQURXeHY0VVRHWWVCanNlVkROSHVqTm1iMXM4NER5bmRnZGtOdFdCTzZkaFlvTWhHUUxZRVRuZlFUcnJoT3ZTUXNUcld3a0FTWTI5TUIzdTZ5bkV5Qk5MSVdSWFBoNmVMRWoxNEg1UHA4?oc=5",
+      "fuente": "La Tercera (vía Google News)",
+      "region": "Nacional",
+      "resumen": "PPD presenta propuesta por el empleo en medio de enfrentamiento de la oposición con La Moneda&nbsp;&nbsp;La Tercera",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-18T18:06:22+00:00"
     },
     {
       "titulo": "PPD presenta propuesta por el empleo en medio de enfrentamiento de la oposición con La Moneda - La Tercera",
@@ -2936,6 +2958,17 @@
       "fecha": "2026-12-17T17:01:00+00:00"
     },
     {
+      "titulo": "Diputada Joanna Pérez rechaza IFE Universal pero dice que es un llamado a \"sentarse a buscar solución\" - BioBioChile",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUXJ0dlZXN0J0SWFhOGtiT3FpTG9lRmUybmswQnd0RnNsaDZlcFEtNWVJb2NXUnpRTmt6UHo3SWRzbm4tdUdnODhMRnhlLXY5ajNMVl9nTkFBSTJBVkVsTzdLZy15WWlEcTFQTWxYVEQtTlVPMXdSSk45TlJieEpxdDlySjZLSXdCMGwtNy1Hc2tiakJOVDF6S3c4b2Z2eWN2d3RnSVIyS3pjbVZRekNBdHRDbndKbFItU3g4RlBpZUFsb0dlWmktMVc4SHEyUXpvM3dZQVE1bjNXYWtBdjV5YWlObm5ONlNzcWFvOU9EczRsWC1pdWkwSkZiSEFyb2ZNeVU2NzlBRQ?oc=5",
+      "fuente": "BioBioChile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Diputada Joanna Pérez rechaza IFE Universal pero dice que es un llamado a \"sentarse a buscar solución\"&nbsp;&nbsp;BioBioChile",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-17T16:53:50+00:00"
+    },
+    {
       "titulo": "Cambio de gabinete: se desata carrera por el reemplazo de Schalper (RN) y Ramírez (UDI) en la Cámara y partidos ya impulsan nombres",
       "link": "https://www.theclinic.cl/2026/12/17/cambio-de-gabinete-se-desata-carrera-por-el-reemplazo-de-schalper-rn-y-ramirez-udi-en-la-camara-y-partidos-ya-impulsan-nombres/",
       "fuente": "The Clinic",
@@ -5629,40 +5662,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-16T10:46:45+00:00"
-    },
-    {
-      "titulo": "Denuncian que Kast entregó datos errados para justificar perdonazo a salmoneras aprobado en la megarreforma - El Desconcierto",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZ2Q5Tm5zejREeXJObF9Zb3JwRFJoQi1tVWJnOHlhZk5mcFZtNHpQVXlRX0pLMjR6U0JjdGk0MlNfT2FSQjFia2JBLVlHaDA2T180ZmlhSWpwQ0JBZDJpcXkybUQ2OEU0Ny1yZGpjMVdITDZPYjFnRVpIWkg3c1VYeEVHT1N4VENTS1JXSXJ6U1VYMXpmQ2I0WE5tUHNPQzktZi1IYkhSVm9PZ3dtMWpDd241TTc4c1YzZWRFSGNGMTNDM0t1VjVoaWt1NTJhcGY3eVUzYWJveDdWNGd5aVI2Qg?oc=5",
-      "fuente": "El Desconcierto (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Denuncian que Kast entregó datos errados para justificar perdonazo a salmoneras aprobado en la megarreforma&nbsp;&nbsp;El Desconcierto",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-16T10:35:00+00:00"
-    },
-    {
-      "titulo": "Perro de Carabineros inauguró primer  Parque de Mascotas de la ciudad",
-      "link": "https://laprensaaustral.cl/2026/12/16/perro-de-carabineros-inauguro-primer-parque-de-mascotas-de-la-ciudad/",
-      "fuente": "La Prensa Austral (Punta Arenas)",
-      "region": "Magallanes",
-      "resumen": "La Municipalidad de Punta Arenas inauguró este martes el primer Parque de Mascotas de la comuna en la intersección de Avenida Jorge Alessandri con calle Canal de la Reina, villa Portal del Estrecho, al sur de la ciudad. El recinto abrió sus puertas junto a Marley, el perro de Carabineros que realizó el primer recorrido...",
-      "categorias": [
-        "Diputados",
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-16T10:03:34+00:00"
-    },
-    {
-      "titulo": "La Moneda logra sacar los IFE del reajuste en comisión y se juega la partida decisiva en el Senado - Interferencia |",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQREJyMW11alZ3Rk9najBXbFBxTGlYZUx0RFB0OUt0UG8tVTJuQzJyNnU5M3QzVTktU1o4aEpkeWNYNTBzTEVMRkFhbllQbFRjTjJWNkVHb2ZUZXN1V3d0amp3Mm1JeG81QTZFTXEyeHhfcUdIZDd5TF8tTlJqWWloNVRUdmRKZ0xucDIxTTBCcmhoSWdxbWlNT1lJaUIwNXBIaW05eWFsM2h4RldVT3JpaWp6bjhRbHdYeU1mbDNZS3Q?oc=5",
-      "fuente": "Interferencia (vía Google News)",
-      "region": "Nacional",
-      "resumen": "La Moneda logra sacar los IFE del reajuste en comisión y se juega la partida decisiva en el Senado&nbsp;&nbsp;Interferencia |",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-16T09:00:00+00:00"
     }
   ]
 }
