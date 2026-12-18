@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T06:46:25.012141+00:00",
+  "actualizado": "2026-12-18T07:01:19.428849+00:00",
   "total": 500,
   "items": [
     {
@@ -193,6 +193,18 @@
         "Diputados"
       ],
       "fecha": "2026-12-17T23:22:36+00:00"
+    },
+    {
+      "titulo": "En vivo: Sigue el cuarto cambio de gabinete del Presidente José Antonio Kast - La Tercera",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWVMwbFFORlJUM0JvMkRWeG5rb0VlbW9Za1A4SWI0LThpWEFrVXQ2bm9xUWxMTHBnSFRCam9McFJQWkFSYm81ZXJ5T2dFSHhTWTVsUUlkMlVqUXZ5VkNKanNDWmlPSy1MZXlzVkNYbGhiaXN4aFUxaHZYSnFXWmFSOXFWaGxIeVZBU3NkR25mVWt3MVltQjdBS0FqeVlrYVA0SWRlOTFfMmVFUQ?oc=5",
+      "fuente": "La Tercera (vía Google News)",
+      "region": "Nacional",
+      "resumen": "En vivo: Sigue el cuarto cambio de gabinete del Presidente José Antonio Kast&nbsp;&nbsp;La Tercera",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-17T23:17:57+00:00"
     },
     {
       "titulo": "Luego de 5 horas del tornado y críticas de Alcalde, Senapred declara Alerta Roja para Puerto Montt - BioBioChile",
@@ -5641,17 +5653,6 @@
         "Senadores"
       ],
       "fecha": "2026-12-15T02:23:50+00:00"
-    },
-    {
-      "titulo": "Caso Firmas: Senador Juan Luis Castro (PS) renuncia a la jefatura del comité del Socialismo Democratico",
-      "link": "https://www.theclinic.cl/2026/12/14/caso-firmas-senador-juan-luis-castro-ps-renuncia-a-la-jefatura-del-comite-del-socialismo-democratico/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "A través de una carta enviada al vicepresidente del comité, senador Ricardo Celis, y luego en sus redes sociales, el parlamentario afirmó que su decisión se basa en mantener la unidad de la oposición en la Cámara Alta. \nThe post Caso Firmas: Senador Juan Luis Castro (PS) renuncia a la jefatura del comité del Socialismo Democratico appeared first on The Clinic.",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-15T01:57:01+00:00"
     }
   ]
 }
