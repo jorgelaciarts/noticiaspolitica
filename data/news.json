@@ -1,7 +1,56 @@
 {
-  "actualizado": "2026-12-19T11:01:33.700345+00:00",
+  "actualizado": "2026-12-19T11:16:45.115948+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Kast realiza nuevo cambio de gabinete e incorpora a Schalper y Ramírez",
+      "link": "https://ladiscusion.cl/kast-realiza-nuevo-cambio-de-gabinete-e-incorpora-a-schalper-y-ramirez/",
+      "fuente": "La Discusión (Chillán)",
+      "region": "Ñuble",
+      "resumen": "El Presidente José Antonio Kast concretó este viernes un nuevo cambio de gabinete, el cuarto desde el inicio de su administración, incorporando a dos figuras de Chile Vamos al equipo ministerial y reordenando las principales carteras económicas, en una decisión que busca fortalecer la conducción política del Ejecutivo en medio de las dificultades económicas y [&#8230;]",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-19T11:12:04+00:00"
+    },
+    {
+      "titulo": "Columna de Danilo Herrera: Chile “En Contra” de Kast",
+      "link": "https://www.theclinic.cl/2026/12/19/columna-de-danilo-herrera-chile-en-contra-de-kast/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "Danilo Herrera, columnista de The Clinic escribe sobre los últimos cambios del Gobierno de Kast, tras la salida de Tomás Rau del Ministerio del Trabajo, a tres años del triunfo del \"En Contra\".\nThe post Columna de Danilo Herrera: Chile “En Contra” de Kast appeared first on The Clinic.",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-19T11:09:00+00:00"
+    },
+    {
+      "titulo": "“Falta más protagonismo republicano en el gobierno”",
+      "link": "https://laprensaaustral.cl/2026/12/19/falta-mas-protagonismo-republicano-en-el-gobierno/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "El mayor protagonismo de Chile Vamos en el gabinete ministerial desató la molestia de la militancia del Partido Republicano. Según un chat filtrado por el medio The Clinic, los simpatizantes de Kast acusaron de “autodestrucción” y “amarre” los nombramientos de Guillermo Ramírez y Diego Schalper como ministros del Trabajo y Economía, respectivamente. Uno de quienes...",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-19T11:08:05+00:00"
+    },
+    {
+      "titulo": "Felipe Alessandri (RN): “Si las temperaturas suben a 32 grados y seguimos sin poder sacar agua del Mapocho, a mediados de enero podríamos tener racionamiento”",
+      "link": "https://www.theclinic.cl/2026/12/19/felipe-alessandri-rn-si-las-temperaturas-suben-a-32-grados-y-seguimos-sin-poder-sacar-agua-del-mapocho-a-mediados-de-enero-podriamos-tener-racionamiento/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "El alcalde de Lo Barnechea cuestiona la reacción inicial del Gobierno frente a la contaminación de Los Bronces, la cual asegura que fue tardía, y advierte que el problema podría dejar consecuencias por años en la cuenca del río. Plantea reevaluar el permiso ambiental del proyecto minero, y alerta que la crisis fue de tal magnitud que incluso es probable que derive en \"demandas colectivas, en indem",
+      "categorias": [
+        "Partidos políticos",
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-19T11:05:00+00:00"
+    },
     {
       "titulo": "Serviu ha gastado poco más de la mitad de  su presupuesto a un mes de cerrar el año",
       "link": "https://laprensaaustral.cl/2026/12/19/serviu-ha-gastado-poco-mas-de-la-mitad-de-su-presupuesto-a-un-mes-de-cerrar-el-ano/",
@@ -92,6 +141,28 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-19T09:00:01+00:00"
+    },
+    {
+      "titulo": "Los republicanos van por la Segpres: Benjamín Moreno asoma como carta para reemplazar a José García Ruminot - El Líbero",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQmQxQm1mM29nRDY0U0dIeXVPVXhkUUtVTTJXN0VkNEw1V1ZsT3pkbFh4dkItT05QMGl1WVNsWGYzRGJYY29GZTdPTW9JZ3c5WjEyaEdWREx3ZmpOM2ZRd2pRRGQtbWxrRG8zRm1YbzhZZnVFUFl0NWhhX051NDFDY1pGSWlpbHVBTGp5cHVtcHNtVGVvQzh2dVIzcmYtdWlmTE1CcnlLWUJTNzN4ZU9rNWRwQlloRHRuOWFLT3hWTFNhUkJGYm5MY1FxVzlnY1IyVnlmNw?oc=5",
+      "fuente": "El Líbero (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Los republicanos van por la Segpres: Benjamín Moreno asoma como carta para reemplazar a José García Ruminot&nbsp;&nbsp;El Líbero",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-19T08:00:00+00:00"
+    },
+    {
+      "titulo": "Un juez de Ecuador dictó prisión preventiva para un alcalde y pidió alerta roja de Interpol para capturarlo - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNN3NuUVprVEV5b0NmQkkzM0xrSGJoVGRGdzZnbjdBdWVueUR6dl83bE55b3czcWRUWXVENlpBcEx2cmpHZ2RfaU1aSGFOckRiSDBNenJuNUNqM1VmbDJ5ZGc0cjlFXzNwZUVWSEh4dVJPNXlDeEMxR2ZHZDdvc1FIZVlzekJPdnh2bjFpSHcxMEV4d1dZcUlKbTFDMTBCejZnb1A2MVVpSEx2Qm4ySVFxVGc1WVpfZkJhVlk5YTZiT2Y4bDY1Nnl2OG95ZUs2NllnbFJsWnQya2RVbFZTbFJ2Zjd2RUt4VjlfM2FJUmk4UkQyX1EyRno5ZVpR0gGUAkFVX3lxTE54WEV5ejkyS3d0Zy1URENLOG1IaTRZWmNBNmEybXhVVUFxYlE3OTBzenRoR1M3N0dGYm1hVlNxX2xBeFFOTDRmbnBmSzc1SFMzY0pranFGSVZDVUZtbmNjZkJpSXFfMkdEUGVVU0VaREdNTlVfZ201U05mNTRqaTNRM3dIR3BBX213ZGVXMm5La1JEN29HaTVYVTNadGtnb3I4QmRCRjM2cURLYUxhVkFHdkVKY3BZZXRlYU11eE9jOC1zRnZsMVNNNU1qX0FoeGxvRzBvVzdQLXdsQXNMVjdwX0pjNTJiNkFHQnNvY3JrdHBsU0t1VENwT19aVllqRExLdW5BVWFicHJfdzlCd1lQQTRLbg?oc=5",
+      "fuente": "Infobae - América/Chile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Un juez de Ecuador dictó prisión preventiva para un alcalde y pidió alerta roja de Interpol para capturarlo&nbsp;&nbsp;Infobae",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-19T06:39:00+00:00"
     },
     {
       "titulo": "Subsecretarías pendientes y nuevo cambio de gabinete en enero: Los movimientos pendientes que prepara La Moneda - Emol",
@@ -5592,73 +5663,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-16T17:00:00+00:00"
-    },
-    {
-      "titulo": "Cerimedo ofrecía gestionar felicitaciones de Kast y otros mandatarios a Keiko Fujimori mientras Perú todavía contaba los votos",
-      "link": "https://www.elciudadano.com/politica/cerimedo-ofrecia-gestionar-felicitaciones-de-kast-y-otros-mandatarios-a-keiko-fujimori-mientras-peru-todavia-contaba-los-votos/12/16/",
-      "fuente": "El Ciudadano",
-      "region": "Nacional",
-      "resumen": "El Ciudadano\nUn audio extraído del celular de Cerimedo no solo expone su oferta activar una campaña de felicitaciones de mandatarios de la ultraderecha latinoamericana: confirma que el círculo íntimo de Keiko Fujimori coordinaba con el operador argentino durante el conteo del balotaje, contradiciendo los deslindes previos de la mandataria\nLa entrada Cerimedo ofrecía gestionar felicitaciones de Kas",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-16T16:59:41+00:00"
-    },
-    {
-      "titulo": "Cerimedo ofrecía gestionar felicitaciones de Kast y otros mandatarios a Keiko Fujimori mientras Perú todavía contaba los votos",
-      "link": "https://www.elciudadano.com/latinoamerica/cerimedo-ofrecia-gestionar-felicitaciones-de-kast-y-otros-mandatarios-a-keiko-fujimori-mientras-peru-todavia-contaba-los-votos/12/16/",
-      "fuente": "El Ciudadano",
-      "region": "Nacional",
-      "resumen": "El Ciudadano\nUn audio extraído del celular de Cerimedo no solo expone su oferta activar una campaña de felicitaciones de mandatarios de la ultraderecha latinoamericana: confirma que el círculo íntimo de Keiko Fujimori coordinaba con el operador argentino durante el conteo del balotaje, contradiciendo los deslindes previos de la mandataria\nLa entrada Cerimedo ofrecía gestionar felicitaciones de Kas",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-16T16:59:41+00:00"
-    },
-    {
-      "titulo": "La Moneda oficializa a Juan Andrés Fontaine como candidato a suceder a Rosanna Costa en el Banco Central - Diario Financiero",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM1c1U25YRmVrXzB1UHdzdnRrZXFidXJrOHc0VnItSkRaX3JTaU5LeEptMFRSSWRxWWYxbmlBOGpXZjdfaUZBRlJ2YU5ZNjEzZmlNNzhrSzU4NHhJS3JOdzNNcFlCcGc1VmQxVnhNSTQ5UGdPU2VldkR3U2syVGwzRGw4MXRnNWE3NkhZbWh0SWRCX2cyTG8zbEZxSzBVdjNRR01XVXVqOHJNbUJ1MFhkQzl1WVc?oc=5",
-      "fuente": "Diario Financiero (vía Google News)",
-      "region": "Nacional",
-      "resumen": "La Moneda oficializa a Juan Andrés Fontaine como candidato a suceder a Rosanna Costa en el Banco Central&nbsp;&nbsp;Diario Financiero",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-16T16:59:00+00:00"
-    },
-    {
-      "titulo": "Joanna Pérez respalda a Quiroz, pero apunta al desempeño del equipo económico de Kast: “Nos hace falta ministros más activos” - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNekwyOEZyWGdRRTc2OHBqN1A1ZENwS1luMi1JNDN3dmtpVjRrekJMUEdPa1IwN051RXVsaFJpdnBmV013S29CQ3d1TDllY21pU1JQX045T1NjQWpfMHdpQXpMTzFKQ1ZQZzBOMHp0ODVJMmZYSVpWUk96Q0FsR3pXWnhwYkpiOFI4ZmlTSmVvX2xLTm5Gcm5HVzF2Szl4NFItbklMRUdLNm10ampq?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Joanna Pérez respalda a Quiroz, pero apunta al desempeño del equipo económico de Kast: “Nos hace falta ministros más activos”&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-16T16:52:10+00:00"
-    },
-    {
-      "titulo": "Kast paga el precio por no hacer a tiempo los cambios - Ex-ante",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMQ3kwZE16WmF5ano5aG9qOExDWmxoSm83Y0RDZ1BRd05OOUJfY1RTdWc3b3ZnbU96M3BhaFJRUTBWb2kwaE1wbGxoakN2S0lBVDNkanphWEZCN1RyZXV5Nm1tVVVvLVdONExMdzI0U1Z5bENWQk96a0pR?oc=5",
-      "fuente": "Ex-Ante (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Kast paga el precio por no hacer a tiempo los cambios&nbsp;&nbsp;Ex-ante",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-16T16:37:58+00:00"
-    },
-    {
-      "titulo": "Kast decide remoción de Rau en medio de tensiones del equipo económico y tras rebelión oficialista por desempleo - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaWxNT2ZqTHpaeUlPYndQQjA3bjJCT25BQXVkUWN3cHQxZ1BQSkg4LVh5Tk5DVk15Nkh4c2ZMbC1vNElGRXVqVGlqdlFweERlTkdZdlFrXzNwRTZUSGFHS2tNRW5lSVB4V0Nia05VZWRmUlp6djlYSmhHZi0xX2wzV1BZX1JBaEZWYVN3THZ6RGxvdkQxTkoxdHRKaUU2T1F4YkNrbGJ6clJWSWxzT2JsOFhhdkx0S0d6V2I5S21wWkZNbGQzV1lfVlZpcXhhX3F4c1J0T0pyYVUwbzFuRklLcnA3dmZPNkVLeUNVWNIBjgJBVV95cUxPeEJLWlIwZXpsVTlZMTA1OFJJdXZkTzBFanlnT0JKa2NncldDV2N5aDJiT2x2LWg3UzB6SFJQV0xPUm8tNHZfOVBZQ0c3YnY4SEpydjJJZ28yakxONWtmRUtxSjNiWFZ5SHdmSUlya1dWY29Da01XakJWbU1NWjVHVmhTTF8zNVVHNW5HRzBiX0xfdl9OT2dfWUNMaWpLWjF5cWRBRk93bUVvdktVUVVySjZ4cXJZZGRjcXpoUVpOZXNHeGJ1a2J4eW5JYU5laGMxRFZWa053S19hMlFhdEFIZUhFNWZvQlhiQVlZTEtteFRMSU5PUXVCNmxrZkNRdWhZOVB4VGo2M053dVFHZWc?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Kast decide remoción de Rau en medio de tensiones del equipo económico y tras rebelión oficialista por desempleo&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-16T16:37:35+00:00"
     }
   ]
 }
