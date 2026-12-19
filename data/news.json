@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T22:16:26.326690+00:00",
+  "actualizado": "2026-12-19T22:28:24.014900+00:00",
   "total": 500,
   "items": [
     {
@@ -35,6 +35,17 @@
         "Senadores"
       ],
       "fecha": "2026-12-19T20:02:16+00:00"
+    },
+    {
+      "titulo": "Alcaldes exigen mayor fiscalización tras nuevo episodio de contaminación del Mapocho - Radio Agricultura",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVTk2YjVCTDBjMlNtVFFlcGEzRGdCYVd1LTRSaHBsdEtRRnMwX25JZ2daNWNZWTN5NTl2WXZJSmIxOXFBel9iYUFMR1laZEhubDExNC1iWmV5YmxiMlg1OXd2ZVB4VmI0bjBYT2U0RHVocEJGa0oxZWlNMG5obU96YWZLclMxUjFINnhjU3dFTDJzOXlOblJpNUNXTlhJdC02S0w0YktRVEtsTlZDdmRqal9Wdk5SOWVNZ0hMX3hZUnJBakxwemtndlB4d19hSXU0RnlqUDJWUkl1bmMy?oc=5",
+      "fuente": "Radio Agricultura (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Alcaldes exigen mayor fiscalización tras nuevo episodio de contaminación del Mapocho&nbsp;&nbsp;Radio Agricultura",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-19T19:48:09+00:00"
     },
     {
       "titulo": "RN elige a Ruggero Cozzi para reemplazar a Diego Schalper en la Cámara de Diputados tras su llegada al gabinete - Radio Agricultura",
@@ -2077,6 +2088,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-18T13:18:40+00:00"
+    },
+    {
+      "titulo": "Noticias sobre Francisco Huenchumilla - El Desconcierto",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvSVBScU5oVGVOQnhWcURIbGdYYUJoWjBRalFmWmU5Uk5GRG1RZjhQZ1h6U09BQUJIclN6bnl1UXBxQ0luMVlvOVY3Y1Q1V1VKS2ZSVTlzUzVZT1BHdFk1ZWd4SQ?oc=5",
+      "fuente": "El Desconcierto (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Noticias sobre Francisco Huenchumilla&nbsp;&nbsp;El Desconcierto",
+      "categorias": [
+        "Senadores"
+      ],
+      "fecha": "2026-12-18T13:08:42+00:00"
     },
     {
       "titulo": "Tras chats filtrados: secretario general de republicanos asegura que dirigentes se “cuadraron” con decisión de Kast de sumar a Ramírez y Schalper al gabinete",
@@ -5653,28 +5675,6 @@
         "Senadores"
       ],
       "fecha": "2026-12-16T19:46:33+00:00"
-    },
-    {
-      "titulo": "El último gesto de Kast a Rau en medio de la decisión de remover al ministro - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVG9FUWpMbHkxMzk3S0pkbUpMbjRUOWJkZHgwUERfY2lZZjBfOFRTTmNMNGpqLXZXTVVWbDlGYjI0a0VjbmJrNWhzQTI5NVVmcF94UmdiTEVJRk5aUjF0THBFZFMzUFptWktTVUxlUWpuV2UzRF81bGRvVlUwUFNMTXNrc0FlTUg5aDBNUnRSU190c0NpbUV1Yll6TjRZN3diaEl3NV9aRGtZdHJUaEpzU2s3VmtqS3B5ZzBCNNIB3gFBVV95cUxNb3FyaEJBOTlWaXhLWFo5bnFTT0F4NFB3dXJvRnRIbkItay1lYTVnSDZNMnBNWUtvSHBwTlFwY0NFTnp1Y0ktcWE1RUpXN2Qyam9rajItNy16VHFKd1B4Y1VPS1VJQnE3ellxX0laLXQ2MHQzSG9VMVJQT0Z5VE5HOFZLc3NHd0tsR3ZPZHVQNnJyWDduM0RQYXNjVWJpM3hmMmlRRXpLbFhDRmhHeC1pNFN0bE8weE5aVnFrdnk3MXlubjhBMjBZeGhOY3djUTR6blBRUTJDcUxINW95dVE?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "El último gesto de Kast a Rau en medio de la decisión de remover al ministro&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-16T19:44:24+00:00"
-    },
-    {
-      "titulo": "Hube y Sanhueza bajan su candidatura para liderar la UDI: Dupla Alessandri-Longueira queda sin rivales - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQlFsaDNnRnRzVmxtQ21mMnpQR3FFQ0s0WVBiSW91VnhZd04tc04wWHZhQ2gzSUFEeG82R3RadjJlbEJsc1dwendyTFo3dDNYWDJGTUlOQ2FyMkR6SnRKQ1pSWUlzUWNxc3ZJYXJRWF9Tdml2QXpUVUZ3RWpKbzVvcTgyeUtQSl9iN1c3QjJMa2o0RzNGNHNORXhwb3JnMUwwTGF2ZEFETFhPcUhGNjByMWl5V05jQjUtVGFMT2RYUUFSMzh4T2t2dUNtX0c?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Hube y Sanhueza bajan su candidatura para liderar la UDI: Dupla Alessandri-Longueira queda sin rivales&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-16T19:43:53+00:00"
     }
   ]
 }
