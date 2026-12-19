@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-19T11:46:37.618496+00:00",
+  "actualizado": "2026-12-19T12:01:32.716291+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Data centers, pymes y empleo: los desafíos que  asumirán Rincón en Economía y Ramírez en Energía",
+      "link": "https://laprensaaustral.cl/2026/12/19/data-centers-pymes-y-empleo-los-desafios-que-asumiran-rincon-en-economia-y-ramirez-en-energia/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "El Mandatario puso énfasis en la reactivación de las pequeñas empresas y la generación de puestos de trabajo al presentar los cambios en su gabinete de ministros. El Presidente José Antonio Kast concretó este viernes un nuevo ajuste en su gabinete. Entre sus cambios, hubo ajustes en los ministerios de Economía y Energía. Durante el...",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-19T11:47:14+00:00"
+    },
     {
       "titulo": "Kast realiza nuevo cambio de gabinete e incorpora a Schalper y Ramírez",
       "link": "https://ladiscusion.cl/kast-realiza-nuevo-cambio-de-gabinete-e-incorpora-a-schalper-y-ramirez/",
@@ -5652,17 +5664,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-16T17:16:42+00:00"
-    },
-    {
-      "titulo": "Caso SQM: Corte anuló y ordenó repetir juicio que absolvió a Longueira, ME-O y Contesse",
-      "link": "https://www.cooperativa.cl/noticias/pais/judicial/casos-emblematicos/caso-sqm-corte-anulo-y-ordeno-repetir-juicio-que-absolvio-a-longueira/2026-12-16/141217.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "La Corte de Apelaciones de Santiago acogió este miércoles los recursos de nulidad presentados contra la sentencia que en octubre de 2025 -y luego de más de 10 años y 560 jornadas de juicio oral- absolvió a todos los imputados en el denominado caso SQM y ordenó la realización de un nuevo proceso, al establecer deficiencias en la fundamentación de la resolución y en la valoración de la prueba.\nEn el",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-16T17:12:17+00:00"
     }
   ]
 }
