@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-19T13:31:35.828978+00:00",
+  "actualizado": "2026-12-19T13:46:26.756701+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Fantasma del racionamiento de Agua: Gobierno y alcaldes analizan peligro de derrames en el Mapocho - BioBioChile",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQbGE0bDluaF9hWjZVM21kQWtOdEx3ajFrQ280dUFqWGVuODFMaDdVaGxkRmVJNzVaUmFuQ2tPa3dUclZ2a2pyMUtQRVQ4YzBLSmM5VXBwOUFhbmkwczhrT3k2TVFJbXk1eVJQYThNTXdjWVVqTVNOZWw0RHo0TGRwSnZoWEFzSmtjc01DaGtLM1FrMlI3N2p0UWFDbXlNLUZsLWJSWkZLYW42dFRLZGRRcklhQ3h5UDZPMU1qRndWb2ZKNjN1YmhVMk1qd2tBblFaTFF2WUEteGV2MmpPaTRNQThubVBfYVdKNUlhVnRDQVF1WEtKZ1UxWXNxeWZoOXNTVDhpSzBWMFZhQnZI?oc=5",
+      "fuente": "BioBioChile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Fantasma del racionamiento de Agua: Gobierno y alcaldes analizan peligro de derrames en el Mapocho&nbsp;&nbsp;BioBioChile",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-19T13:43:09+00:00"
+    },
     {
       "titulo": "Alcalde de Puerto Montt solicitará al Gobierno una \"Política Nacional de Tornados\"",
       "link": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/alcalde-de-puerto-montt-solicitara-al-gobierno-una-politica-nacional-de/2026-12-19/101420.html",
@@ -163,6 +174,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-19T09:55:00+00:00"
+    },
+    {
+      "titulo": "Rodrigo Delgado: “El Partido Republicano tiene que madurar respecto a la experiencia de gobernar, que significa incluir a otros” - La Tercera",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSzM0M2pTdi0yaThtTmVzS3l5dlFtRnZ1Qlk0X1dnTEFBdkl3RVBSWkwyRDhzT3RnUFpzRmFyWmRycGowTEpVcnRrOFFEUWw1bHRfaXlFNkFLQjNHZF9fVkdMNXZUOVAtLS1XN1pwVEtoel92ZU5hSzRJRUcyWEpya0dmTC0zQUx4MFd0SjZHNGExcWh1djh1Unh2NFVuX0w3Si1KUEVJaDNYdFYwM3FXOWt5V293MFgta0p6MnJ6R21RdWg1RmkwQWQ5bkVHUDg0NTRUWlQ1ZWFheDgxU3BCMy12aGtzSU9Sa2ZBMmVER3hFOWxzV3dOd2h5OE8?oc=5",
+      "fuente": "La Tercera (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Rodrigo Delgado: “El Partido Republicano tiene que madurar respecto a la experiencia de gobernar, que significa incluir a otros”&nbsp;&nbsp;La Tercera",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-19T09:00:01+00:00"
     },
     {
       "titulo": "Kast cede en su diseño original y aumenta presencia de Chile Vamos en su gabinete - La Tercera",
@@ -5642,28 +5664,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-16T17:49:34+00:00"
-    },
-    {
-      "titulo": "Revelan que Presidente Kast habría decidido remover al ministro del Trabajo, Tomás Rau - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNWZDNkRYQzN0eHQ3UTdGOEl6QmJKRkU2dTVFaVBabG9QSmN4LWtBclhmT0VCeWF6MTN1ZkxmSlZ2cU9rOW1mZDR1S0NJYTd5MDBiajVDbDJsSXhLZ3ZxbXFESXFrS0sxc0VXZndOLXJ1VGNTX2IySUlZdmRDNVlkWWZfd3pMek1ZanUwMnJ6dXJIRlpuLURyRzlSVi1BenNZYXAxanp1N3VTQkczRmZHVmdtYm1FUjg?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Revelan que Presidente Kast habría decidido remover al ministro del Trabajo, Tomás Rau&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-16T17:47:14+00:00"
-    },
-    {
-      "titulo": "Hube y Sanhueza bajan su candidatura dejando a dupla Alessandri-Longueira como única opción en la UDI - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQb1p2dnpsLUV2bnQ2TE5KSkFTLVo5U1VwQmpsLTU3c0htUWtOZlZBLXZydU5VT2JFVUY4b21pSXQ0UnJQU1hOS0lxNFBHdXpBSUZtR3JZZU5nT0RVSlZram5YNy1nSGtWazh1RXZVRWRGQlkzU2hDb0JUN1o1ckZqX0pkOV9abVV3eGJ5YjMyWHBXNlZsdWdiYlQ3X1ZyOUxGMEJIZkRUalBSeExBM0dDcEExMFN4SjZZVTEwVFg1SkF2TXFzbEZ6T2xjcnZJNktTd2J1MEpqeVk5MFBKUVBsUHFlTS1yZW5CWE02N3pvLUJpT1Z2LWNzTDF5MWVuQQ?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Hube y Sanhueza bajan su candidatura dejando a dupla Alessandri-Longueira como única opción en la UDI&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-16T17:43:20+00:00"
     }
   ]
 }
