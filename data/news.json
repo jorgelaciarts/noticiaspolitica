@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T11:31:25.189023+00:00",
+  "actualizado": "2026-12-19T11:46:37.618496+00:00",
   "total": 500,
   "items": [
     {
@@ -141,6 +141,17 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-19T09:00:01+00:00"
+    },
+    {
+      "titulo": "Kast cede en su diseño original y reconfigura el equilibrio político de su gabinete - El Mostrador",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTFhTOU9LWE5fbkg3dEh3RnN2d0tEUndSMVhScmEtMEQyc3VnLWplSFVrNVRaM3FWQ0NHMk8tOTFkeXVvMk9jWFVDSWpKUmEydXRISnNTRDNKWFUtX1RNaENLTnczOGhkendOZk5lOVN2VER4YVo1VGRDNGNsb2Z6U05icl9JNGZZY3QyX2NpdER5SVU1R3lsTnFXVjZvc04xLWJPa2dZdGFIRG9QU3pFY3hFejhkN1dURFJDc09iTFRCV0hKbzFDcHkzWDRHaW4tMVE?oc=5",
+      "fuente": "El Mostrador (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Kast cede en su diseño original y reconfigura el equilibrio político de su gabinete&nbsp;&nbsp;El Mostrador",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-19T08:08:12+00:00"
     },
     {
       "titulo": "Los republicanos van por la Segpres: Benjamín Moreno asoma como carta para reemplazar a José García Ruminot - El Líbero",
@@ -5652,17 +5663,6 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-16T17:12:17+00:00"
-    },
-    {
-      "titulo": "Cambio de gabinete otra vez ronda por La Moneda: el costo tras el mea culpa del gobierno de Kast - El Desconcierto",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUmJ5SGNoRnVBSHZrNzhkektsekoxSXhxZkdrTFlzcHpYaC1IRkpYQjB1WklWMkdtVmRkc0lvZ3dmQXlzRDRLOUZ1djRnQm0tUC1WWGMzd2Y5QlRGdXY4eXFWQVFqdDZrR0M0U0JCckh4SXoyOXM2WnVRbkJoMmZ3N2hNLTk2RjFEQ09EMElGNnVsQU1WSFJoSHpmNk1KREZ0bFNIQzJEcndPeXhSNDRlZ1ZTYlQ3bkZpRkp6T1l4WWFDaXRu?oc=5",
-      "fuente": "El Desconcierto (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Cambio de gabinete otra vez ronda por La Moneda: el costo tras el mea culpa del gobierno de Kast&nbsp;&nbsp;El Desconcierto",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-16T17:00:00+00:00"
     }
   ]
 }
