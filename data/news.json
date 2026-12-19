@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T05:15:20.853756+00:00",
+  "actualizado": "2026-12-19T05:31:42.222712+00:00",
   "total": 500,
   "items": [
     {
@@ -482,6 +482,18 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-18T19:48:46+00:00"
+    },
+    {
+      "titulo": "Presidenta del Servel participó en seminario sobre campañas digitales y nuevas tecnologías - Servicio Electoral de Chile",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYzM2bTh0bnFCbFlfUkxxeHY3QlFMc2hMLVU4RVE4OHdEdVBXS0JQRzU5YkFkcDN3Q29iT1BRenNoUkV6eHpLRElLbWl0MUdJc1JkSkJYVktpNlJGUTkyYThacTJod1E1S1Q1WXEyQkR5QW80cGVOVTNYbFhZSjNUaUhoYXgxN0dBMHJUcVpIOFhzblRJcW5BbGZGN1cwZDVtOWI2ajFZcWhPRG5CeWlHZ2JlUWxLYWJwWDdKaGVnUlZ0QTFFeXlPVQ?oc=5",
+      "fuente": "Servicio Electoral (Servel, vía Google News)",
+      "region": "Nacional",
+      "resumen": "Presidenta del Servel participó en seminario sobre campañas digitales y nuevas tecnologías&nbsp;&nbsp;Servicio Electoral de Chile",
+      "categorias": [
+        "Servicio Electoral",
+        "Elecciones"
+      ],
+      "fecha": "2026-12-18T19:44:52+00:00"
     },
     {
       "titulo": "Contraloría detecta pagos irregulares a Juan Andrés Lagos y otros exasesores del Gobierno de Boric - Teletrece",
@@ -5649,17 +5661,6 @@
         "Senadores"
       ],
       "fecha": "2026-12-16T15:58:24+00:00"
-    },
-    {
-      "titulo": "Las propuestas del PDG para retiro acotado de fondos previsionales para ir en ayuda de personas cesantes - Teletrece",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3NNTTktVzlwVEtQS09xX3pJRFBsdzl3TmN2NjlCekMtOE1SRTM5QXBsV3JlYVdBcG5UV0RVQm93d1QwQ21YeGJvOVY5UXVPdnJjNkJodVFkclhlNUVIcmVobEc0SGxuMWZVQmxqblhxVWxlT1pUU3J2NVFObkI3ZlZ3UEtPdGhUUXV1X1NISTctT04yNVRia1J3WmMzZHhzWnRtTDNaRXRUWklKbS1ZWE9neXBUMGxmYk8xOF9CNllWVTQ?oc=5",
-      "fuente": "T13 (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Las propuestas del PDG para retiro acotado de fondos previsionales para ir en ayuda de personas cesantes&nbsp;&nbsp;Teletrece",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-16T15:56:12+00:00"
     }
   ]
 }
