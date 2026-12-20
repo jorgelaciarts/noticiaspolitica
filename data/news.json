@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T01:21:42.342206+00:00",
+  "actualizado": "2026-12-20T01:31:35.661048+00:00",
   "total": 500,
   "items": [
     {
@@ -331,6 +331,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-19T14:52:07+00:00"
+    },
+    {
+      "titulo": "SISTEMA DE DESPLIEGUE DE COMPUTOS - MINISTERIO DEL INTERIOR - Servicio Electoral de Chile",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSzlfWTNSN2pSNXpHT2JLbzFaNG9odWhyZTVqbnl6SjBjUmxxSzBkcndDNFhmUkJpc0RhZWpMRERVNHJaR3FFclVsRWJwdGdnR3B5S3R2S2ZKVDEzdmxmN05HelNxQlVvbVZ1NnVBM0pBa3VDMlE0YVNjdTZfSDkwb1FyT25TLUhENURfS1lWV1dTYWRTODNPXzFlRWxrMUstZDFB?oc=5",
+      "fuente": "Servicio Electoral (Servel, vía Google News)",
+      "region": "Nacional",
+      "resumen": "SISTEMA DE DESPLIEGUE DE COMPUTOS - MINISTERIO DEL INTERIOR&nbsp;&nbsp;Servicio Electoral de Chile",
+      "categorias": [
+        "Servicio Electoral"
+      ],
+      "fecha": "2026-12-19T14:35:41+00:00"
     },
     {
       "titulo": "“Estamos estudiando querellas penales”: Alcaldesa de Las Condes anuncia acciones contra Anglo American - CNN Chile",
@@ -5669,17 +5680,6 @@
         "Senadores"
       ],
       "fecha": "2026-12-16T21:15:22+00:00"
-    },
-    {
-      "titulo": "Presidente de la Corte Suprema se reunió con Director del Servel - Servicio Electoral de Chile",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1RLSUJvV3BxeDBRNjdrejhrdVdZT0xUVkExLWg3T0FwSHZtRXYtdlhoYlhIZm43bHFpZk94NDRZeThFOXhaR1hZMVdidDR1bEdDTGNXUkNocFBvVGpoSlRkc3JneE5MR3laaEgzNE9ndVRHMkpBNHlqTFpsRmxEVzRJdFEydnBab1E4Q2VIMjNjYS01OXE3Vjc0S3JmV0J6aHh0MDh1QW0?oc=5",
-      "fuente": "Servicio Electoral (Servel, vía Google News)",
-      "region": "Nacional",
-      "resumen": "Presidente de la Corte Suprema se reunió con Director del Servel&nbsp;&nbsp;Servicio Electoral de Chile",
-      "categorias": [
-        "Servicio Electoral"
-      ],
-      "fecha": "2026-12-16T21:04:30+00:00"
     }
   ]
 }
