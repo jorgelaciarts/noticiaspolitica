@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T06:31:30.173741+00:00",
+  "actualizado": "2026-12-20T06:46:31.139356+00:00",
   "total": 500,
   "items": [
     {
@@ -1309,6 +1309,18 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-18T19:31:17+00:00"
+    },
+    {
+      "titulo": "Cambio de gabinete: Ex diputado Coloma reemplazará a Ramírez en la presidencia de la UDI - Teletrece",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYzFuUk4ySC1raWdpeFBUaHJsVGtLbWlQMXNIV3h1WVBVbmR2WVNyTFhpTW9pUGhjYnd6SVBvTldIOWwxZ2RSZVVWQ2w2TFFEbDhKcWxqSDFUSVNPYlpVMDB0V0ZvQmVfejQ4eWxxTnptM3pydEdlUFlDVlFiT1VkSHBWOTZ1VkREdFlXY0txenN4NndIdGJncU9HNlpLazBuRW9oR0RtaTluMU9YUTM0VUdHSGJselM3el9yWmhTbHVzamc?oc=5",
+      "fuente": "T13 (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Cambio de gabinete: Ex diputado Coloma reemplazará a Ramírez en la presidencia de la UDI&nbsp;&nbsp;Teletrece",
+      "categorias": [
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-18T19:30:00+00:00"
     },
     {
       "titulo": "Expresidente Boric y Paula Carrasco se casaron en Punta Arenas",
@@ -5667,18 +5679,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-16T22:13:57+00:00"
-    },
-    {
-      "titulo": "Presidente Kast propone a Juan Andrés Fontaine como consejero del Banco Central",
-      "link": "https://www.lanacion.cl/presidente-kast-propone-a-juan-andres-fontaine-como-consejero-del-banco-central/",
-      "fuente": "La Nación",
-      "region": "Nacional",
-      "resumen": "El Presidente José Antonio Kast propuso al Senado el nombre de Juan Andrés Fontaine Talavera como consejero del Banco Central de Chile. La decisión –se indicó-se adopta en reconocimiento a su trayectoria, a su conocimiento de la institución y a su contribución al desarrollo económico del país. Fontaine es ingeniero comercial y licenciado en Economía [&#8230;]\nThe post Presidente Kast propone a Jua",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-16T21:35:28+00:00"
     }
   ]
 }
