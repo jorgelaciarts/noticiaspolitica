@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T12:46:36.083350+00:00",
+  "actualizado": "2026-12-20T13:01:31.059171+00:00",
   "total": 500,
   "items": [
     {
@@ -12,6 +12,19 @@
         "Diputados"
       ],
       "fecha": "2026-12-20T12:18:51+00:00"
+    },
+    {
+      "titulo": "Ministro Schalper: \"Tenemos que revisar las 40 horas\"",
+      "link": "https://www.cooperativa.cl/noticias/pais/trabajo/ministro-schalper-tenemos-que-revisar-las-40-horas/2026-12-20/091538.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El nuevo ministro del Trabajo, Diego Schalper (RN), adelantó las directrices de lo que será su gestión al mando de la cartera en medio del crítico desempleo del 10% que aqueja al país y, entre otras medidas, consideró que \"hay que revisar\" la Ley de 40 Horas laborales. \nEn una entrevista a El Mercurio, el exdiputado -que asumió oficialmente el viernes luego que Tomás Rau transparentara su renuncia",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-20T12:15:38+00:00"
     },
     {
       "titulo": "Diego Schalper, el invitado de piedra. Por Beatriz Veneta - Ex-ante",
@@ -5672,17 +5685,6 @@
         "Senadores"
       ],
       "fecha": "2026-12-17T00:57:55+00:00"
-    },
-    {
-      "titulo": "Tras salida de Juan Luis Castro: Senador Saavedra asumirá la jefatura del Comité del Socialismo Democrático - Radio Agricultura",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOc29wLUhLTmlwYUc4T19qZHRFWS1id2g1d3pZcVVuWlFLMExzazU0SVJNZHdmYV8zYXI0VENlYU9Cc2F4c0dTRllKckFiYy1OWW43ZXBHbkxZNF82QWVYSnhCc0RKcmJLVk5nWkFnSzNIWG9HUFAyQTlLcVdQVTEteTlNVnVlaTVUY3BjTFE2NmNCYjcteDhGV016S0R0b0o4ck9kc0UyTHNFNmNzTDdSand2emtnT3Q4eDAxVHpiQ3RqemM2UldLM1RPOGRPZ21QbXdBR1BjYTdIVVBOLXF1dklKWUE2b21TUUZCME9PMDZsZkZGZWdRSFl3?oc=5",
-      "fuente": "Radio Agricultura (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Tras salida de Juan Luis Castro: Senador Saavedra asumirá la jefatura del Comité del Socialismo Democrático&nbsp;&nbsp;Radio Agricultura",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-17T00:53:21+00:00"
     }
   ]
 }
