@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-20T17:31:34.277066+00:00",
+  "actualizado": "2026-12-20T17:46:26.263868+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "La Reina: Guardia de seguridad fue detenida por robo de caja fuerte y de documentos municipales",
+      "link": "https://www.cooperativa.cl/noticias/pais/policial/robos/la-reina-guardia-de-seguridad-fue-detenida-por-robo-de-caja-fuerte-y-de/2026-12-20/143336.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Una guardia de seguridad municipal de La Reina fue detenida por su presunta participación en el robo de una caja fuerte y documentación desde el interior de dependencias edilicias.\nLa mayor de Carabineros Carolina Constanzo, de la 16 Comisaría de La Reina, informó que la mujer -de 45 años- \"manifestó que había recibido una llamada de un sujeto el cual le solicitaba que entregara una serie de cosas",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-20T17:33:36+00:00"
+    },
     {
       "titulo": "Gael Yeomans cuestiona multa que arriesga Anglo American por Los Bronces: “$8.700 millones corresponderían a un día de ganancia - CNN Chile",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM3JjTEdScmRqV09VUmFzQ0tfWjVIcnJ0eFVrV2tHQ1ZyUTVZX2JOUUFsckhZZGMwZmFIUDVyQ18yaHZETDVuUXVDYXJTRU9fRGVpSFpTVW9UQUROVlRld3dQdjU3eVVubkt1dVBNQ1R5Nmx3UXRhYl9Fd0ozSUl1YkhFdWVJX1kyYmNhWDdLR1lhc1I2?oc=5",
@@ -5673,20 +5684,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-17T11:02:38+00:00"
-    },
-    {
-      "titulo": "Inminente cambio de gabinete: el cuarto de Kast en nueve meses, centrado en su equipo económico",
-      "link": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/inminente-cambio-de-gabinete-el-cuarto-de-kast-en-nueve-meses-centrado/2026-12-17/074645.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "El Presidente José Antonio Kast alista para este jueves un nuevo cambio de gabinete: el segundo en apenas ocho días y el cuarto en nueve meses de Administración.\nEl ajuste estaría centrado en el equipo económico y supondría un nuevo reordenamiento de las carteras ministeriales, en medio de las dificultades del Ejecutivo para revertir el escenario laboral y de las tensiones internas que han quedado",
-      "categorias": [
-        "Presidente",
-        "Partidos políticos",
-        "Senadores",
-        "Diputados"
-      ],
-      "fecha": "2026-12-17T10:46:45+00:00"
     }
   ]
 }
