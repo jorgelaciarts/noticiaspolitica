@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T13:16:20.641364+00:00",
+  "actualizado": "2026-12-20T13:31:16.159382+00:00",
   "total": 500,
   "items": [
     {
@@ -47,6 +47,18 @@
         "Diputados"
       ],
       "fecha": "2026-12-20T12:15:38+00:00"
+    },
+    {
+      "titulo": "José de Gregorio: \"Quiroz es el principal responsable del deterioro de la economía chilena este año\"",
+      "link": "https://www.cooperativa.cl/noticias/economia/crecimiento/jose-de-gregorio-quiroz-es-el-principal-responsable-del-deterioro-de/2026-12-20/090858.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El expresidente del Banco Central José de Gregorio (2007-2011) afirmó que \"el ministro Quiroz es el principal responsable del deterioro de la economía chilena este año\".\nEntrevistado por La Tercera, el exmilitante DC afirmó que el Gobierno de José Antonio Kast \"es el responsable de la situación económica (de recesión) en la que estamos\", pues \"no hay factores externos que permitan explicar el dete",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-20T12:08:58+00:00"
     },
     {
       "titulo": "Diego Schalper, el invitado de piedra. Por Beatriz Veneta - Ex-ante",
@@ -5674,17 +5686,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-17T01:16:11+00:00"
-    },
-    {
-      "titulo": "Servel realiza balance del Plebiscito Constitucional - Servicio Electoral de Chile",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0dWaEpnWGEtRWdEMEpzaGp3dkhqbkw2djlRZXZsT0hGNFlodjhHel9KT1NfWGZJLXJvclF5d0dGakZKN0M4bWdSVlMzMWJQdzhuelg5WE5OS0pfTGZHTkZGcGtFdEt4ZVNHWWZMZmNvX3dqdDJDR3l3ZWZPbkptZHNhY0UwYWpFQy1SdU14cGxhT0hmenc?oc=5",
-      "fuente": "Servicio Electoral (Servel, vía Google News)",
-      "region": "Nacional",
-      "resumen": "Servel realiza balance del Plebiscito Constitucional&nbsp;&nbsp;Servicio Electoral de Chile",
-      "categorias": [
-        "Servicio Electoral"
-      ],
-      "fecha": "2026-12-17T01:15:56+00:00"
     }
   ]
 }
