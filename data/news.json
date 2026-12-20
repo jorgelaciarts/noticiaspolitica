@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T00:16:11.782385+00:00",
+  "actualizado": "2026-12-20T00:31:36.441434+00:00",
   "total": 500,
   "items": [
     {
@@ -24,6 +24,20 @@
         "Diputados"
       ],
       "fecha": "2026-12-19T23:32:37+00:00"
+    },
+    {
+      "titulo": "Sernageomin entregó plazo para frenar vertimientos y reparar bombas en Los Bronces",
+      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sernageomin-entrego-plazo-para-frenar-vertimientos-y-reparar-bombas-en/2026-12-19/202551.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El Servicio Nacional de Geología y Minería (Sernageomin) fijó como plazo el próximo martes 22 de diciembre de 2026 para que Anglo American Sur S.A. ejecute un paquete de medidas correctivas obligatorias en la faena Los Bronces, encabezadas por el cese total y definitivo del vertimiento de soluciones al Tranque Pérez Caldera y la reparación de sistemas críticos de bombeo y neutralización.\nLas instr",
+      "categorias": [
+        "Presidente",
+        "Diputados",
+        "Gobernadores regionales",
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-19T23:25:51+00:00"
     },
     {
       "titulo": "Alcaldes de Puerto Montt y Puerto Varas exigen plan nacional de prevención de tornados con radares meteorológicos - La Tercera",
@@ -165,6 +179,18 @@
         "Diputados"
       ],
       "fecha": "2026-12-19T16:44:25+00:00"
+    },
+    {
+      "titulo": "RN designa a Ruggero Cozzi para reemplazar a Diego Schalper en la Cámara de Diputados - El Mostrador",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR1kxMTlrWDBVZzdEQ2FEem9GR2tFNXdMVGxIUmw5OGRIdnFqSEFHZ0xpQmt5RUFVdXJoNFFpemV3SWRuN3A4MWZMMG1QY3BLUkRmNDhtTWJYNzZ6ZmRubEJIa2JRNThoY3hvRlplSFpQYndTUGxLRVF4OEk4czZzWndENERlZUEyczNYZHZfakp2RGJCMW5sdVB5RTRFQ0NBY1VWOGlKdEhWU0lMVFowUkZaU0dkOFpVSUZyMnZ0VGVfcHE0Wndxb0VQd3M2Zw?oc=5",
+      "fuente": "El Mostrador (vía Google News)",
+      "region": "Nacional",
+      "resumen": "RN designa a Ruggero Cozzi para reemplazar a Diego Schalper en la Cámara de Diputados&nbsp;&nbsp;El Mostrador",
+      "categorias": [
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-19T16:26:51+00:00"
     },
     {
       "titulo": "RN elige a Ruggero Cozzi como reemplazo de Diego Schalper en la Cámara - CNN Chile",
@@ -5653,29 +5679,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-16T20:30:54+00:00"
-    },
-    {
-      "titulo": "Kast destaca logro del ministro Rau en su cartera ante rumores sobre su salida",
-      "link": "https://www.lanacion.cl/kast-destaca-logro-del-ministro-rau-en-su-cartera-ante-rumores-sobre-su-salida/",
-      "fuente": "La Nación",
-      "region": "Nacional",
-      "resumen": "Uno de los rumores de pasillo en las últimas horas es la posibilidad de un cambio de gabinete, como lo ha pedido el propio oficialismo, y la salida del ministro del Trabajo, Tomás Rau. Según consignó T13, este miércoles el Presidente José Antonio Kast destacó un &#8220;logro&#8221; de Rau dirigiendo la cartera. Desde la Región [&#8230;]\nThe post Kast destaca logro del ministro Rau en su cartera an",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-16T20:24:43+00:00"
-    },
-    {
-      "titulo": "Kast destaca gestión del ministro Rau en medio de especulaciones de salida: “Solo mis felicitaciones y mi admiración” - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdjVQMzRNSC1IQVh4MkljLTVxYW90S1FXR1JzenFhTzIxY3BfQnVTajVSRXpiekJnVHNMZUZrZ1E4Z3p4SGFuMEZkdE1heHJQV3YtME90dHNrUnhjLUgzV0FWcjlicmhBeGw0akItZTVoSU0tbDFRUlB5ODFnVFVqRDdYMTNpYnpSZC1IYW5yOVU2bnZfUXl5cEtQQUtpcUxZVi1seFBjX0lrNTJ2dEZLYjdxXzIxNE02NXhjeWFMMmh2M0RoeHBkUVNUUmxfdDBZQ0s0cFpqUHdFbnlLaWc?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Kast destaca gestión del ministro Rau en medio de especulaciones de salida: “Solo mis felicitaciones y mi admiración”&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-16T20:24:01+00:00"
     }
   ]
 }
