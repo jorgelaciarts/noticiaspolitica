@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T11:01:34.124511+00:00",
+  "actualizado": "2026-12-20T11:16:22.969149+00:00",
   "total": 500,
   "items": [
     {
@@ -35,6 +35,31 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-20T11:00:31+00:00"
+    },
+    {
+      "titulo": "Editorial: Diferencias de criterio",
+      "link": "https://www.theclinic.cl/2026/12/20/editorial-diferencias-de-criterio/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "Cuando las debilidades de un gobierno se convierten en insumo para los humoristas, conviene hacer un doble clic. La reciente imitación que hizo Stefan Kramer del ministro Jorge Quiroz debiera ser motivo de reflexión en La Moneda. Durante meses, el Presidente Kast ha insistido en que las encuestas no definen su actuar. &#8220;Yo no vivo [&#8230;]\nThe post Editorial: Diferencias de criterio appeared",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-20T11:00:00+00:00"
+    },
+    {
+      "titulo": "Javier Macaya, senador UDI: “Se hacen necesarios más ministros con el carácter y la fuerza de Jorge Quiroz”",
+      "link": "https://www.theclinic.cl/2026/12/20/javier-macaya-senador-udi-se-hacen-necesarios-mas-ministros-con-el-caracter-y-la-fuerza-de-jorge-quiroz/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "Contrario al pesimismo que comienza a instalarse en su sector, el expresidente de la UDI marca un contrapunto en enta entrevista y llama al optimismo y la cautela ante el rumbo del Gobierno de José Antonio Kast. Para eso, sin embargo, dice que es necesario un orden interno de los partidos y mejorar la coordinación del equipo ministerial, donde cree que se hacen necesario nuevos ajustes. Aquí, valo",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Senadores",
+        "Diputados"
+      ],
+      "fecha": "2026-12-20T11:00:00+00:00"
     },
     {
       "titulo": "Gastón Saavedra, nuevo jefe del comité del Socialismo Democrático: “El uso exacerbado del caso firmas provino más bien del senador Araya”",
@@ -5658,28 +5683,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-17T00:11:28+00:00"
-    },
-    {
-      "titulo": "Crisis de desempleo obliga a Kast a realizar ajuste en equipo económico e incorporar a políticos en su gabinete - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcGcwMnJodWR1RVpxdmhCRTVCdWEzN0JmQ1lIMVdjTWlYMzItYS1rd2tFRXBWSXNsS3QwRlg2MVpELWk1T2VRTEx4Q3JDUHVhcHF4amUzZEVKaWlIUWZBS1pkUVJaeWtDNTN4dE1rUk1FbFJ3NmgzN1JtR1ZJS0FSd25jbW1WVjRvNDYxYU9fRldpYk04eEFUVzQ5NXJVOWV4MmpHTG9pTEwyTGludXgxLWlINzhvVk1YOTRTb3lOQmdDUW9PejRPM0RQdllkaDdvaDF0QTE0dEdhU1kzcElqRm9Qbk9wQzVpRnhN0gGMAkFVX3lxTE1JZ0UzU3RDNUVDQUw0Sm5Tekd4VlhyRzJ6S0hTckxLM2FEc0dnOEc4NkpXTHB5eTlUMG1KZGxNUHlsY3VDck82MEYzVW0xUEpVUEs3eGdLSE9Gekx5aDhYRTFCbzRNejB4QUNZbGs1ZDJfRGJzempZa2lwSEFCeW9ocm1pR3U3SThCcGhKZUh1VG9Vb1QwYk9HUk5CWlR3Q0VubFhZUU1fc0dNSks1RU9kVEFreVMtckFPNG02eWpTX2hJakM4RHd3UWhMUFV3M1VQbmd6UGoxQTB4YnE0eDlGNWJBOVYwSm5fUVVvQkFRTWRCMEpqMERxMW8ta044MFdxVm5FdU9WU1lDQzk?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Crisis de desempleo obliga a Kast a realizar ajuste en equipo económico e incorporar a políticos en su gabinete&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-17T00:11:15+00:00"
-    },
-    {
-      "titulo": "Joanna Pérez y apoyo a IFE: “Lo que se ha hecho es un téngase presente (...) no me perdonaría que volviéramos a tener un estallido social” - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNYnNfYWhDcThRUnNSWG04QlduV2tlUTJEQllBd1F1aThvd0c2VEp2Wl9DdEVkNmhFV0RSbkdQaDlpYkR2MXVMU29zYmloMVRmTU5RQzZnS3pTLUxyOTJwNFNFSEl3QmY5OUZOTkt1RmVuc0lIWktTMEZTNlpuelNBaUphcUY4RTg1R19sUDdNeVBOQ1FJaE5TMWxDVHFHZHk3bFVRaGEzSE1DcUpra2hrZzlLVUVwOFVScjlFZ1lGZUt3dS01aHJ4Y3dKZ2NnQzZ2WEJTYWJ0UW1idWdhTWhYdEd0TVduU0x4VS1LcEx4VjVsSkM5TTJkVU03ZkxwLUQ1Y2o00gGkAkFVX3lxTFBtMEUwc0JrUXBRRlMwYnF2RGtOZWNfeTRFbTNxa05nLUV0NGJYbDc0dFhUc3B3cnpNUjlXVENvdUEzWTA4LVFNWFl6UWQxVXRiYWs3UUxndHlsOWg2bWN0NS1VdW5YeUxkX0hQMUo4bWtLNHdKcExBc29HcHpMcHp4Vng5ZU04bVBCUHNsQ3R5TjdQbnota2l4ZGtVVHlmUzFOanRGNEFiSk1nRXZUQ2NSU1NFM09naE5MY1dnd0JmajMyMDI4MFF1a0R5QUhxWi1KQ19LZWZFSlBRcWtSLTVSVk9MYmozTGY1dmcxR2MtWFNjUFlxaWRiTm9yUzY3eE1LS2h2WEZHN2hEeTlmOTdqMWZlNWcwYk5DWUpwclZoTGxQQ0w?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Joanna Pérez y apoyo a IFE: “Lo que se ha hecho es un téngase presente (...) no me perdonaría que volviéramos a tener un estallido social”&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-17T00:00:01+00:00"
     }
   ]
 }
