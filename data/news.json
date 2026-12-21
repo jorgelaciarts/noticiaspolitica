@@ -1,7 +1,53 @@
 {
-  "actualizado": "2026-12-21T19:35:28.414918+00:00",
+  "actualizado": "2026-12-21T19:46:34.174590+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Senadores RN plantean urgencia de revisar capacidades de organismos públicos para enfrentar emergencias",
+      "link": "https://www.lanacion.cl/senadores-rn-plantean-urgencia-de-revisar-capacidades-de-organismos-publicos-para-enfrentar-emergencias/",
+      "fuente": "La Nación",
+      "region": "Nacional",
+      "resumen": "Los senadores de Renovación Nacional (RN) Manuel José Ossandón y Rojo Edwards manifestaron su preocupación por la emergencia ambiental asociada a las operaciones de Anglo American. Advirtieron sobre sus posibles consecuencias para la cuenca de Santiago, la actividad agrícola y los recursos hídricos de la Región Metropolitana. Coincidieron en la necesidad de buscar soluciones constructivas [&#8230;",
+      "categorias": [
+        "Partidos políticos",
+        "Senadores"
+      ],
+      "fecha": "2026-12-21T19:31:34+00:00"
+    },
+    {
+      "titulo": "La cronología del desastre ambiental en el Mapocho que mantuvo a Kast en silencio - El Día",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQX2ptS291M0lrcXluVDZTd2JOSU50TzJwWmdYSTFfV0JtUVdIS1pkZkhIME42Qnlja29vWkhSTVdTUFJxbW5CLXl4ay13MjlhT1dfV0JDc0gxXzhwd3ZnQndwSHdQUDBrOTVaM2x5UGpJbFU0dHlFOW5CYW1sZ1NmUVM5emU1c2I3TTZtLUl2ZU5KZVhVWGNkMjA3TW1GLUZHbmVmSWlWZU9mMzQxQlg2QmFnU0JKampuanZJejR2WGRnYmtUT3g3bDNVLUVNRF9MTWVF?oc=5",
+      "fuente": "El Día (La Serena, vía Google News)",
+      "region": "Coquimbo",
+      "resumen": "La cronología del desastre ambiental en el Mapocho que mantuvo a Kast en silencio&nbsp;&nbsp;El Día",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-21T19:31:21+00:00"
+    },
+    {
+      "titulo": "Diputado Olavarría (UDI): \"Hay que fortalecer a la coalición, incluyendo a los libertarios\" - Teletrece",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd25sS2IyMjF0M0NwOUhWZUVTb1pYTWxGWlFvUHVuWjV1LVp1Z2R6aXRmLUdVcWNsSHpVekNzeGdVR1RjaTA2dXU5TWk2bHY5SEtwX2tyWHRtTUFGdE5VYldLZDJ5Nl93NHotelVzbDZHTTlFeHFRMTlTTW9SeVFLcHE3SGRGb1R3WmM5MEVnd1NxNmVnNkZUaTlxTWlrMElmOC1tZUQ2eTBRMHpaRHRCOG1taTZ2WDA?oc=5",
+      "fuente": "T13 (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Diputado Olavarría (UDI): \"Hay que fortalecer a la coalición, incluyendo a los libertarios\"&nbsp;&nbsp;Teletrece",
+      "categorias": [
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-21T19:28:39+00:00"
+    },
+    {
+      "titulo": "IFE para cesantes: Diputado Bianchi anuncia que votará a favor, pese a propuestas del Gobierno - Radio Agricultura",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQblJyT0dzR1NwcDhnRFVNbEF3Y25iYUE4ZGFGbU9aam90S0xfZEVVMWw3X045ZUlFT1JVSjdwSHJ3bjF0VVZ4a1gxcVA3VHMwc3BjbUl4elVxNDdYX09ZOWZIRm4zaWN2VGZzcjd3ZWp3dzdDejdPVTNGMmpNVkplSUNSNWVITTZZaEFzQXE4UTY4V3N6b1JBOTlGZFVXZEpZM3A3YkduVF9ham9zdFZTc3Rvek51QVozbW1FaDRVSXBDdGktbFJ2VmpNQkFGSk1maFQzSnlCQXFVR1NfS2FsWXp0X3E5ckk?oc=5",
+      "fuente": "Radio Agricultura (vía Google News)",
+      "region": "Nacional",
+      "resumen": "IFE para cesantes: Diputado Bianchi anuncia que votará a favor, pese a propuestas del Gobierno&nbsp;&nbsp;Radio Agricultura",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-21T19:09:39+00:00"
+    },
     {
       "titulo": "Alcaldes de Puerto Montt y Puerto Varas piden radares meteorológicos ante tornados - BioBioChile",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQWd4LTJ5c3Zob3R6aTAtZDlCVWg4RUtTdDRyc0lkaGVwUVBsd2ZaSUwwcmtGRTc2MHVHVWpOcGFqWGtYaEZNNGxWMzgtZlJITjRQcWlJX1VuR3hMQnYwUGZ0X2tPSGozVVpjaXVYTTQwNm5vNUw1LU90OExyUzVmSms5alRmeXNrN18yR3dqYl85ZXVLOHRWcnprdG1wMllCYUF2N2pEaV9YUXBMUkI4VmVWLUl6X0JkVVV6dkRETklWYVlSbTV1OTU0T2RCQ09JeURUTUdvWDdiZ2ZJTEhSdEIxaUR2aFV5WFhUR09zVldHTDNhX01j?oc=5",
@@ -23,6 +69,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-21T19:07:28+00:00"
+    },
+    {
+      "titulo": "Rodolfo Carter (IND-REP): “No es el minuto de criticar a los ministros Schalper y Quiroz, es el minuto de apoyarlos” - La Tercera",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVDQ2ZVZSTHE4WV9ESVNMUUxXRi11d011NWNCbUwtQXVmaDBsTWhDb1dDWGJFeTRmOHRtM05JVW1zSVh1MHBUVXBGbXZIUXJtd014ZVhXRjNGVHpVc3huQVEyT28taHZkXzE5aG9OVTNuRzdDcXZaMHlCWnl2cE1uWUlscDJ0ZkpFWjVEN3lRZkpndHhhZzdsTzRXZzdfbDg5SWo5VFN1UTRBWURQTnFkQzFYTW5HcGtmZXhkQlZKY3R6dEtETWhKVTRfZGpNMXFwbFM1ajV0clRRZE4yT09oSkc3Zlp6cnlrX2fSAYsCQVVfeXFMT25EMWRaSkZQUUN2VEprXzdRQ3hWZjNZTGkzZm05SXBtRDRORUMzdlEzZjJwNWhRRXFfQXF2WW10bm5ocmRpUUhGOHlsdHpWNTRKWHpCdlRqeWI3YTRNa1RYbi1ZYmtuUFRROWxVd040TXR3UFVRM25DSjdGWVhBeTlpUUU4UWZ3T2pKNWMwQk5RSUp5NTUtejBqX0lTLXJCY01tTjlQajdiTzgySk5CTkxfUzlwYXF3NUtWT2Y2eGthMUJzMGJEOVQtOWp3UEY0WGtYUTllNWdlR0UwRFhvc2VwNUVUUjNuTXlxbkFiRUVyY2JVTjVZcVJGQ05PaXlZellTbXpGbDFrWXJr?oc=5",
+      "fuente": "La Tercera (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Rodolfo Carter (IND-REP): “No es el minuto de criticar a los ministros Schalper y Quiroz, es el minuto de apoyarlos”&nbsp;&nbsp;La Tercera",
+      "categorias": [
+        "Senadores"
+      ],
+      "fecha": "2026-12-21T19:00:00+00:00"
     },
     {
       "titulo": "Rodolfo Carter (IND-REP): “No es el minuto de criticar a los ministros Schalper y Quiroz, es el minuto de apoyarlos” - La Tercera",
@@ -79,6 +136,17 @@
         "Senadores"
       ],
       "fecha": "2026-12-21T18:25:09+00:00"
+    },
+    {
+      "titulo": "Encuesta Cadem: Nuevo máximo de desaprobación para el Presidente Kast | Semana Política - Teletrece",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeVBRXzBWRV84MGxGQU1UdXBhZGgyN0JJX3cxSEhnS041QmQwOEpWeVlZdnJxUjRLUnVULUwxeFVpaFJBaEdvaG1CMFFjMEFiS2hWYmE3QklCNDZDZDFLdE5LT1QwNXRFTFp5TG5iUGRxalBuOVpmaG1vOG9Falg0eFRNR2NuajRwSVRFbnA3eWx4REZHOEFGekVSbUdvZGV3Q2FDSG1aLU5wdHB1aHFZbDlaNXVaYU1ycS1ra1Y4Yk5OYUx4ZC1LU1c2U0VLaE1KaXc?oc=5",
+      "fuente": "T13 (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Encuesta Cadem: Nuevo máximo de desaprobación para el Presidente Kast | Semana Política&nbsp;&nbsp;Teletrece",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-21T18:13:53+00:00"
     },
     {
       "titulo": "Senado rehabilita reforma que amplía hasta 180 días la detención para la expulsión de migrantes",
@@ -5604,72 +5672,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-17T22:54:50+00:00"
-    },
-    {
-      "titulo": "Marcel: La ciudadanía no aguanta esperar hasta que llegue el largo plazo en la economía",
-      "link": "https://www.cooperativa.cl/noticias/economia/crisis-financiera/marcel-la-ciudadania-no-aguanta-esperar-hasta-que-llegue-el-largo-plazo/2026-12-17/194822.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "El exministro de Hacienda y expresidente del Banco Central, Mario Marcel, subrayó en Cooperativa la importancia de que el Gobierno implemente medidas de corto plazo para ayudar a quienes ya sufren las consecuencias de la crisis económica que afecta al país.\n\"La demora en responder, y el fijarse solo en el largo plazo, un poco como haciendo hora hasta que llegue, creo que es algo que ni la política",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-17T22:48:22+00:00"
-    },
-    {
-      "titulo": "Elecciones en la UDI: Por qué Longueira corre un alto riesgo de quedar inhabilitado - Ex-ante",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tOE1OOEc4Ui1McjlZYkVreU92ZmstYTMwNzVDWm5UY0YyZkNFRlhzV1B2MlA5dEE1VGNjaW9LUThyam9EQzBhUHZBdnRYbVhVX18tcFlDN0R5b3g4ZWk4bm5WbVRSQ094bzl6QUpLeUNmeTkyRUYyNHlB?oc=5",
-      "fuente": "Ex-Ante (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Elecciones en la UDI: Por qué Longueira corre un alto riesgo de quedar inhabilitado&nbsp;&nbsp;Ex-ante",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-17T22:35:33+00:00"
-    },
-    {
-      "titulo": "“Nos duele y no la compartimos”: DC lamenta renuncia del senador Huenchumilla tras 62 años de militancia - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVmp0aHlhZzFhVm9QUmMxTFNXSHQ1NldaTWZJdHl0LVJoaEFmaDNEdXhEaHlKOGdxRW5DcE4tckwyczAxdWJrU1JqT2M2b2gtUGFwU1BPbkFKci1zaVFneHBfcG5SczQ2S21QcEg2R3hrRGRSaEtfLTBxcVZ2TTYyYmljQmxqUG84VFFwX2pORkdfdGNHNVpFQXFlWDhMR3FUeWQ0T3F5RFRFOG50eElSXzVjYlNPTUlERHY5UldPQXZtbUp6a2V2YklYMnE?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "“Nos duele y no la compartimos”: DC lamenta renuncia del senador Huenchumilla tras 62 años de militancia&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-17T22:29:10+00:00"
-    },
-    {
-      "titulo": "Diputado Moreno (REP) descarta que Quiroz esté detrás de la salida de Rau - Teletrece",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQczA5b2VlcEgtUEJJRjE3alhRbkRMWkVacDRyb3FXRjBETWNIUUNVR29XOVZhLXo3M2djM1c1OTVGSTRURkhJU19ic0V4RXFoMHJ6d21EUHpLSlNFV0xaOENOSENsMklPOEhLS2otb1RLMlR3VXoyTEF4cWlmUENmNUR5ZWQ1eVZwOGh6SW5Kcl91S2JuTm04WV9KLWFQdTQ4QU1GLW05N295cVNuN1pmU0YzU0h0cW1yYzRPeHVzOEY?oc=5",
-      "fuente": "T13 (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Diputado Moreno (REP) descarta que Quiroz esté detrás de la salida de Rau&nbsp;&nbsp;Teletrece",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-17T22:20:00+00:00"
-    },
-    {
-      "titulo": "\"Vivir en Aysén no puede ser un castigo\": Senadora presenta proyectos para bajar costo de pasajes aéreos por emergencia - El Divisadero",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUGpXX1R1TW1hakRzU1JIUTROeENlNGIyVk9IMThSVDdiTUVZdzE1dGpfakRHdWE5djU4Sk9RT2sxcHJiRnBHMWQxOWVIWW8zR1cwNVd6NnZMeFBfM2tLT1NPdHVZSF9vcTFPNUJhZ3RiN3E5RFFIVkJaZ29XZ1RQbHpuZ2sxeTZvOVNBSzNWWU9zeGZTVUVabnVFTjVib0NRbG5kNVo1QmdmTHJpWV9Va0pUYTVkVUl0YU9TWS1PMXVRa2hxSWZvVGpZR3hLWlQ1MktpbjlsUExaQjZaWDIySE5ydUJpTlNKdkxPSll2SGlhQVJ6RlRNdVVHTkt3Vjl5?oc=5",
-      "fuente": "El Divisadero (Coyhaique, vía Google News)",
-      "region": "Aysén",
-      "resumen": "\"Vivir en Aysén no puede ser un castigo\": Senadora presenta proyectos para bajar costo de pasajes aéreos por emergencia&nbsp;&nbsp;El Divisadero",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-17T21:57:07+00:00"
-    },
-    {
-      "titulo": "Contaminación del río Mapocho: Diputados de oposición piden Cogrid urgente al Gobierno ante riesgo de racionamiento de agua en la RM - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOGFob3djMWsxRnlVZU9EQlFtYWl1U3NPNHFaczR5WHl1SEZ2eEFqd2lXSGZYTFpKN3RqWktYSWdqM2lIQldXWVl5RHZYUy1haVU0cFgyUDJGeHYtN0JYaUZGcW1oV0ZOZzlYS1B0WS1FYXlJX1lkYnlCTlk3NmJsNXhCR3BVZXZveGdmcXNPNnNZRGJMRndVdTVPUWt2SWxGWGFsb1BFZC00OEhzdFR0TmdBYjdjUHZiTVUwWGl5MDVxS2g4dVBWMWRIOHcyUDM0UUxBNHFscURWVVRmZkVNV2otSGRoNGtrRExFRlhBMzNOUmVE?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Contaminación del río Mapocho: Diputados de oposición piden Cogrid urgente al Gobierno ante riesgo de racionamiento de agua en la RM&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-17T21:56:03+00:00"
     }
   ]
 }
