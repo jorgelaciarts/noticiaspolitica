@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T03:31:21.230138+00:00",
+  "actualizado": "2026-12-21T03:46:27.453915+00:00",
   "total": 500,
   "items": [
     {
@@ -12,6 +12,18 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-21T02:20:43+00:00"
+    },
+    {
+      "titulo": "Venezolano murió baleado a quemarropa a bordo de su vehículo en el Cerro Chuño de Arica",
+      "link": "https://www.cooperativa.cl/noticias/pais/policial/homicidios/venezolano-murio-baleado-a-quemarropa-a-bordo-de-su-vehiculo-en-el-cerro/2026-12-20/223533.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Un tiroteo se registró este domingo en el Cerro Chuño de la ciudad de Arica, donde un hombre de nacionalidad venezolana resultó fallecido a bordo de un vehículo.\nDe acuerdo a información preliminar, el hecho ocurrió alrededor de las 13:00 horas en el pasaje Número 8, donde la víctima a bordo de un vehículo fue interceptada por otro sujeto que le disparó a quemarropa, dándole muerte en el lugar.\nEl",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-21T01:35:33+00:00"
     },
     {
       "titulo": "Cadem y Criteria: desaprobación de Kast supera el 70% y mayoría cuestiona cambio de gabinete - Diario Tiempo21",
@@ -5670,17 +5682,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-17T14:07:00+00:00"
-    },
-    {
-      "titulo": "No solo sería Trabajo: los tres nombres que suenan para el cambio de gabinete de Kast - ADN Radio",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbE94aGxRLVBybWFhallpb2dJdF9wSjh2STU0dW9vMFVwTkYySnBtR3U3LVh4dHFlWFA0OWJWRXVJS0NoOFRnVFpGUmdSeGVRZ0kyWWVha000YTVsN0R2UHZQaE1HX1hNQU1VV1BOMkNweUhNZ0JiSDNfNmdaM2NlM1VNbUVJN1JvWW1OakJPN3dteEI4UW05YWdIdHYtdkpVYkc2N0wzVnctQ2Uxa1ZfNFI3LXVDcVpWM3dLU9IB0AFBVV95cUxObUhudjlaOHVkOVVrWWFMM0F6RlBJWGpKeklCTGNVNEZUSEZLNGRqaGpQM2tKQ0VqVml4TmFxS292RU5IMEZPd0ZvNkR2bkJKYnFlVy12SUFuc2ZfSXR0ajJtVGxPcUlDNWx1eVp3SVRXS2VFdktOWGpDX2tYNUJOcm54S251TllpSW1WZC1tcDJfaXlKRk9kNFVvbjJnT0d1Q0EyQ1BDdDdSa3FBdzZjN0FndHFSM2tiS1BaTnZDTENDWUVGWkFHMFJ4dlo5SWZH?oc=5",
-      "fuente": "ADN Radio (vía Google News)",
-      "region": "Nacional",
-      "resumen": "No solo sería Trabajo: los tres nombres que suenan para el cambio de gabinete de Kast&nbsp;&nbsp;ADN Radio",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-17T14:04:08+00:00"
     }
   ]
 }
