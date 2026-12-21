@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T10:20:07.857696+00:00",
+  "actualizado": "2026-12-21T10:31:26.541321+00:00",
   "total": 500,
   "items": [
     {
@@ -47,6 +47,17 @@
         "Senadores"
       ],
       "fecha": "2026-12-21T07:00:00+00:00"
+    },
+    {
+      "titulo": "El Servel utiliza las mejores tecnologías al servicio de la democracia - Servicio Electoral de Chile",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEFMVHdoaWxrbHg4SklUbVlJcG1PN3FWSERVa3pSckoxaWh3NktpUDNDaDhKVzVPbXdmTzlCMlVZUjhFckFPemQ3bkJGZlpBVFVfQUIzRkpBMTRoMlVLbVZrOU5PNEttdjJSSHlVZDRCQTdZY2VQa1EzQWJfaDlpZ09TR0VxdldycUdtbW1Kc0hOSGxRNlk1UXB6WGdnWi1XR1RkUmgxSDFDOWhDYWc?oc=5",
+      "fuente": "Servicio Electoral (Servel, vía Google News)",
+      "region": "Nacional",
+      "resumen": "El Servel utiliza las mejores tecnologías al servicio de la democracia&nbsp;&nbsp;Servicio Electoral de Chile",
+      "categorias": [
+        "Servicio Electoral"
+      ],
+      "fecha": "2026-12-21T06:51:32+00:00"
     },
     {
       "titulo": "Alcalde de Talagante advierte pérdida total de siembras por contaminación del Mapocho: \"Es Chernóbil\" - BioBioChile",
@@ -5669,17 +5680,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-17T15:12:45+00:00"
-    },
-    {
-      "titulo": "Saavedra apunta a equipo económico tras renuncia de Rau y llama a Kast a dejar \"ortodoxia liberal\" - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYzAtenBPUjlmMHROcmFaZEt1bjY4SXo4aGNqbDhhSW90aVlrVy1tTnl4NkZYTkdtVFhFZXZQdlA0OFJXLWZ4eUJDNnBHeTZzMGpCWktlalhNTkRXX29iM29KVmNVak9STmlPMkYyR2xEbVFpajJYbE9ZVFBQcjM3VkZ6SUl5ei16eTFGU2pMSFJUZ1Q3R0l0NlRUUmVxdUVoTDFrUFZsTTVBaWx6c3lYS0ZieUFTOUdrMU9LZ0ZNQkdONlN2LURTczYwbHk5OS1WRldVOTFWUlBMVHFKZTl1WWgxb05aU3RJWXJkRHVXM0pxR0Z2RVM0?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Saavedra apunta a equipo económico tras renuncia de Rau y llama a Kast a dejar \"ortodoxia liberal\"&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-17T15:09:56+00:00"
     }
   ]
 }
