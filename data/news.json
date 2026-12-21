@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-21T11:16:28.432523+00:00",
+  "actualizado": "2026-12-21T11:31:37.582302+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Ministro Schalper: “Tenemos que revisar las 40 horas”",
+      "link": "https://laprensaaustral.cl/2026/12/21/ministro-schalper-tenemos-que-revisar-las-40-horas/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "El nuevo ministro del Trabajo, Diego Schalper (RN), adelantó las directrices de lo que será su gestión al mando de la cartera en medio del crítico desempleo del 10% que aqueja al país y, entre otras medidas, consideró que “hay que revisar” la Ley de 40 Horas laborales. En una entrevista a El Mercurio, el...",
+      "categorias": [
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-21T11:22:50+00:00"
+    },
     {
       "titulo": "Radonich emplaza a los privados por falta de inversión en cultura",
       "link": "https://laprensaaustral.cl/2026/12/21/radonich-emplaza-a-los-privados-por-falta-de-inversion-en-cultura/",
@@ -114,6 +126,18 @@
         "Diputados"
       ],
       "fecha": "2026-12-21T08:00:00+00:00"
+    },
+    {
+      "titulo": "Cinco pactos fueron formalizados ante Servel para Elecciones Parlamentarias 2025 - Servicio Electoral de Chile",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTmREd1VvYlY1MFBUV3FoblFKWHEzSDF3OXpQY1dMaVBFaC16MGRVV0swMGdpWTI3XzVUZXhTcThHWWE2LXN0emtENjQ4NXpfNTdjZ1VIalFLWERZYk9GY1ZNcW1QcU1scmRNaE45cEdMMmZxc09tWGpqM1kycWNyMVpR?oc=5",
+      "fuente": "Servicio Electoral (Servel, vía Google News)",
+      "region": "Nacional",
+      "resumen": "Cinco pactos fueron formalizados ante Servel para Elecciones Parlamentarias 2025&nbsp;&nbsp;Servicio Electoral de Chile",
+      "categorias": [
+        "Servicio Electoral",
+        "Elecciones"
+      ],
+      "fecha": "2026-12-21T07:43:18+00:00"
     },
     {
       "titulo": "Matías Walker, senador independiente: “Se requieren ministros que le golpeen la mesa a Quiroz, con personalidad, carácter y espaldas políticas” - Diario Financiero",
@@ -5658,28 +5682,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-17T16:05:25+00:00"
-    },
-    {
-      "titulo": "Las fotos de Óscar Guerra, el reportero gráfico en la mira del Senado tras polémica con Camila Flores - El Desconcierto",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZk1LRV9tNUJZZVcxay1jNXV5TThfcmphT2ZOUzJxaUtncG9vRE1wVEpyRDh6Tm8ycUFaNmF6a3ZWTXdRRy1lWDdwT3ZjeGJLMy1IWHE1OUktdmhBTGIwZmhyWG54NHZnZTlybFdxMUZhWjBBelJTdG0ya1RMcGZLVWZLcXVMbHZmc3M3OThjSnRIcUdrSnhtcG9hWlpwcFd1MWdpQkwzdkdTY19Cb2I0YU5XaTBSR0pVbUdJeTIyWExocWxlNXRoa1RBWQ?oc=5",
-      "fuente": "El Desconcierto (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Las fotos de Óscar Guerra, el reportero gráfico en la mira del Senado tras polémica con Camila Flores&nbsp;&nbsp;El Desconcierto",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-17T16:00:00+00:00"
-    },
-    {
-      "titulo": "El camino de Daniel Mas en el gabinete de Kast: el fin de su doble tarea y la decisión de dejarlo solo en Minería - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMEdRN2R2WXZVQU9mbWxmaUJlaVp6TEppY3Y0QnAxQ3FpZklWdlFfZWp5dGtkQnpuRDRtT2VkUUtpMTROT2RqTm9VS3NvX1ZVWmpMV21lZkwtTF80aFZ3ZktIMlpxaTVfdTJ6YlVSWnhDSkhpVlZHSTdWd2pNa0tqREFXNHBZOTFqVUU3d1NLV3RRejNnV2NSM0N0bmNOVHAwQU51T2NuTXQtbG13SDM0ZzZZMVdOa1NrRFRza2ZrM3NtZ0pybzFWUFJLWUcwNzVFX3ZWdkY1MmJ5Yk83MjJ5dU4tMTRCYW93Ql9nVNIBjgJBVV95cUxPZTNFTmJtRU93N1F5UFZDTnRlSXFaN3kyU1BoZ2xkVjlUMGIyTjhhX0JycTkxVXBvX3h0T1M3X1VtYzFCb0p5ZlQxRG5BdVluenJoOHg2UDFmc3Q0UzNEYkdhUE81d1daQWJrc0t1SF9rbVQxeWVBYWtBUE5QaGFkSzh1UWxtOEF2c3djUk1GR21zNHBVclg2QU04RTZOMUJaamlWdGJUWXZ6TnpWQ0tyUnlnZ1Q0YXVxTkVfY0M5MHZPZkRWNjZNS0x4ZWltTUl4N3NuZlRBMWlORl9TM0JoYTVxM1ZBcHFXS1dHcDY3QUVVTEN1OGpTeDRocjZrREctQjZ6anlFbEtQYzZLalE?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "El camino de Daniel Mas en el gabinete de Kast: el fin de su doble tarea y la decisión de dejarlo solo en Minería&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-17T15:55:17+00:00"
     }
   ]
 }
