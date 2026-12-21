@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T10:31:26.541321+00:00",
+  "actualizado": "2026-12-21T10:46:29.128627+00:00",
   "total": 500,
   "items": [
     {
@@ -25,6 +25,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-21T08:57:45+00:00"
+    },
+    {
+      "titulo": "Franco Parisi y la bancada de los retiros: más fieles que obedientes - El Mostrador",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcnZRc3M5YnROVDh3cmZTdklJeFVMd1ItcEllc2N5dllHV0pEZ25qWGxQYi14UVV1VzFsMDFaNVN6ejhQVHBUMUhkSXpQNnZpdVdkZXpMajd4RXBlNkpRczFOTmF0RGo2a0luajV2d2JVanZ2OEdueVlsTjI1NWFzdXAtZ01VVGE5cEdjcjAwaUM2Q0s1V0hwY0lrMDBvbFRmZE9Za1RVcmJlUnBhTXp3U2F3cno3VFB1bl9QZQ?oc=5",
+      "fuente": "El Mostrador (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Franco Parisi y la bancada de los retiros: más fieles que obedientes&nbsp;&nbsp;El Mostrador",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-21T08:08:19+00:00"
     },
     {
       "titulo": "Quiénes llegan tarde al Congreso: diputados acumulan más de siete mil atrasos en 2026 - El Líbero",
@@ -5669,17 +5680,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-17T15:13:13+00:00"
-    },
-    {
-      "titulo": "Desmunicipalización en suspenso: municipios buscan postergar su traspaso a los SLEP mientras reforma de Kast sigue sin publicarse",
-      "link": "https://www.elciudadano.com/educacion/desmunicipalizacion-en-suspenso-municipios-buscan-postergar-su-traspaso-a-los-slep-mientras-reforma-de-kast-sigue-sin-publicarse/12/17/",
-      "fuente": "El Ciudadano",
-      "region": "Nacional",
-      "resumen": "El Ciudadano\nCuando faltan menos de quince días para que venza el límite legal un conjunto de municipios buscan postergar el traspaso de sus colegios a los Servicios Locales de Educación Pública (SLEP), mientras que la reforma impulsada por el Gobierno de José Kast que aplaza este trámite sigue sin ser publicada, generando incertidumbre entre las comunidades [&#8230;]\nLa entrada Desmunicipalizació",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-17T15:12:45+00:00"
     }
   ]
 }
