@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T20:31:40.161047+00:00",
+  "actualizado": "2026-12-21T20:46:31.970102+00:00",
   "total": 500,
   "items": [
     {
@@ -12,6 +12,17 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-21T20:29:24+00:00"
+    },
+    {
+      "titulo": "Pía Margarit y Ruggero Cozzi asumen como nuevos diputados - 24horas",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN28tcFdJeUp1WW14cjNkQTNCM3FNdDFXUXNqWDViQTNPR3ZyVzNoSWkyeng1c1BxSzBTVGNVTl8zcm9YaDM2UTRIUDl0ZlRralhoMFZzbldjSGtrT05jcDNIMVFNZDl6Ml93OWNnUkllOHpaMTBQQTl6cE9UcEx1M1JmOEc1amhoSXQwZlRDRlBKUEl6QjNLQ0dtYXhqX0lhaFE?oc=5",
+      "fuente": "24Horas (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Pía Margarit y Ruggero Cozzi asumen como nuevos diputados&nbsp;&nbsp;24horas",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-21T20:28:00+00:00"
     },
     {
       "titulo": "Eduardo Cretton (UDI) por agenda de seguridad: “Las urgencias legislativas no se respetan en el Senado - Universidad de Chile",
@@ -5659,18 +5670,6 @@
         "Senadores"
       ],
       "fecha": "2026-12-17T23:29:17+00:00"
-    },
-    {
-      "titulo": "Diputada Weisse plantea que gabinete de Kast necesitaba \"sensibilidad política\" tras nuevo cambio ministerial - Teletrece",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcE9XWnZmLUpqQ1VwQWZVYmljWFAzNnBPN0NoZDltWFN2dHJQNEsydVJZSmlnb3plaUgzaXFHOTNkQ0dTN21WVUFRLWxfc0FwN3g3QlBLUzQ5cmJBdjRaUzFRUWpQX2JBczVQdFdObklSaXZiam03ZXluM2VRY2RDSW5uTC1nS0lMNnhHLUIwcUhKN3FfNTd5dGJVclN5NWhSc2hjR3lUQmU0X0QxUE04Y2hja2tTX3hJTE9nYVV3?oc=5",
-      "fuente": "T13 (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Diputada Weisse plantea que gabinete de Kast necesitaba \"sensibilidad política\" tras nuevo cambio ministerial&nbsp;&nbsp;Teletrece",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-17T23:27:55+00:00"
     }
   ]
 }
