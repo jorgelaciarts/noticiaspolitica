@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T03:46:27.453915+00:00",
+  "actualizado": "2026-12-21T04:01:36.438590+00:00",
   "total": 500,
   "items": [
     {
@@ -12,6 +12,17 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-21T02:20:43+00:00"
+    },
+    {
+      "titulo": "Longueira recurre de amparo por caso SQM: \"Suprema tendrá la oportunidad de corregir esta aberración\"",
+      "link": "https://www.cooperativa.cl/noticias/pais/judicial/casos-emblematicos/longueira-recurre-de-amparo-por-caso-sqm-suprema-tendra-la-oportunidad/2026-12-20/230906.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El exsenador y exministro Pablo Longueria anunció que presentará un recurso de amparo luego que la Corte de Apelaciones de Santiago resolviera invalidar la sentencia absolutoria del caso SQM y ordenara un nuevo juicio oral contra los ocho acusados.\nEn una declaración pública, el histórico militante de la UDI informó que presentará la acción judicial, argumentando que la extensión del procedimiento",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-21T02:09:06+00:00"
     },
     {
       "titulo": "Venezolano murió baleado a quemarropa a bordo de su vehículo en el Cerro Chuño de Arica",
@@ -3077,6 +3088,17 @@
       "fecha": "2026-12-18T13:39:35+00:00"
     },
     {
+      "titulo": "Presidente Kast designa a Francisco Lagos como nuevo delegado presidencial provincial de Biobío - Emol",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa3RoMVhkZmV1VUxiNjBtSVlHOHpxR1AwbEplZnVjMTRsV2FURlRrTXhhSG1iUVZYdXJGOWdkWkthLTNCdDFrc2NWSUtYeUNRZUhEdDE1SVIzR0FuZEUxdE1ZR0lIZXFHSXIzaUxnOHNqWEtrY0syZWtJX3ZlX3Via1MzMEROcHF6VzFoSl9ManhHV1Azb0xCUg?oc=5",
+      "fuente": "Emol - Nacional (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Presidente Kast designa a Francisco Lagos como nuevo delegado presidencial provincial de Biobío&nbsp;&nbsp;Emol",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-18T13:38:36+00:00"
+    },
+    {
       "titulo": "Presidente Kast anunció bono por hijo: Beneficio podría llegar hasta $100 mil en caso de cesantía del padre o madre - CNN Chile",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTUFFeUd2QWZNei0tZ3MxLVRqbUNLNFFvVWVIeXVkaWdNTVVjT2Vod1lzbHZMRGNJakhGNWxmc0ZhRmsycUF2ajdPcVpIU3B3VjZfclhCekFlT29lckd0UzI4WEIyVDNmMXNBR2lvR0FXbzhWQVp6c2I3VHgwNHk3LU1Hdk83OHV2Y0lPWFZraXA4cUk4WGRaOThLM2w5WlVIMGJmeTc1aWMwMlFCeVhXUDZWZlFZUXREMVhjeFY5V3pIRWQ3dk9Ea1ZTYTRveWxocWdWUjFXZHVJOW4t?oc=5",
       "fuente": "CNN Chile (vía Google News)",
@@ -5659,29 +5681,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-17T14:20:06+00:00"
-    },
-    {
-      "titulo": "“Este cambio amarra a CHV y calla a Schalper”: La furia en los chats de la directiva republicana que intentó contener el secretario general Vicente Bruna",
-      "link": "https://www.theclinic.cl/2026/12/17/este-cambio-amarra-a-chv-y-calla-a-schalper-la-furia-en-los-chats-de-la-directiva-republicana-que-intento-contener-el-secretario-general-vicente-bruna/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "El ingreso de Diego Schalper (RN) y Guillermo Ramírez (UDI) al gabinete desató fuertes recriminaciones entre dirigentes regionales republicanos, que cuestionaron el protagonismo de Chile Vamos y la escasa presencia de militantes de la tienda en el Ejecutivo. “Estamos autodestruyéndonos” y “las señales que se dan sin republicanos son muy malas”, fueron parte de los mensajes que obligaron al secreta",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-17T14:18:12+00:00"
-    },
-    {
-      "titulo": "Cambio de gabinete tras salida de Tomás Rau: Diego Schalper y Guillermo Ramírez dejarían el Congreso para integrarse al Gobierno - Meganoticias",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSTVpaXEyYTVMUVIwYVVrZnMtdnluanhYVXVJT3F0dWhONEtsWnlLTy0xZnRGVTJoalVqZ01aWi01eUdKa1lick1aSU5YRjlReVE3bUdYdDhzR29uYnh2OTZtcWh6VHEzVVJiU0ZRMWhhRWxqYkhZWUJUWkd6Q2pPakpGY3plUGxQUjFyVW90Z2FpbmoybWNaOGNrekttRzdQcm9ZS09udWJMbmp3azBjd3M1aUhfNzNjaHBQOTViT0wxNHlPaUt6RDBwLWlOQ1JsV0NlVnZjcVUxdUJySl9QS3dNcFRXWTBKS0dxYldNREhxTEHSAfgBQVVfeXFMTUxkS0JSMERuU1BmNTFTNDA2LWRHakd2MkpfbDFIRTc0dFdQVkFvX3ZIdUlYb1I4RTgwU05zdndvYVduMGhuUU9qU1cwVzdBWkVpTUhuRVJOV2R4R2V0MTVQQ3RqMlhwb2tKelFrX2RkMVg2bDhTMWNwclJfS0hHZWNjaERpNlB0X01hUkFucV9acVMwQ005bVJRaDJjNUYzYW1QbENNYkZGd0hCSWpYcGtRUlZoMTNmYUVTblJPYUFpZDdvMXA4SEdJcThBSnRUMWQyMHlvTTgwOURtOVVwMXliQWFrRnBoVThKcjJjbURTZHdscWhiRHE?oc=5",
-      "fuente": "Meganoticias (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Cambio de gabinete tras salida de Tomás Rau: Diego Schalper y Guillermo Ramírez dejarían el Congreso para integrarse al Gobierno&nbsp;&nbsp;Meganoticias",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-17T14:07:00+00:00"
     }
   ]
 }
