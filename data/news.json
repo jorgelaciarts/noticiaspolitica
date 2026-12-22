@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T01:01:28.698708+00:00",
+  "actualizado": "2026-12-22T01:16:18.746818+00:00",
   "total": 500,
   "items": [
     {
@@ -71,6 +71,18 @@
         "Diputados"
       ],
       "fecha": "2026-12-21T23:50:28+00:00"
+    },
+    {
+      "titulo": "Cámara Baja resucitó el IFE para cesantes y envió el proyecto a comisión mixta",
+      "link": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/camara-baja-resucito-el-ife-para-cesantes-y-envio-el-proyecto-a-comision/2026-12-21/203156.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "La Cámara de Diputadas y Diputados resucitó este lunes, en una votación estrecha, las propuestas orientadas a asignar un Ingreso Familiar de Emergencia (IFE) a personas desempleadas.\nLa resolución se produjo en el marco del tercer trámite legislativo del proyecto de reajuste del sector público.\nPreviamente, en el segundo trámite dentro de las normas misceláneas, el Senado había suprimido las dispo",
+      "categorias": [
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-21T23:31:56+00:00"
     },
     {
       "titulo": "IFE para cesantes pierde apoyo de oficialistas díscolos ante bono propuesto por el Gobierno",
@@ -5667,18 +5679,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-18T11:00:17+00:00"
-    },
-    {
-      "titulo": "Sigue AQUÍ y EN VIVO un nuevo cambio de gabinete en gobierno de José Antonio Kast - Teletrece",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObURvUU1VWEtKLUdfY2NVbzJzUEZMMlYwblR4bVhXaVd1b0lSd2VmckpMR3RaMlhfTlZVTVdTVXFKdk1zSHprN2NzaVhvbkFrdEd1el9LcE9rTG5Od2l5TjYwcEJqSkhUTUFaN184NldVd2FBUXNFUlJEaE4tcGVTRmZOcmFRRmlCUThYSmQ5VTZrUGc4QVZBVzZ1aGxyQjBuRUlmZG1VWnRuWm9ZVXRBRg?oc=5",
-      "fuente": "T13 (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Sigue AQUÍ y EN VIVO un nuevo cambio de gabinete en gobierno de José Antonio Kast&nbsp;&nbsp;Teletrece",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-18T10:58:39+00:00"
     }
   ]
 }
