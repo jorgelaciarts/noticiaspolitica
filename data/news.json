@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T05:01:32.734751+00:00",
+  "actualizado": "2026-12-22T05:16:43.237428+00:00",
   "total": 500,
   "items": [
     {
@@ -4839,6 +4839,17 @@
       "fecha": "2026-12-18T13:31:51+00:00"
     },
     {
+      "titulo": "Term browse - Villarrica - Servicio Electoral de Chile",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVJzeWxWTVlqYjlrXzViVTUzWk50dXM4YU10ZzdKSTNabEtVbDhHUEtYcUNJUm5RM3lRR2VDckx0czV3eWphUEs1X0swUGJjNE0xX0pPZl9lU2dnLXliemI2bEpFdW1LZDNHQ3NTRzd2WW11ZW5HZzFlemJWZ1RQbFhzYlM4REgxN3hOTmZ3dGx3Wk9OTXFRREpBaU5MMWFVWENHMWk5dw?oc=5",
+      "fuente": "Servicio Electoral (Servel, vía Google News)",
+      "region": "Nacional",
+      "resumen": "Term browse - Villarrica&nbsp;&nbsp;Servicio Electoral de Chile",
+      "categorias": [
+        "Servicio Electoral"
+      ],
+      "fecha": "2026-12-18T13:27:02+00:00"
+    },
+    {
       "titulo": "Menos tecnocracia, más política: El giro de Kast en el diseño de su gobierno a nueve meses de llegar a La Moneda - CNN Chile",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQenFMNi1JQWw5UDdyWmdoamNEWnQydkZJeUdzVmtrUEI1bE1NM0NzZXZia01GUXU4Nmpzek41ZXd6emRELUJTa05WSUpvWTR5bHVBYmJJUXpSWnBOd3ZUbFlLdzV2Z2F0ck5XRDhUeVFobEIxd2k3bVYxdVc1MlA2dEVpMXVZSXBESmxRN2lNT1o?oc=5",
       "fuente": "CNN Chile (vía Google News)",
@@ -5669,17 +5680,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-18T11:24:18+00:00"
-    },
-    {
-      "titulo": "Diego Schalper y Guillermo Ramírez, nuevos ministros de Trabajo y Energía",
-      "link": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/diego-schalper-y-guillermo-ramirez-nuevos-ministros-de-trabajo-y-energia/2026-12-18/081954.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "Más información en instantes...",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-18T11:19:54+00:00"
     }
   ]
 }
