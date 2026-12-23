@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-23T01:01:32.891914+00:00",
+  "actualizado": "2026-12-23T01:16:20.396047+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "No eran solo «arañitas»",
+      "link": "https://www.elciudadano.com/chile/no-eran-solo-aranitas/12/22/",
+      "fuente": "El Ciudadano",
+      "region": "Nacional",
+      "resumen": "El Ciudadano\nPor Rodrigo Mundaca Cabrera, vicepresidente de Agorechi y Gobernador Regional de Valparaíso Los ríos no conocen límites regionales. Lo que se descarga en la cordillera de Santiago baja por el Mapocho, se une al Maipo y sigue su camino hasta el mar. Por eso, lo ocurrido en la faena Los Bronces no es solo un [&#8230;]\nLa entrada No eran solo «arañitas» se publicó primero en El Ciudadano",
+      "categorias": [
+        "Gobernadores regionales"
+      ],
+      "fecha": "2026-12-23T01:12:36+00:00"
+    },
     {
       "titulo": "Alcaldes y feriantes presionan a Anglo American y Gobierno por apoyo económico y directrices de salud - BioBioChile",
       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQc3EwMzdFYndNUTc4bF9lRjFjQUJKZXFGYW9hOUFkcWFaLTRueDBiWGZpZE1WM05mc29xNFFCcDdScmFraHRVR1htZ0tjamE2cGNnWGpka2diMWlMVTI2NlZkLVllYnV5bHgxdS1Gc3NkYmQ1SjZjRkpMbXlQWVhoUzJ6WFlWbzdqMVF0cGVKNUdvcnRFNFY0TWhiODdwczI4U0F2WTFiRGhGU3dQRDdmZUkxTnU1SHQ5a0dhNXNDS3pJdTQ0NnJVYklHSXA1aHoxcHBQMzFLNHlkVTd6RVZYWkVxa1E0Mnd0UmMwQW9DNkhwQnNjV2pTZWVhXzRvLWVadmdyLTJYWDdSVWtPTW1yYUtB?oc=5",
@@ -515,6 +526,17 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-22T18:35:34+00:00"
+    },
+    {
+      "titulo": "Ataque incendiario afectó a trabajador forestal en Mulchén: Camión quedó destruido",
+      "link": "https://www.cooperativa.cl/noticias/pais/policial/atentados/ataque-incendiario-afecto-a-trabajador-forestal-en-mulchen-camion-quedo/2026-12-22/152946.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Un atentado incendiario afectó a un trabajador forestal que conducía un camión de faena esta madrugada en la comuna de Mulchén (Región del Biobío).\nLos hechos ocurrieron a las 02:00 de la mañana, a la altura del kilómetro 13 de la ruta Q-95, en el sector rural de El Pilguén. Allí, el conductor descendió del transporte para supervisar las amarras de su carga, cuando fue abordado por dos sujetos que",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-22T18:29:46+00:00"
     },
     {
       "titulo": "Agustín Romero (Rep) por IFE para cesantes: \"Es cruel generar expectativas en la población\" - Universidad de Chile",
@@ -5642,30 +5664,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-18T16:24:59+00:00"
-    },
-    {
-      "titulo": "Kast anunció bono de $100.000 para cesantes y agenda laboral y social por crisis",
-      "link": "https://www.lanacion.cl/kast-anuncio-bono-de-100-000-para-cesantes-y-agenda-laboral-y-social-por-crisis/",
-      "fuente": "La Nación",
-      "region": "Nacional",
-      "resumen": "El Presidente José Antonio Kast anunció este viernes una agenda laboral y social en medio de las crisis por las altas cifras de desempleo en el país.Durante la ceremonia de cambio de gabinete, Kast sostuvo. “Hoy, la primera prioridad de nuestro Gobierno es mejorar las condiciones para generar trabajo. Es tarea de todos los miembros [&#8230;]\nThe post Kast anunció bono de $100.000 para cesantes y a",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-18T16:22:34+00:00"
-    },
-    {
-      "titulo": "Kast anuncia $550 mil millones extra para el empleo y apura a ministro Diego Schalper con su agenda laboral - El Desconcierto",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkdxUzhuRm1sSExEci1oMHVkU3U5QmxWNldaRHdkMEVzR0NyOW9wVTNuQVNicjBka3F0YnVWTHp0elV1elhtOWlfaG5tby1rTjV5ZVAyOVMtTFBwMFRtcDFYSHU3MlIwZkRsV09nbHNwWGM2cEZET3NRZzN5ZGc5N0FLeWg5blpUWmo2a2xobzZrcmhXQy1TM29XeXlGWEduTy1Yb1FaLXFvZTMydkFKclBtYXdCbjRMcE8zZ1EyR3lTR3hnVy11OEhzQTQ3UTJsdlpvWEhKWUY?oc=5",
-      "fuente": "El Desconcierto (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Kast anuncia $550 mil millones extra para el empleo y apura a ministro Diego Schalper con su agenda laboral&nbsp;&nbsp;El Desconcierto",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-18T16:20:00+00:00"
     }
   ]
 }
