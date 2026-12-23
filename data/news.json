@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-23T21:16:16.433236+00:00",
+  "actualizado": "2026-12-23T21:31:35.888550+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "La información falsa que difundió la diputada Ramírez (PDG) sobre una presunta renuncia de la ministra Toledo",
+      "link": "https://www.theclinic.cl/2026/12/23/la-informacion-falsa-que-difundio-la-diputada-ramirez-pdg-sobre-una-presunta-renuncia-de-la-ministra-toledo/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "Fue la misma parlamentaria quien reconoció que la información era errónea, señaló además que fue transmitida por su asesora desde Instagram sin antes verificarlo.\nThe post La información falsa que difundió la diputada Ramírez (PDG) sobre una presunta renuncia de la ministra Toledo appeared first on The Clinic.",
+      "categorias": [
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-23T21:25:57+00:00"
+    },
     {
       "titulo": "Presidente Kast y CGE inauguran proyecto de electrificación rural que entrega por primera vez energía continua a la comuna de General Lagos - El Rancagüino",
       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbFo1bUdFMzBJWGRqWGlpLTBBcEZfOVk3WEEyR3AxdmU4eWVvcWRsbnNYRVcyQWZKRXpNOElYQzlPelg1MXkwV1k3eEk1cFFIakJPYTJYcXRXMGdibEQxTmgxNnhWXzVyYjMtbGxXbGg2TTlqYnYyQmdJV09IWEJmb1FrQkNoa19uYU1rSVU5TFdxdm0xc1gyYmRfSFpQbFJVYWJBR00wQm5FdTVKdEpCeTJPMFFzQkpsY0lJaU1oTDBJOFpVUHVfa1hLTUc0LVA3eEFCNVZ2djlOeFFqZDNyOTlhTDFXQUhHUWQwSUNsVVdCaXJpN2JIRnBlVGZ5LXZPSW9NZVFDcE1fY3M?oc=5",
@@ -343,6 +355,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-23T16:27:52+00:00"
+    },
+    {
+      "titulo": "Una republicana incluida: Los ocho diputados oficialistas que no respaldaron a la ministra Toledo en la arremetida opositora - Emol",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeUJYQXg4d1lyRDRZeGVHanJzY2R6ZnI5VjRRYnpoMEtSTnNka2pkdDlpbkFyMXZIMHFWb3lfbFg3Y1V2SzQzemNCNk5KU3JwbFFzTDVwcTVtNnZzWm8xMklyN0RuOVdhdWZ6eDVkSERGaGxwczRBcGtfeENpc1NPc01mYkFzcExYTFJ4UThsM3d0bXI5YmFnaTgyVjNWUVlvdGVYbGxCTXh0Ny1fdDJr?oc=5",
+      "fuente": "Emol - Nacional (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Una republicana incluida: Los ocho diputados oficialistas que no respaldaron a la ministra Toledo en la arremetida opositora&nbsp;&nbsp;Emol",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-23T16:25:47+00:00"
     },
     {
       "titulo": "\"Valoro que haya sido desmentido\": Toledo aborda solicitud de renuncia y destaca respaldo de la UDI - 24horas",
@@ -5627,28 +5650,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-19T12:38:03+00:00"
-    },
-    {
-      "titulo": "Tras nuevo derrame: Gobierno convoca Cogrid regional y alcaldes piden paralizar Los Bronces - Emol",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTFJJcTBzdjdrQmhUQll3SEdVQjRKT0lGUUZkamlLQmstMTVneVl6ajZNc29WLURnU3lwSUVKV09XTHZzN2xKaGp0cHIwV3k0VmhoeVUyT05mVVdCSFotWUlldE9ReG9ULWlrV2Nnb2xUeThYZG03bjVMV3BWUkdfSXlsSnh1anBrcWx4cm9WSW43NWw3bnc?oc=5",
-      "fuente": "Emol - Nacional (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Tras nuevo derrame: Gobierno convoca Cogrid regional y alcaldes piden paralizar Los Bronces&nbsp;&nbsp;Emol",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-19T12:38:00+00:00"
-    },
-    {
-      "titulo": "Retoman obras de hogar de ancianos en San Ignacio paralizadas por falta de recursos",
-      "link": "https://ladiscusion.cl/retoman-obras-de-hogar-de-ancianos-en-san-ignacio-paralizadas-por-falta-de-recursos/",
-      "fuente": "La Discusión (Chillán)",
-      "region": "Ñuble",
-      "resumen": "Tras estar paralizadas las obras del nuevo Establecimiento de Larga Estadía para Adultos Mayores (ELEAM), una nueva inyección de recursos permitirá  la reactivación de los trabajos. El proyecto, que lleva cerca de tres décadas funcionando en dependencias de una antigua escuela, ahora contará con una infraestructura diseñada exclusivamente para la tercera edad. El Gobernador Regional, [&#8230;]",
-      "categorias": [
-        "Gobernadores regionales"
-      ],
-      "fecha": "2026-12-19T12:36:26+00:00"
     }
   ]
 }
