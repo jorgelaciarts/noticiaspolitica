@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T12:16:30.097537+00:00",
+  "actualizado": "2026-12-23T12:31:35.095795+00:00",
   "total": 500,
   "items": [
     {
@@ -12,6 +12,18 @@
         "Presidente"
       ],
       "fecha": "2026-12-23T11:59:41+00:00"
+    },
+    {
+      "titulo": "José Antonio Kast: \"Algunos preguntan ¿dónde está el Presidente? Ocupado con los problemas\" - Universidad de Chile",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWDlDRmpyZS1OY2ROUDktRDAxTFpzbHNuTlA5Y3gxYzFSY3RIX0Q4RzNCZTl1MWJiUnlnYTRWMl93UTBjQ0dQaENjdERxeWtHdHYwY1R4VUR1QmZ2enlTeEVVZmpPdW10cHhvOEhrTGd5YWVKczVLNWE2d1dmb095Zno5c1RUVmUwVmE1VUppUzNOcFFlMWtod0FSN1c3cG1wOTduYTFkMlMyOUktYXBrdFJWdVRfX0N0ZjZKdGRpTQ?oc=5",
+      "fuente": "Radio Universidad de Chile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "José Antonio Kast: \"Algunos preguntan ¿dónde está el Presidente? Ocupado con los problemas\"&nbsp;&nbsp;Universidad de Chile",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-23T11:50:15+00:00"
     },
     {
       "titulo": "“Por unos pocos likes estamos dando un ejemplo  que puede llevarnos a destruir este país”",
@@ -5640,17 +5652,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-18T18:16:56+00:00"
-    },
-    {
-      "titulo": "Contaminación del río Mapocho: Gobernador Claudio Orrego le exige al Gobierno revisar la Resolución de Calificación Ambiental - Universidad de Chile",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORUpKOVQyemh0X3h2ZkhGV0owWHBydVNpb3BVelI4UExTYmg1SElUd1ZyQV84eW9rRldqbktVMUhXYTNHY3A2emEzRGdKQzFGRVRHUk5yakF5NVZsSVd1MXBSc1NRVmlra3pkdE50NW9kajZqU0dfcjBFWkpwUnZLZ1hhdkJTcTRmbVhwcUI2RUJkTmw4RGUyUWhBeVN3TE1td1lfc3hZa2YwSm5kM295Z0RRZXhaNS1lOFZKMlVQdld1UGIxRVNqTGktX3phQm55YnBnWGdnMndsaTZ5UllCZ1k3d2hZSjVVZThYOXByejUyUQ?oc=5",
-      "fuente": "Radio Universidad de Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Contaminación del río Mapocho: Gobernador Claudio Orrego le exige al Gobierno revisar la Resolución de Calificación Ambiental&nbsp;&nbsp;Universidad de Chile",
-      "categorias": [
-        "Gobernadores regionales"
-      ],
-      "fecha": "2026-12-18T18:14:42+00:00"
     }
   ]
 }
