@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-23T21:01:29.453849+00:00",
+  "actualizado": "2026-12-23T21:16:16.433236+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Presidente Kast y CGE inauguran proyecto de electrificación rural que entrega por primera vez energía continua a la comuna de General Lagos - El Rancagüino",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbFo1bUdFMzBJWGRqWGlpLTBBcEZfOVk3WEEyR3AxdmU4eWVvcWRsbnNYRVcyQWZKRXpNOElYQzlPelg1MXkwV1k3eEk1cFFIakJPYTJYcXRXMGdibEQxTmgxNnhWXzVyYjMtbGxXbGg2TTlqYnYyQmdJV09IWEJmb1FrQkNoa19uYU1rSVU5TFdxdm0xc1gyYmRfSFpQbFJVYWJBR00wQm5FdTVKdEpCeTJPMFFzQkpsY0lJaU1oTDBJOFpVUHVfa1hLTUc0LVA3eEFCNVZ2djlOeFFqZDNyOTlhTDFXQUhHUWQwSUNsVVdCaXJpN2JIRnBlVGZ5LXZPSW9NZVFDcE1fY3M?oc=5",
+      "fuente": "El Rancagüino (vía Google News)",
+      "region": "O'Higgins",
+      "resumen": "Presidente Kast y CGE inauguran proyecto de electrificación rural que entrega por primera vez energía continua a la comuna de General Lagos&nbsp;&nbsp;El Rancagüino",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-23T21:05:00+00:00"
+    },
     {
       "titulo": "Independencia recupera inmueble usado por banda delictual que raptaba personas mediante citas de Grindr: buscan convertirlo en centro comunitario",
       "link": "https://www.theclinic.cl/2026/12/23/independencia-recupera-inmueble-usado-por-banda-delictual-que-raptaba-personas-mediante-citas-de-grindr-buscan-convertirlo-en-centro-comunitario/",
@@ -12,6 +23,18 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-23T21:00:10+00:00"
+    },
+    {
+      "titulo": "Papelón en comisión por Los Bronces: diputada del PDG anuncia “renuncia” de ministra del Medio Ambiente por un posteo falso en Instagram - ADN Radio",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNnV3Q3ZLLVhqYWx2VWk0RnQtcEF6N09jSGx4VTJnYWlnOFJwa2ZmcllpX3NWUW04Tm0xN0MwV0NZSTdvYmVzQnVWWTF0MlRjemFOZHNlMFJQY3Y4YzdqOFdkWTRRTVFJY3c2R3NKV09SVENjNllHMVlEaGhISmJ5cEZMY1ZESDQ1YUpLZGxSSlhFOTcxOUlEQndma0owd1JhRDdYRVZLRTNNUmUxZGIycTV4emx1cWJ6cjNQYkhzNV8xaUF0cEhNWXdLUUcxV2JBSVFuMkV6ZFBJYVNYY1FOVFJRb0ZpZU8ycHA5RjY3UERCN3ZxeUNkZWtVMVJpUdIBkgJBVV95cUxQZ3FiWmZQTWowclg3bUtON3VISjJyM0l4cmMzMHR4NXE3dGJZVWNERmNzbE9DVXlRX1E3dDgyTkxIQ0hsVDBTWE9hOWxxRnY5VUhKNVV2U1dDb1pscDlBdnRzTEdCcl9hVGk0bVR5aVE3SWh1VHFVbW9IX2MzU3hsQ0JoaWt2VVNIMkdmN1QtNXN5bGRsTW9uMzUxSGd6VzdFSUVwNFBuN2tTdVlvLWY1WjdyMnNvSFNXZ3BxaktVd1hHTWNKdWxzLVg3SXRNMUViUmJVdjBNM05oMHk5aWJyNFZhMDAzNUFFMWRZQ3FVVmk2Mk44dkF2bHZnWkowTmVUOTBCNVJxUTlmS3JGalpodXZ3?oc=5",
+      "fuente": "ADN Radio (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Papelón en comisión por Los Bronces: diputada del PDG anuncia “renuncia” de ministra del Medio Ambiente por un posteo falso en Instagram&nbsp;&nbsp;ADN Radio",
+      "categorias": [
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-23T20:40:46+00:00"
     },
     {
       "titulo": "Diputada Tello exige al Gobierno aclarar vínculos de autoridades con Anglo American tras renuncia de presidente de Enap",
@@ -57,6 +80,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-23T20:18:49+00:00"
+    },
+    {
+      "titulo": "UDI reafirma respaldo a ministra Toledo y acusa “instrumentalización política” de la crisis del Mapocho - Radio Agricultura",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZjM3blphbEttVzUyOG5wTjdrMWZUX3RDMGJraTh3bDNsa0UwMWl4YU1HREctZHpKcnJQUGNlMGtKNVE5X09KRVVabWszZ2FRcU4yYVpRNm5lNnpyVDNSamdOeThuOWVKZWZNUmI3dVJ0MDI2VnppWThtbGlwdDdSR2Q3cy1ER1ZjSzR6NFgxX1ZqLThqLXhkSWdHZndaS3BtU2ZYZ0xVb09LcFBVVmR2Wk9pSGhlMzVvRzY1ZE94WFQyT0NIRDZnR09IWGRLY3JINGxmWG9IY2VxOXdBMzdJeDBhMldWVWdJRDVsWmNKOEtteUU?oc=5",
+      "fuente": "Radio Agricultura (vía Google News)",
+      "region": "Nacional",
+      "resumen": "UDI reafirma respaldo a ministra Toledo y acusa “instrumentalización política” de la crisis del Mapocho&nbsp;&nbsp;Radio Agricultura",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-23T20:09:18+00:00"
     },
     {
       "titulo": "UDI reafirma respaldo a ministra Toledo y acusa “instrumentalización política” de la crisis del Mapocho - Radio Agricultura",
@@ -5615,42 +5649,6 @@
         "Gobernadores regionales"
       ],
       "fecha": "2026-12-19T12:36:26+00:00"
-    },
-    {
-      "titulo": "Data centers, pymes y empleo: los desafíos que  asumirán Rincón en Economía y Ramírez en Energía",
-      "link": "https://laprensaaustral.cl/2026/12/19/data-centers-pymes-y-empleo-los-desafios-que-asumiran-rincon-en-economia-y-ramirez-en-energia/",
-      "fuente": "La Prensa Austral (Punta Arenas)",
-      "region": "Magallanes",
-      "resumen": "El Mandatario puso énfasis en la reactivación de las pequeñas empresas y la generación de puestos de trabajo al presentar los cambios en su gabinete de ministros. El Presidente José Antonio Kast concretó este viernes un nuevo ajuste en su gabinete. Entre sus cambios, hubo ajustes en los ministerios de Economía y Energía. Durante el...",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-19T11:47:14+00:00"
-    },
-    {
-      "titulo": "Kast realiza nuevo cambio de gabinete e incorpora a Schalper y Ramírez",
-      "link": "https://ladiscusion.cl/kast-realiza-nuevo-cambio-de-gabinete-e-incorpora-a-schalper-y-ramirez/",
-      "fuente": "La Discusión (Chillán)",
-      "region": "Ñuble",
-      "resumen": "El Presidente José Antonio Kast concretó este viernes un nuevo cambio de gabinete, el cuarto desde el inicio de su administración, incorporando a dos figuras de Chile Vamos al equipo ministerial y reordenando las principales carteras económicas, en una decisión que busca fortalecer la conducción política del Ejecutivo en medio de las dificultades económicas y [&#8230;]",
-      "categorias": [
-        "Presidente",
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-19T11:12:04+00:00"
-    },
-    {
-      "titulo": "Columna de Danilo Herrera: Chile “En Contra” de Kast",
-      "link": "https://www.theclinic.cl/2026/12/19/columna-de-danilo-herrera-chile-en-contra-de-kast/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "Danilo Herrera, columnista de The Clinic escribe sobre los últimos cambios del Gobierno de Kast, tras la salida de Tomás Rau del Ministerio del Trabajo, a tres años del triunfo del \"En Contra\".\nThe post Columna de Danilo Herrera: Chile “En Contra” de Kast appeared first on The Clinic.",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-19T11:09:00+00:00"
     }
   ]
 }
