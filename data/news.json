@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-24T11:31:34.800340+00:00",
+  "actualizado": "2026-12-24T11:46:28.403501+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "PPD renovó su directiva regional y planteó coordinación opositora",
+      "link": "https://ladiscusion.cl/ppd-renovo-su-directiva-regional-y-planteo-coordinacion-opositora/",
+      "fuente": "La Discusión (Chillán)",
+      "region": "Ñuble",
+      "resumen": "Con la asunción de Sebastián González como presidente regional, el Partido por la Democracia (PPD) de Ñuble inició una nueva etapa dirigencial, en una ceremonia que coincidió con los 39 años de la colectividad. La actividad reunió a autoridades locales, representantes de partidos de oposición, dirigentes y militantes. En su intervención, González planteó como prioridades [&#8230;]",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-24T11:37:22+00:00"
+    },
+    {
+      "titulo": "Santiago se querelló contra Anglo American por contaminar el río Mapocho",
+      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/santiago-se-querello-contra-anglo-american-por-contaminar-el-rio-mapocho/2026-12-24/081549.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Con una acción penal dirigida contra la cúpula de Anglo American y una solicitud formal de resguardo patrimonial ante el Consejo de Defensa del Estado (CDE), la Municipalidad de Santiago escaló su respuesta frente a la contaminación del río Mapocho.\nLa batería de medidas busca asegurar eventuales reparaciones económicas y esclarecer responsabilidades por el daño provocado en el cauce.\nResguardo fi",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-24T11:15:49+00:00"
+    },
     {
       "titulo": "Consejo Regional recorta recursos a la Cormag y  condiciona financiamiento a regularizar su directorio",
       "link": "https://laprensaaustral.cl/2026/12/24/consejo-regional-recorta-recursos-a-la-cormag-y-condiciona-financiamiento-a-regularizar-su-directorio/",
@@ -5611,28 +5633,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-19T20:48:31+00:00"
-    },
-    {
-      "titulo": "Alcaldes de Puerto Montt y Puerto Varas exigen plan nacional de prevención de tornados con radares meteorológicos - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQT1JWU0NrZWZCa3BmUHJ6bjRNSWhJU1BFT2pib2l4THFMTHZxZ0VwS2pqdmpsUmpma3NTZmt3bTcyalNyUTF4WUFSWUpQeS15a2lSeFVwYUpkbHVHeldCVmppV2pvLVJ3dUNCa2ZDUVAweUYwQU9HbVdSM2RzUGdsY3NlM0dvMGh1TkRwZlNKekx5NlZpVEJGT2kzNWdmWndtcFFnQXFkbjhGamJtS05fb1RiQzllU2RZX20ySUhBaXJ5Ul8xb0JIeXFMb3pBcFJtRFoySTkxVndLUXdxSkRzcU9Qblh1dmhpWHNQbVdn?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Alcaldes de Puerto Montt y Puerto Varas exigen plan nacional de prevención de tornados con radares meteorológicos&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-19T20:48:31+00:00"
-    },
-    {
-      "titulo": "Kast anuncia hasta $550 mil millones adicionales para impulsar el empleo en Chile - www.elobservatodo.cl",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTXhCcm5vdEYxUWsyRFRUYjFRSGtyeGQtUVpzdzhCMVlvSnJfMnpIamh0TXdwbk9PazJnZm5BejlIN2xielFmaGRJVVRGR25pckVGV1lUNFZpbVJMb29aS0xOOEMtMW40UHdMUGNtWDNlajNVMVJKOVpJVGY1VXdyMVJPc3d5Z3NieDdYZUROMlQ5Qm1mWnl1LXFldFVzQXJqUTkwTk1qX29rdFZkbFJ5OUpUYTAyczdXOEtDMFNVNWQ1emcy?oc=5",
-      "fuente": "El Observatodo (La Serena, vía Google News)",
-      "region": "Coquimbo",
-      "resumen": "Kast anuncia hasta $550 mil millones adicionales para impulsar el empleo en Chile&nbsp;&nbsp;www.elobservatodo.cl",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-19T20:43:11+00:00"
     }
   ]
 }
