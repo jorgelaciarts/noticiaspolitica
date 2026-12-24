@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T14:31:27.973733+00:00",
+  "actualizado": "2026-12-24T14:46:11.913130+00:00",
   "total": 500,
   "items": [
     {
@@ -12,6 +12,18 @@
         "Presidente"
       ],
       "fecha": "2026-12-24T14:15:02+00:00"
+    },
+    {
+      "titulo": "Protestas por Los Bronces: ¿Vive Chile un \"estallido social sin violencia\"?",
+      "link": "https://www.cooperativa.cl/noticias/pais/manifestaciones/protestas-por-los-bronces-vive-chile-un-estallido-social-sin/2026-12-24/105056.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "La crisis ambiental provocada por los vertimientos en la faena Los Bronces de Anglo American derivó en una creciente ola de descontento ciudadano, marcada por protestas frente a las oficinas de la minera en Las Condes, cacerolazos nocturnos en diversas comunas, barricadas aisladas y una manifestación de ciclistas afuera del domicilio del ministro de Hacienda, Jorge Quiroz.\nFrente al temor sanitari",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-24T13:50:56+00:00"
     },
     {
       "titulo": "Presidente de la UDI admite que primeras vocerías sobre crisis ambiental fueron \"un poco tardías\" y \"desordenadas\" - Teletrece",
@@ -5615,17 +5627,6 @@
       "resumen": "Guillermo Ramírez, ministro de Energía: “Aquí no veo ganadores ni perdedores, sino un cambio que incorpora la experiencia política”&nbsp;&nbsp;La Tercera",
       "categorias": [
         "Diputados"
-      ],
-      "fecha": "2026-12-20T09:00:00+00:00"
-    },
-    {
-      "titulo": "La crisis de desempleo desarma el plan de Kast y golpea a Quiroz - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWmxaQU9sUzRMdGFlUl9WQVRoLV9LSzVfdndGMGN5cnFzVUU1VklxVUMtenRGQ2hycmxYY1pKOG4zN2JKNjdXYV9qTDVBVDVXUmlycWJkb1QxNVpGSHBuRE5tWVQ0aGdtWHVyenFzYXJWNVdXamRBbTRUR1RKZldiM3B5SXo0Sjk5enFJNDBBMmduSG1iNk5PMGg1WVNhalI4dGVjRXBFZFlHMThTa2Yxbl9IRdIB1AFBVV95cUxPVEVfM1M1YjZQaFRSQ0p5YjQ5SGxDNW81NEJtQmhqLUVRWUhiMFRIWElmS21hdG1XbDJSN3dCQnhOZEFVWk9iQ01MWWpMdWVuTGUtQWdnNm8yRG9sZ2NRcHplcmUteldFdlRzX0k2Uy04UVdKM2d0UkZvV3d5VU55NmlvOHlZU2J5RGhGbmNIcGNfWFdJWUFJWWpjTjY5WnhIaTlodmpndjZYTFBiUjl5cE9wcjM1ZFFKYTd1SkJIN3NYYnlsZVhscDJvbEtNbEJDT0VjYg?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "La crisis de desempleo desarma el plan de Kast y golpea a Quiroz&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Presidente"
       ],
       "fecha": "2026-12-20T09:00:00+00:00"
     }
