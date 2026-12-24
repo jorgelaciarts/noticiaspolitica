@@ -1,7 +1,30 @@
 {
-  "actualizado": "2026-12-24T12:46:19.653103+00:00",
+  "actualizado": "2026-12-24T13:01:22.986168+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Municipalidad de Santiago se querelló contra Anglo American por daño al río Mapocho",
+      "link": "https://www.lanacion.cl/municipalidad-de-santiago-se-querello-contra-anglo-american-por-dano-al-rio-mapocho/",
+      "fuente": "La Nación",
+      "region": "Nacional",
+      "resumen": "La Municipalidad de Santiago presentó una querella contra Anglo American y sus directivos. Además de solicitar al Consejo de Defensa del Estado (CDE) evaluar medidas precautorias para garantizar eventuales indemnizaciones por los daños ocasionados por la contaminación del río Mapocho. Entre las medidas planteadas en la carta, firmada por el alcalde Mario Desbordes, se encuentran [&#8230;]\nThe post",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-24T12:51:13+00:00"
+    },
+    {
+      "titulo": "La fe sin obras es muerta",
+      "link": "https://www.elciudadano.com/chile/la-fe-sin-obras-es-muerta/12/24/",
+      "fuente": "El Ciudadano",
+      "region": "Nacional",
+      "resumen": "El Ciudadano\nPor Paula Acuña Ojeda Hay frases que uno escucha y que se quedan dando vueltas en la cabeza. No necesariamente porque sean difíciles de entender, sino porque nos llevan a preguntarnos qué hay detrás de ellas. Cuando el presidente José Antonio Kast dice que «los que no tengan trabajo, que se pongan a rezar», creo [&#8230;]\nLa entrada La fe sin obras es muerta se publicó primero en El C",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-24T12:47:28+00:00"
+    },
     {
       "titulo": "Alcaldesa de Vitacura emplaza a Anglo American por crisis en Los Bronces: “Que no seamos el plan B los habitantes de Santiago”",
       "link": "https://www.theclinic.cl/2026/12/24/alcaldesa-de-vitacura-emplaza-a-anglo-american-por-crisis-en-los-bronces-que-no-seamos-el-plan-b-los-habitantes-de-santiago/",
@@ -5606,29 +5629,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-20T00:36:37+00:00"
-    },
-    {
-      "titulo": "Malos olores traerán a la Comisión de Medio Ambiente de la Cámara a Ñuble",
-      "link": "https://ladiscusion.cl/malos-olores-traeran-a-la-comision-de-medio-ambiente-de-la-camara-a-nuble/",
-      "fuente": "La Discusión (Chillán)",
-      "region": "Ñuble",
-      "resumen": "Los episodios de malos olores que afectan periódicamente a Chillán, Chillán Viejo y Bulnes llegarán ahora a la agenda territorial de la Cámara de Diputadas y Diputados. La Comisión de Medio Ambiente y Recursos Naturales acordó sesionar en Ñuble, luego de una solicitud conjunta de los diputados Francisco Crisóstomo (PS) y Cristóbal Martínez (UDI), quienes [&#8230;]",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-20T00:33:56+00:00"
-    },
-    {
-      "titulo": "Gerardo Varela: “La dupla Kast-Alvarado debería mejorar. Uno de los dos tiene que poner orden” - Diario Financiero",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdldZMHNsbElINC1QemNrSDhiTkZVc2ZXMk9LQTk3TzE0R2VlVlVJSngzX3VBTDY0V1gtZkRaUlBKUG9pMmZGR2hGREZCM1lRWGlWbExuSnA2WENZMzQ4MHJwcC1hRktTVDl0WVV6Vnk3Z3VHZHJlVURsVVoyR1ZyclpBTHk0bEdNR3J5blotWEo1OG1aVU5FUjcwdVFHRFFNRGM0YQ?oc=5",
-      "fuente": "Diario Financiero (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Gerardo Varela: “La dupla Kast-Alvarado debería mejorar. Uno de los dos tiene que poner orden”&nbsp;&nbsp;Diario Financiero",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-20T00:00:00+00:00"
     }
   ]
 }
