@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T17:31:27.277063+00:00",
+  "actualizado": "2026-12-24T17:46:25.565230+00:00",
   "total": 500,
   "items": [
     {
@@ -12,6 +12,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-24T17:18:41+00:00"
+    },
+    {
+      "titulo": "Crisis ambiental: Minsal pidió no comercializar lechugas regadas por el Mapocho",
+      "link": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/crisis-ambiental-minsal-pidio-no-comercializar-lechugas-regadas-por-el/2026-12-24/141719.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El Gobierno anunció este jueves que autorizará la reapertura de la bocatoma de riego de Mallarauco, la primera de las 19 que permanecen cerradas desde el sábado pasado por la emergencia de contaminación en la cuenca del río Mapocho y informó que una muestra de lechuga presentó niveles anormales de cobre, por lo que pidió no comercializar el producto regado por ese cauce.\nSegún informó el Ministeri",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-24T17:17:19+00:00"
     },
     {
       "titulo": "Municipalidad De Santiago y WOM firman convenio que contempla seis meses de internet gratis para pymes",
@@ -5611,17 +5622,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-20T13:23:08+00:00"
-    },
-    {
-      "titulo": "Tras emplazamiento de alcalde Alessandri: ministro Daniel Mas llega a fiscalizar minera Los Bronces - ADN Radio",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYmw3ZDk3SEV1SWthSEN0Mm5SOHd5d29QdTBuM1RlWjRlLUlwMnRPNjVwS3dFeTdQWXVsR2dIWmppYlRQWFpjLWxyVFFZb0dUS19NVTdRWjdWcDNUdXJ4bW9OemtZLVdJOFVrQXFSZVZKdHZTSjBHdkdUXzVnRzYwZlN5QWxRTVZpaUJRbG5UOVBpcm1FOXpTMUZEQ0xHN2VjVnV3amxVejFKUEdyVWNpdzJKZG83MVhWUDBsM1MxSmJTTVJmc1pWTFJKZDBncmPSAeMBQVVfeXFMTW00bllRLUdCR3J5RVBfeFZDX25IektaanFhLWF3WVAxZEFQdzlHd1FfYmhfM29MOGVUaWVDZ1RTSGpwa25zYjAzalpVODRVR2ppRTJLVk9tWWNJb29pMkxqQ0FiMXB0OTQ4UzdmVVJVbG1KZnE3M3pUam5QMm9adTFDUElfX2xNTnhIWFNwU21Ecl9nc29vd3E1bkpXYXNOQ3I4dzRQVmk3VFZUZTBYVjN1cUdFVlFOaEhjRlVTTC0weEJLZkdfZlJOcTJ1YjBIUHM2Nnh4V2dBd2xQejZkeFp1Wlk?oc=5",
-      "fuente": "ADN Radio (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Tras emplazamiento de alcalde Alessandri: ministro Daniel Mas llega a fiscalizar minera Los Bronces&nbsp;&nbsp;ADN Radio",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-20T13:22:35+00:00"
     }
   ]
 }
