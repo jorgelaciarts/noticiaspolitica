@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T19:01:28.402285+00:00",
+  "actualizado": "2026-12-24T19:16:10.701846+00:00",
   "total": 500,
   "items": [
     {
@@ -35,6 +35,20 @@
         "Presidente"
       ],
       "fecha": "2026-12-24T18:33:25+00:00"
+    },
+    {
+      "titulo": "Cancillería envió nota de protesta a Argentina tras ingreso de gendarmes a Campos de Hielo Sur",
+      "link": "https://www.cooperativa.cl/noticias/pais/relaciones-exteriores/argentina/cancilleria-envio-nota-de-protesta-a-argentina-tras-ingreso-de-gendarmes/2026-12-24/153258.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Cancillería confirmó que envió una nota de protesta a Argentina tras el paso no autorizado de gendarmes extranjeros en los Campos de Hielo Sur, lo que fue valorado por parlamentarios oficialistas representantes de regiones australes. \nLos hechos fueron protagonizados por efectivos de la Gendarmería Nacional de Argentina en el sector de Circo de los Altares, cuya delimitación fronteriza definitiva ",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Senadores",
+        "Diputados"
+      ],
+      "fecha": "2026-12-24T18:32:58+00:00"
     },
     {
       "titulo": "Advierten \"daño crónico\" en el estero de Tomé tras teñirse de rojo por quinta vez en tres meses",
@@ -5616,17 +5630,6 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-20T15:02:44+00:00"
-    },
-    {
-      "titulo": "Guillermo Ramírez asume en Energía y descarta pugnas en el gabinete: \"No hay lucha hegemónica\" - 24horas",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMVNMUm5RNlRyTmgwUUNmSGJnSDZqckxRLTBiOS1UbnpwZ0ZHS0VjS1YyUUlDaTgwNjQ2dVYySFRPYkh6RVNaTG9CTGJCd09hMmlzc2tHaUVCRFI2cy01bUZwYklCUS1ZbWlPVXBCVnJhXzdBbnNVcWxRbjl5WENsN0pWOFRIT2J6N0FFbWZR0gGTAUFVX3lxTE52RGp2ejFTUE1JNzRJS1NRd1RobkhKa0cyVE1XWTdRQ2VxMjlsQTVlY2JrSnRHUXBoWEFCTTQtRDFDeEtCWURDLWpzdk5kZUZhNzJPWE1zX2lWaUFVRDlzQ09nTTdsaFRaalZ6VW1JSEFGSHBEMDlkZ3Raeml6a1Nva3FHSlFaeDdiU1VzdTkxaWQ1RQ?oc=5",
-      "fuente": "24Horas (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Guillermo Ramírez asume en Energía y descarta pugnas en el gabinete: \"No hay lucha hegemónica\"&nbsp;&nbsp;24horas",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-20T14:52:00+00:00"
     }
   ]
 }
