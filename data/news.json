@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-25T14:01:39.562997+00:00",
+  "actualizado": "2026-12-25T14:16:10.463081+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Presentan alcances de licitación de nueva Planta de Revisión Técnica",
+      "link": "https://ladiscusion.cl/presentan-alcances-de-licitacion-de-nueva-planta-de-revision-tecnica/",
+      "fuente": "La Discusión (Chillán)",
+      "region": "Ñuble",
+      "resumen": "En el marco del trabajo de coordinación con los municipios involucrados en el proceso de licitación de nuevas Plantas de Revisión Técnica (PRT), la Seremi de Transportes y Telecomunicaciones de Ñuble realizó una nueva presentación, esta vez ante el Concejo Municipal de Bulnes, instancia en la que se dieron a conocer los principales antecedentes del [&#8230;]",
+      "categorias": [
+        "Concejales"
+      ],
+      "fecha": "2026-12-25T14:00:47+00:00"
+    },
     {
       "titulo": "Alerta amarilla en Tocopilla: Activación de quebrada provocó la evacuación de 250 personas",
       "link": "https://www.cooperativa.cl/noticias/pais/region-de-antofagasta/alerta-amarilla-en-tocopilla-activacion-de-quebrada-provoco-la/2026-12-25/103823.html",
@@ -5608,17 +5619,6 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-21T02:09:06+00:00"
-    },
-    {
-      "titulo": "Servel inauguró nueva Oficina Regional en Ñuble - Servicio Electoral de Chile",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNblRwanBqa0g0N3lIdTE4dENJa3FJM0VQNjR6OThPanB5U2dROWNkLXc3RUtxNFpqSk4yZnlxcXVDX0xSU2dKanBjdmdUT1V3TzQ1UTQ2S2lCVlVZSnlCLTh6ZldXSXF4R3U2eU10dkVTNkJFZC1LNHVqYl92VTQ5dHVPZ0FFeEpiVElWQXlWMA?oc=5",
-      "fuente": "Servicio Electoral (Servel, vía Google News)",
-      "region": "Nacional",
-      "resumen": "Servel inauguró nueva Oficina Regional en Ñuble&nbsp;&nbsp;Servicio Electoral de Chile",
-      "categorias": [
-        "Servicio Electoral"
-      ],
-      "fecha": "2026-12-21T01:52:26+00:00"
     }
   ]
 }
