@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T21:31:17.152527+00:00",
+  "actualizado": "2026-12-25T21:46:31.870522+00:00",
   "total": 500,
   "items": [
     {
@@ -302,6 +302,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "titulo": "Noticias de Diputados - Diario Tiempo21",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sWi1QQ1pTdG9JRHlycU1vblRUTTlJNjhGZVJBSDZHZWJsMV83ZUpMcTkzRVNJcGhnbFc4dnF3cUVzY2VnVTE3UVoxNld1UDFkelY0?oc=5",
+      "fuente": "Tiempo21 (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Noticias de Diputados&nbsp;&nbsp;Diario Tiempo21",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-25T06:51:54+00:00"
     },
     {
       "titulo": "Encuesta responsabiliza en un 70% a gobierno de Kast por contaminación del Río Mapocho. Mandatario se desplomó en encuesta Criteria: bajó al 15%",
@@ -5607,18 +5618,6 @@
         "Gobernadores regionales"
       ],
       "fecha": "2026-12-21T11:05:01+00:00"
-    },
-    {
-      "titulo": "Criteria: 60% cree que gobierno improvisa en generación de empleo",
-      "link": "https://laprensaaustral.cl/2026/12/21/criteria-60-cree-que-gobierno-improvisa-en-generacion-de-empleo/",
-      "fuente": "La Prensa Austral (Punta Arenas)",
-      "region": "Magallanes",
-      "resumen": "La última encuesta Agenda Criteria, dada a conocer este domingo, reveló que la aprobación del Presidente José Antonio Kast se mantiene en un 19%, mientras que la falta de empleo se posicionó como el principal problema que afecta al país. De acuerdo con el sondeo, la desaprobación del Mandatario tampoco registró variaciones respecto de la...",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-21T11:00:48+00:00"
     }
   ]
 }
