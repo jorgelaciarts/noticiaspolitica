@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-25T16:46:27.952340+00:00",
+  "actualizado": "2026-12-25T17:01:38.610684+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Cuando los partidos dejan de ser actores colectivos. Por Eduardo Saffirio Suárez, Abogado",
+      "link": "https://www.cambio21.cl/opinion/cuando-los-partidos-dejan-de-ser-actores-colectivos-por-eduardo-saffirio-suarez-abogado",
+      "fuente": "Cambio21",
+      "region": "Nacional",
+      "resumen": "En 1968, al reflexionar sobre desarrollo e ingeniería política, Giovanni Sartori formuló una advertencia de particular actualidad para Chile. Mientras un sistema de partidos permanezca sin estructurar, reducir el número de colectividades hace poca diferencia, porque estas no constituyen unidades reales. Aunque desaparezcan las organizaciones menores, el personalismo y la atomización pueden seguir ",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-25T16:59:01+00:00"
+    },
     {
       "titulo": "Gobierno de Kast descartó riesgo agrícola en el Maipo y dos universidades reportan hasta 5,4 veces el tope de manganeso para regar cultivos",
       "link": "https://www.elciudadano.com/medio-ambiente/manganeso-rio-maipo-limite-riego-gobierno-kast-mundaca/12/25/",
@@ -5607,17 +5618,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-21T09:00:01+00:00"
-    },
-    {
-      "titulo": "Gobierno aumenta presión sobre Los Bronces por contaminación del río Mapocho / Los diputados que más llegan tarde al Congreso - El Líbero",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNWVNHck5wVEdkMHVvWDNPdGdKQmJKUWozNGc0X3pEMnVYVDUtNjVkTkQwQm1iS3ZZV2JHVVNFVXl0cWVZcUVFaHZhWVZWeldTX2ZCTGljRFUxYWZpRUFoNS1oV3NVTlFZQjJZTzJKUldpNE5yamp4NDUybFBRX1NqOUdMTTlFZjVFYThpVVg3MVdxeEtUZ2t3TUp3bEZmeDAtUXFsRk53eC1FTDR4b1ZHV0hkYmxfeWZQcG43V3RUMU1tVzBNTjBac1Q2VWw3QWh0ckJDdGlpYzBwYl82UlFlR1ZVRGlieWJLcXlaRm5tUENzdzdwQWk0OEk2aXMtZzl0ZDdwRw?oc=5",
-      "fuente": "El Líbero (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Gobierno aumenta presión sobre Los Bronces por contaminación del río Mapocho / Los diputados que más llegan tarde al Congreso&nbsp;&nbsp;El Líbero",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-21T08:57:45+00:00"
     }
   ]
 }
