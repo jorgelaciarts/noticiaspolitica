@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-25T16:16:28.978814+00:00",
+  "actualizado": "2026-12-25T16:31:31.371940+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Gobierno de Kast descartó riesgo agrícola en el Maipo y dos universidades reportan hasta 5,4 veces el tope de manganeso para regar cultivos",
+      "link": "https://www.elciudadano.com/medio-ambiente/manganeso-rio-maipo-limite-riego-gobierno-kast-mundaca/12/25/",
+      "fuente": "El Ciudadano",
+      "region": "Nacional",
+      "resumen": "El Ciudadano\nMientras el Gobierno de José Kast descartaba riesgos para la actividad agrícola en las aguas del río Maipo, dos laboratorios universitarios analizaban muestras que terminarían arrojando resultados que ponen en entredicho las garantías entregadas por las autoridades. El gobernador de la Región de Valparaíso, Rodrigo Mundaca, dio a conocer los primeros resultados del estudio encargado [",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-25T16:25:04+00:00"
+    },
     {
       "titulo": "Voluntad para Chile pide a Kast declarar estado de catástrofe por Los Bronces - Crónica Digital",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNajk2dUFFdXVLaGhEN1lzUTgyS2RrVnplSHNIZUpDSzl3bW5ueUZQNC1rQ29UclRSSTJYaFk5Z1hIcU00RDU2eWY4QWdRTkhxSlBmSnJQeF9ZXzJQZUlJQUFWTXVQOElWUXYtVTE3bFV2Zk5KdFF1ZEJ5ZW9IdGRyX09JUk5GUEticFdzLWdZeURGOERBOFFHR3NjeXVISU53eUloYzZKMA?oc=5",
@@ -78,6 +89,17 @@
         "Concejales"
       ],
       "fecha": "2026-12-25T14:00:47+00:00"
+    },
+    {
+      "titulo": "Gobierno monitorea eliminación de lechugas de 36 productores que regaron con agua del Mapocho",
+      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-monitorea-eliminacion-de-lechugas-de-36-productores-que-regaron/2026-12-25/103951.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El Ministerio de Agricultura comunicó esta jornada que realiza labores de monitoreo con 36 productores de lechuga para identificar y certificar los productos regados con aguas del río Mapocho, de tal manera que esa mercadería \"no llegue a destino\" del consumidor. \nDurante la vocería oficial hecha por el Ejecutivo respecto a la contingencia climática tras los derrames de material tóxico de la mina ",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-25T13:39:51+00:00"
     },
     {
       "titulo": "Alerta amarilla en Tocopilla: Activación de quebrada provocó la evacuación de 250 personas",
@@ -5596,28 +5618,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-21T08:57:45+00:00"
-    },
-    {
-      "titulo": "Franco Parisi y la bancada de los retiros: más fieles que obedientes - El Mostrador",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcnZRc3M5YnROVDh3cmZTdklJeFVMd1ItcEllc2N5dllHV0pEZ25qWGxQYi14UVV1VzFsMDFaNVN6ejhQVHBUMUhkSXpQNnZpdVdkZXpMajd4RXBlNkpRczFOTmF0RGo2a0luajV2d2JVanZ2OEdueVlsTjI1NWFzdXAtZ01VVGE5cEdjcjAwaUM2Q0s1V0hwY0lrMDBvbFRmZE9Za1RVcmJlUnBhTXp3U2F3cno3VFB1bl9QZQ?oc=5",
-      "fuente": "El Mostrador (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Franco Parisi y la bancada de los retiros: más fieles que obedientes&nbsp;&nbsp;El Mostrador",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-21T08:08:19+00:00"
-    },
-    {
-      "titulo": "Quiénes llegan tarde al Congreso: diputados acumulan más de siete mil atrasos en 2026 - El Líbero",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdk1LbFZxcEtEUjV2TjA3VnprSWFHUkNvZ2h6UWxaNnpiV1pNdnQ4NHVJa19nNjZMZ1NKSC1POFA1NFdScFFDclpxeGt1TnZZNkZhRjFNQlhZemxXRzJoX3BjSUxPX3RwU0N1bUZBVktOMmU5eEh3OVppb2dQVk1lbWFJc3NQOHNiLUtVaG9BSG5jMGg1a3BXYk5ZeWRaN0pwV0hVQ1YtYk9UOE9PRUN5MVZNNnYxaFE?oc=5",
-      "fuente": "El Líbero (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Quiénes llegan tarde al Congreso: diputados acumulan más de siete mil atrasos en 2026&nbsp;&nbsp;El Líbero",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-21T08:00:00+00:00"
     }
   ]
 }
