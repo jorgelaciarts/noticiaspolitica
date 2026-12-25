@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T19:46:30.257086+00:00",
+  "actualizado": "2026-12-25T20:01:47.526888+00:00",
   "total": 500,
   "items": [
     {
@@ -70,6 +70,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-25T15:58:14+00:00"
+    },
+    {
+      "titulo": "Puerto Montt: Gobierno entregó tarjetas para reparar viviendas afectadas por el tornado",
+      "link": "https://www.cooperativa.cl/noticias/pais/region-de-los-lagos/puerto-montt-gobierno-entrego-tarjetas-para-reparar-viviendas-afectadas/2026-12-25/125529.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El Gobierno concretó la entrega de las tarjetas Banco de Materiales que el Ministerio de Vivienda y Urbanismo gestionó para ayudar a 24 familias de Puerto Montt (Región de Los Lagos) que sufrieron daños en sus viviendas a raíz del tornado ocurrido el 17 de diciembre.\nLas tarjetas permite que los vecinos puedan adquirir materiales de construcción -por hasta 50 UF- en las nueve ferreterías asociadas",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-25T15:55:29+00:00"
     },
     {
       "titulo": "De proponer salirse de la ONU a acudir a su apoyo: Gobierno de Kast busca ayuda internacional por crisis del Mapocho - www.elnortero.cl",
@@ -5608,17 +5619,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-21T10:38:41+00:00"
-    },
-    {
-      "titulo": "La decadencia: crítica al Partido Socialista de Chile - EL PAÍS",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQmFCUHItRS1zNkxqMEVVenhtc1ZDb1g3ZFFDdkQ1LU52Ml9CQmJvOGhyWUtoWE9wZC1UT2xMcWdaZFNjNzdMTVBXcms4aVlNWkh6eWlKOWpyX3pKSzhPaUZDcS1scC1KeWgwTnREUTNxbENVVGF0bVdwb0dUblgySVV1SnFyWmNGUzNNTzFYSjlCTjlzUkpJedIBrAFBVV95cUxNRVdRV2Z2N1dsQ0Jpd3NwSDBDbkpYclNQVWZPNVUzQ2dIcXBEbjIwaklqZVEzS0wxZE9yOXZFOXhfY2ZXSWNZaUo2c0VHa1FpTFhWOEhzS1lHWXc3eXVJZzNPOTdiTlFaNWdHMExZbkc3eUQteXRwVTFOOGZaSjJTX1VDTjBlU1JBdDNrUDNqU0hQcll1SU1oQ0laX0RSU2hpWlZNM2hnZmtUTnBO?oc=5",
-      "fuente": "El País - Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "La decadencia: crítica al Partido Socialista de Chile&nbsp;&nbsp;EL PAÍS",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-21T10:36:43+00:00"
     }
   ]
 }
