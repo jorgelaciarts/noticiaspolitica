@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-26T04:46:31.733651+00:00",
+  "actualizado": "2026-12-26T05:01:32.630633+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Gobernador Claudio Orrego advierte riesgo de catástrofe por tranque Pérez-Caldera de mina Los Bronces. Acusó que el Gobierno lo excluyó de temas relevantes",
+      "link": "https://www.cambio21.cl/politica/gobernador-claudio-orrego-advierte-riesgo-de-catastrofe-por-tranque-perez-caldera-de-mina-los-bronces-acuso-que-el-gobierno-lo-excluyo-de-temas-relevantes",
+      "fuente": "Cambio21",
+      "region": "Nacional",
+      "resumen": "El gobernador de la Región Metropolitana, Claudio Orrego, advirtió que el tranque de relaves Pérez-Caldera, perteneciente a Anglo American, continúa prácticamente al límite de su capacidad y representa uno de los principales riesgos de la emergencia ambiental que afecta al río Mapocho. La autoridad alertó sobre posibles complicaciones por los deshielos cordilleranos y acusó al [&#8230;]\nLa entrada",
+      "categorias": [
+        "Gobernadores regionales"
+      ],
+      "fecha": "2026-12-26T04:56:37+00:00"
+    },
     {
       "titulo": "Gobierno ordena reabrir todas las bocatomas del río Mapocho, pero mantiene prohibición de comercializar lechugas",
       "link": "https://laprensaaustral.cl/2026/12/25/gobierno-ordena-reabrir-todas-las-bocatomas-del-rio-mapocho-pero-mantiene-prohibicion-de-comercializar-lechugas/",
@@ -5607,17 +5618,6 @@
         "Servicio Electoral"
       ],
       "fecha": "2026-12-21T12:38:55+00:00"
-    },
-    {
-      "titulo": "Alcaldesa de Vitacura por contaminación del Río Mapocho: “No hay una solución clara para poder abordarla” - Radio Agricultura",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNT1hDX1h0cUhiX2FsYVIxbzh5UV9xRFRlMlY5X0ZnU3JIZnBLbFBGdmZhamd0NFZ3LVFSWmd1Z2x3RHBVcXJ3SmU4UkZiR2F6ckdiMF9ZQWlGNlp3R1BkZTluN2VYUzBtR29PT0ctTlpPZWVXMWM5RG9fcFZWelNrTFRPc0pjWVJiMWpsNUR3czFYWXd3WGFrVExBMjVZai1WUXhvWXAzZlo3cHUxT1d4bTdRbS1ublhxS2pLOVBzY204REItT1lVcUItaVdCMG96dlB2UV9GM2hUWVgzYmZyS3lSS29oVlc2UUtpVk01bm44bVly?oc=5",
-      "fuente": "Radio Agricultura (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Alcaldesa de Vitacura por contaminación del Río Mapocho: “No hay una solución clara para poder abordarla”&nbsp;&nbsp;Radio Agricultura",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-21T12:32:04+00:00"
     }
   ]
 }
