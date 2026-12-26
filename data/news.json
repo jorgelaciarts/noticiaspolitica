@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T14:16:32.007459+00:00",
+  "actualizado": "2026-12-26T14:28:33.118021+00:00",
   "total": 500,
   "items": [
     {
@@ -12,6 +12,18 @@
         "Presidente"
       ],
       "fecha": "2026-12-26T13:49:59+00:00"
+    },
+    {
+      "titulo": "Ministra Wulf: El Presidente ha reconocido la desilusión de la gente",
+      "link": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/ministra-wulf-el-presidente-ha-reconocido-la-desilusion-de-la-gente/2026-12-26/102448.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "La ministra de Desarrollo Social y Familia, María Jesús Wulf, analizó al cierre del año 2026 la gestión del Gobierno de José Antonio Kast y aseguró que \"el Presidente ha reconocido la desilusión de la gente y ha asumido la tarea como propia\".\nEn conversación con La Tercera, la secretaria de Estado abordó el contexto del país con un desempleo al 10% y una situación económica que apunta a una recesi",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-26T13:24:48+00:00"
     },
     {
       "titulo": "Gobierno levantó prohibición de comercialización de lechugas",
@@ -5603,17 +5615,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-21T14:28:17+00:00"
-    },
-    {
-      "titulo": "Orrego acusa “acciones delictuales” de Anglo American por crisis en el Mapocho",
-      "link": "https://www.lanacion.cl/orrego-acusa-acciones-delictuales-de-anglo-american-por-crisis-en-el-mapocho/",
-      "fuente": "La Nación",
-      "region": "Nacional",
-      "resumen": "El gobernador metropolitano, Claudio Orrego, acusó a Anglo American de ocultar información sobre la contaminación del río Mapocho. Y cuestionó la respuesta del Gobierno frente a la emergencia. Advirtió que la continuidad de los vertidos podría obligar a racionar el agua potable en el sector oriente de Santiago. &#8220;Si no hubiera sido porque los mismos [&#8230;]\nThe post Orrego acusa “acciones d",
-      "categorias": [
-        "Gobernadores regionales"
-      ],
-      "fecha": "2026-12-21T14:26:11+00:00"
     }
   ]
 }
