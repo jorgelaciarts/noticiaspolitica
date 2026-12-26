@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T23:31:47.319173+00:00",
+  "actualizado": "2026-12-26T23:46:26.535098+00:00",
   "total": 500,
   "items": [
     {
@@ -12,6 +12,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-26T22:53:51+00:00"
+    },
+    {
+      "titulo": "El Monte exigió monitoreo diario a hortalizas tras reapertura de bocatomas",
+      "link": "https://www.cooperativa.cl/noticias/pais/salud/alimentos/el-monte-exigio-monitoreo-diario-a-hortalizas-tras-reapertura-de-bocatomas/2026-12-26/192425.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "La reapertura de las bocatomas del río Mapocho y el levantamiento de las restricciones a la comercialización de lechugas no han logrado disipar completamente la incertidumbre entre las comunidades afectadas por los derrames provenientes de la mina Los Bronces de Anglo American.\nEn conversación con T13, la alcaldesa de El Monte, Zandra Maulén, cuestionó la ambigüedad de la información entregada a l",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-26T22:24:25+00:00"
     },
     {
       "titulo": "Gobierno responde a propuesta de Boric por emergencia de Los Bronces y cuestiona gestión de su administración - Teletrece",
@@ -247,6 +258,17 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-26T17:00:18+00:00"
+    },
+    {
+      "titulo": "Ud. no caiga: permiso de Los Bronces cuestionado por la SMA fue aprobado en 2007, no por Boric - El Mostrador",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObEk0Qy1nckhpV1poQk5oN3I2b2tLYjZoSy12al9uREVWSTdQSUt6aVBodFdWNy1VejZQYjBtU1dkMFI2LVhvYVdkdWR1cGRuUVlDcTJoMTIxNUE4X2lEbVZlSE5GVk5aMUF2ZzlqZEV6U2V1T2tKaWZOMVJ0QXoxVUlTbmQ0a05lMEY0a3VVUTZxMUtIRHVNeTBNVTB5XzJBbXBqdlBaMnJaeDJHa19wOVdZejlBZjlQNmg1VGQzdDl5a3oyLVJyZVpZOUR0anRzb3NCZkRNWFBPRnNpSHBN?oc=5",
+      "fuente": "El Mostrador (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Ud. no caiga: permiso de Los Bronces cuestionado por la SMA fue aprobado en 2007, no por Boric&nbsp;&nbsp;El Mostrador",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-26T16:31:46+00:00"
     },
     {
       "titulo": "Pulso Ciudadano: Aprobación a Kast cae al 17% y desaprobación sube al 74,4% - Universidad de Chile",
@@ -5595,28 +5617,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-21T17:05:37+00:00"
-    },
-    {
-      "titulo": "«¿Estamos dependiendo de las mediciones de una empresa que le mintió a la población?»: Orrego exige datos del Mapocho y Mundaca toma muestras del Maipo",
-      "link": "https://www.elciudadano.com/medio-ambiente/estamos-dependiendo-de-las-mediciones-de-una-empresa-que-le-mintio-a-la-poblacion-orrego-exige-datos-del-mapocho-y-mundaca-toma-muestras-del-maipo/12/21/",
-      "fuente": "El Ciudadano",
-      "region": "Nacional",
-      "resumen": "El Ciudadano\n«¿Estamos dependiendo de las mediciones de una empresa que le mintió a la población?», indicó el gobernador de la Región Metropolitana, Claudio Orrego. al exigir datos sobre los episodios de contaminación de la minera Los Bronces, propiedad de Anglo American, que han golpeado la cuenca del río Mapocho; mientras que el gobernador regional de Valparaíso, [&#8230;]\nLa entrada «¿Estamos d",
-      "categorias": [
-        "Gobernadores regionales"
-      ],
-      "fecha": "2026-12-21T17:04:17+00:00"
-    },
-    {
-      "titulo": "Rere celebró sus 440 años: el histórico pueblo de las campanas de oro en Yumbel - La Tribuna",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMGNEVFl6ZjlLNlR1Wmh4clcwY0dNcEJOTVFtWFNKVGd3SHRmcS04MlA1enhEdEo1VTdhcm5OUG5MSmlnVU04eFI3QUdvYXdqdVRWWVpjdldnTG84ZlZMMjNDSDdCaktZMVJ6TkZfU3ItU0EtVnRVcThhblB6dDlkU3JIbFNpcVhHMV9JNjFxWEVOVVVPWUlRNXNrZnBrbk5LOVhGdm9OcEJDNWI1QmE2Y3hpZ2JMYVo0T2s1RXhiZzI1TWUtaTc1Q9IB0AFBVV95cUxQa1huV3hoZTBJZ0JnbGVCU3dFRERnVVE3WGZIQTJjSmQwM1FOS3otX09WOWRrUkExR0M5RTF2WkxwazluTG9saTNnUmp1M1FEQWl1ODVteVVOSS1UUThLNVlhRjhTYXBuODZ4bGpzZDBaa0xqQzVTM2xVNG9zTnlfZFVDaHZmc01YODc0U1lqS1ZjOHhLaERZVTdQVWFENTM4VktpcmJTNGszYjFGSkpLLUF4aC01VU52YjRHMWRaNW1PUXd1bTNucm1mazY0SVZR?oc=5",
-      "fuente": "La Tribuna (Los Ángeles, vía Google News)",
-      "region": "Biobío",
-      "resumen": "Rere celebró sus 440 años: el histórico pueblo de las campanas de oro en Yumbel&nbsp;&nbsp;La Tribuna",
-      "categorias": [
-        "Elecciones"
-      ],
-      "fecha": "2026-12-21T17:02:23+00:00"
     }
   ]
 }
