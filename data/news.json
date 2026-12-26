@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-26T13:16:34.138761+00:00",
+  "actualizado": "2026-12-26T13:31:29.618827+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Gobierno levantó prohibición de comercialización de lechugas",
+      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-levanto-prohibicion-de-comercializacion-de-lechugas/2026-12-26/102342.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "En el marco de la vocería diaria por la emergencia medioambiental provocada por la minera Los Bronces, la ministra de Salud, May Chomali, informó que el Gobierno decidió suspender la prohibición de comercialización de lechugas y llamó a la tranquilidad para un consumo normal de hortalizas.\n\nAutoridades realizan Vocería de Emergencia por situación en Los Bronces https://t.co/L4Me12ohIB\n— Gobierno d",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-26T13:23:42+00:00"
+    },
+    {
+      "titulo": "Partido Comunista se reúne con el nuevo embajador de China en Chile - La Tercera",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR1piWk9nbllrRUpWUVhlajBYR2NIb2VOcWk1T3lYWmM5VnpBVS01bUREWV8walJHcWNTcklnLWE2MFZhSFZlYjZiNGprQkJ4SkpTZ0w1ejRrdlNSa3g5V0VnSjRQMGFzZW1WZDR6V2pLdXp6LXl5VjFKb0NoX1AteWVfeUl0R2s4TUMtem1KcjVmelNOSXBUS1l2b3N0WGttM0VwWW9IUnBaUTJJSGhRY9IB0gFBVV95cUxNNE5PTWdXLUJBN1BhenpKQzZGSjBBdnBOejBRQ1hYc3FsZ3Z1RFFUdGFHejNXZk5qRl9RZVBOcUVGM0hpQng4VTJ6ajFmRUtNcFVYSk5rbm9iNFdWWUZQRERwRHJBTGdoWndzbE5UZGFDdWxvRE1mWkxxZkFvbUZTcWEyS2FJOEI3REdJNldmaGE3REh0cjFjNVBsVjhJOHlMcW15Ni1pd08zY2wxWGdRTEE3NUJiZWxqdDFEdGlaWU02WUJIMk1SekRvTXRrZWRMQVE?oc=5",
+      "fuente": "La Tercera (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Partido Comunista se reúne con el nuevo embajador de China en Chile&nbsp;&nbsp;La Tercera",
+      "categorias": [
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-26T13:21:55+00:00"
+    },
     {
       "titulo": "Gobierno informa disminución de manganeso en río Mapocho: “Anglo American va a tener que reparar todos los daños que ha hecho”",
       "link": "https://www.theclinic.cl/2026/12/26/gobierno-informa-disminucion-de-manganeso-en-rio-mapocho-anglo-american-va-a-tener-que-reparar-todos-los-danos-que-ha-hecho/",
@@ -12,6 +34,17 @@
         "Gobernadores regionales"
       ],
       "fecha": "2026-12-26T13:11:30+00:00"
+    },
+    {
+      "titulo": "“Datos desactualizados”: autoridad del GORE de Santiago cuestiona información del Gobierno a un mes del primer derrame - ADN Radio",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaWRpdTNTVUs5anJTYkp0RnZOSFREOC1well6RnJlMnNOLTE3X0tVaEpLWlk0US1zSTlZNEFOVmNtaDc2aDluYXI0NkZTaXJQZkItTWRJQWFZMi1PUG9RSEMtZTJoVU9sRG12LUc1bDhodm1ob0Y2bXVkd2w4aWh2Q1pRZUNTeURJMkJiQ3BsRXFZVDJpNHdtZTdjQTRnTEMyT0xjU3pSWW5aOFJseUU3WTJHenNKT0ltRkRwU3lBR3NEdXFiOUhqaF90eUc1a1hkSFFCVGszaUdoM2Z2cmh6T01tOXlZQdIB-gFBVV95cUxQS3d3WUwxV1c3ZS1vWGRDX2lNNWxtNW5WOWJBX2xQajdnUWRMMW9NTkVGMWRjRlVGanJUSmNtaUJncmY1amhFU2J6U2JrUjRhWXJMLU1ueFFrSGNPQU12Sm1oM210WjZkQW5CMVZPQU1xa1FjMXYwY2N3QjBmOXR1ZlY2aXd4WGI5ZnRCd0JBR3VCT2RTMXBBRUNpbHFpSm8yakFObWxNdkttMkgtYUkzalp1OHZ6ZnE2d2ZvcHhxMDNmZG5OdURTM0V0S01zVGVRZjFhSWV3QXlaa3kzWTZSZi1xTjFFcVRWT0FHNi1iWDFrTFEzMHZmX09R?oc=5",
+      "fuente": "ADN Radio (vía Google News)",
+      "region": "Nacional",
+      "resumen": "“Datos desactualizados”: autoridad del GORE de Santiago cuestiona información del Gobierno a un mes del primer derrame&nbsp;&nbsp;ADN Radio",
+      "categorias": [
+        "Gobernadores regionales"
+      ],
+      "fecha": "2026-12-26T13:06:39+00:00"
     },
     {
       "titulo": "Claudio Orrego: \"Si no confío en una institución, probablemente la única manera de resolver la crisis es intervenirla\" - El Desconcierto",
@@ -5580,42 +5613,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-21T13:56:00+00:00"
-    },
-    {
-      "titulo": "¿La minería como enemiga? Evaluación a la respuesta del Gobierno por contaminación del Mapocho",
-      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/la-mineria-como-enemiga-evaluacion-a-la-respuesta-del-gobierno-por/2026-12-21/105237.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "El director de Formación de la Fundación Jaime Guzmán, Claudio Arqueros, dijo esperar en Cooperativa que la respuesta del Gobierno al desastre provocado por las descargas de contaminantes desde Los Bronces hacia el Río Mapocho evite que la minería se convierta en \"enemiga\".\n\"Cuando el Gobierno nos dice que esto es responsabilidad de Anglo American, establece algo bastante medular: que lo que ocurr",
-      "categorias": [
-        "Presidente",
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-21T13:52:37+00:00"
-    },
-    {
-      "titulo": "Cadem: Desaprobación de Kast llega al 75% y supera el máximo registrado en el Gobierno de Boric - El Observatodo",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ2lJUTF1STA1ZFRGMHlVVE9GWXRWZWxOd1o1S3ByR2YtNnJkak5wTjA4N191ZXFtYXJUcS1PSk5mYmNTanBIaHlaQ1JlS3QyZThDNFRjN1k5QmJWZVZENU5ScTVJeVpocHV0M3g0bF8yWWJRaXUycVVGUjA4Y1ozR3dZMm41Ukw1RHVnSHN4NDVDZGNIUktSQkJQUGFxWnVQYmEwWFdoTUc4RVIxWm9BeXM0YU1DZzdPcW1rWDFOWkVMTHBoc0N4aA?oc=5",
-      "fuente": "El Observatodo (La Serena, vía Google News)",
-      "region": "Coquimbo",
-      "resumen": "Cadem: Desaprobación de Kast llega al 75% y supera el máximo registrado en el Gobierno de Boric&nbsp;&nbsp;El Observatodo",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-21T13:43:55+00:00"
-    },
-    {
-      "titulo": "Derrame de Los Bronces: Kast exige a máximos ejecutivos de Anglo American viajar a Chile",
-      "link": "https://www.lanacion.cl/derrame-de-los-bronces-kast-exige-a-maximos-ejecutivos-de-anglo-american-viajar-a-chile/",
-      "fuente": "La Nación",
-      "region": "Nacional",
-      "resumen": "El Presidente José Antonio Kast anunció este lunes que exigieron a los máximos ejecutivos de Anglo American que viajen hasta Chile para dar cuenta de lo ocurrido en la mina Los Bronces. Esto a causa de la descarga de contaminantes al río Mapocho. Según informó T13, el Mandatario, en compañía de sus ministros,  dijo que [&#8230;]\nThe post Derrame de Los Bronces: Kast exige a máximos ejecutivos de A",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-21T13:32:33+00:00"
     }
   ]
 }
