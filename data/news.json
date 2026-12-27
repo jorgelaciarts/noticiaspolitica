@@ -1,7 +1,20 @@
 {
-  "actualizado": "2026-12-27T19:01:30.814573+00:00",
+  "actualizado": "2026-12-27T19:16:18.456391+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Proyecto de ley busca eliminar rebaja del 25% en multas de la SMA tras crisis en el río Mapocho",
+      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/proyecto-de-ley-busca-eliminar-rebaja-del-25-en-multas-de-la-sma-tras/2026-12-27/155047.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Con el foco puesto en endurecer las sanciones por daños ecológicos, el diputado Francisco Orrego (RN) presentó un proyecto de ley orientado a poner límites al descuento del 25% en las multas que cursa la Superintendencia del Medio Ambiente (SMA).\nLa moción, respaldada por parlamentarios de su colectividad y de Evópoli, surge como respuesta legislativa ante la emergencia que atraviesa la Región Met",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-27T18:50:47+00:00"
+    },
     {
       "titulo": "Otra encuesta muestra el absoluto desplome de Kast: Baja al 15% por las crisis medio ambiental. 76% dice tener “nada de confianza” con el cambio de gabinete",
       "link": "https://www.cambio21.cl/politica/otra-encuesta-muestra-el-absoluto-desplome-de-kast-baja-al-15-por-las-crisis-medio-ambiental-76-dice-tener-nada-de-confianza-con-el-cambio-de-gabinete",
@@ -5599,18 +5612,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-22T03:37:45+00:00"
-    },
-    {
-      "titulo": "Tras cambio de gabinete: bancada RN da la bienvenida a Ruggero Cozzi como reemplazante de Diego Schalper - Radio Agricultura",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWjFGa2U5a1ctNUpKZ052UzZVYk1YdGZoT0xuZXZ1RHo3Y2VmTUk1QWdnWkItTEdxX2Rxek50RmRBTEdTcXRnd1dlQ1hjRmdlbXZJLV95RnZzOXhxZmtRVTBGdFBBMTJ1QngwQk5JdVItUTJKdDVRb29MamlVMUVycUZSbzRndDVXRF9CcFZSU09qaXUxOHZESF9BTWk1XzhEdjdBb2V0Ny1renZKVE5GQVAyTlFVeTdEUTBlMjJ4akFLa0tsejBIenhJRDk2NS1DeVR4MFdFRnhhUXJmLXpLMklhZFBJVEwtWjByN2tsRlJKRmIzb3c?oc=5",
-      "fuente": "Radio Agricultura (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Tras cambio de gabinete: bancada RN da la bienvenida a Ruggero Cozzi como reemplazante de Diego Schalper&nbsp;&nbsp;Radio Agricultura",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-22T02:45:55+00:00"
     }
   ]
 }
