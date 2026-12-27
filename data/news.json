@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T11:01:21.906950+00:00",
+  "actualizado": "2026-12-27T11:16:31.278206+00:00",
   "total": 500,
   "items": [
     {
@@ -12,6 +12,32 @@
         "Concejales"
       ],
       "fecha": "2026-12-27T11:00:38+00:00"
+    },
+    {
+      "titulo": "Francisco Vidal (PPD): “Claudio Orrego es buen candidato, pero creo que debiéramos tener una primaria grande”",
+      "link": "https://www.theclinic.cl/2026/12/27/francisco-vidal-ppd-claudio-orrego-es-buen-candidato-pero-creo-que-debieramos-tener-una-primaria-grande/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "El exministro cuestiona la gestión del Gobierno frente a la crisis medioambiental de Anglo American y atribuye las dificultades de la administración de José Antonio Kast a un diseño político que marginó a los partidos oficialistas. Asimismo, aborda los desafíos de la oposición para 2027, la proyección presidencial del gobernador Claudio Orrego y el rol articulador de los expresidentes Michelle Bac",
+      "categorias": [
+        "Presidente",
+        "Diputados",
+        "Gobernadores regionales"
+      ],
+      "fecha": "2026-12-27T11:00:00+00:00"
+    },
+    {
+      "titulo": "Diego Schalper: “Quiero traer al Gobierno las experiencias que vivimos quienes trabajamos con el presidente Piñera”",
+      "link": "https://www.theclinic.cl/2026/12/27/diego-schalper-quiero-traer-al-gobierno-las-experiencias-que-vivimos-quienes-trabajamos-con-el-presidente-pinera/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "A pocos días de integrarse al gabinete, el nuevo ministro del Trabajo profundiza en la emergencia laboral, toma distancia de la meta de desempleo de 6,5% a 2030 y reconoce que ha tenido “tensiones productivas” con Jorge Quiroz. El militante de RN también aborda el sello que busca imprimir a la cartera, su apuesta por el diálogo con los distintos sectores y las diferencias que ha mantenido con el p",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-27T11:00:00+00:00"
     },
     {
       "titulo": "Perfil de Kike Mujica al ministro Daniel Mas en medio de la crisis por Anglo American: ¿Sobrevivirá el designado?",
@@ -5377,6 +5403,17 @@
       "fecha": "2026-12-21T23:02:12+00:00"
     },
     {
+      "titulo": "La cronología del desastre ambiental en el Mapocho que mantuvo a Kast en silencio - El Día",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQX2ptS291M0lrcXluVDZTd2JOSU50TzJwWmdYSTFfV0JtUVdIS1pkZkhIME42Qnlja29vWkhSTVdTUFJxbW5CLXl4ay13MjlhT1dfV0JDc0gxXzhwd3ZnQndwSHdQUDBrOTVaM2x5UGpJbFU0dHlFOW5CYW1sZ1NmUVM5emU1c2I3TTZtLUl2ZU5KZVhVWGNkMjA3TW1GLUZHbmVmSWlWZU9mMzQxQlg2QmFnU0JKampuanZJejR2WGRnYmtUT3g3bDNVLUVNRF9MTWVF?oc=5",
+      "fuente": "El Día (La Serena, vía Google News)",
+      "region": "Coquimbo",
+      "resumen": "La cronología del desastre ambiental en el Mapocho que mantuvo a Kast en silencio&nbsp;&nbsp;El Día",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-21T22:49:09+00:00"
+    },
+    {
       "titulo": "\"Es una advertencia\": El tenso debate en la Cámara de Diputados por prohibición de grabar para RRSS - BioBioChile",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYlJvT05NQTVaZWc2NjBkdFF6TWM4VTVhQ0c3MmhxYTR6dFZFS0c5Y2ZSRkJQUnI4aFlzbG5HckNHNVNxQkRJWFBlQlJtT2VReGF0WGJVaGliYzZ0dUN2dDhJWEQ0ME51a05hRmlVX3FxcDZHSzZrRmh5R0dJZVBIRWRBV2p1NVRvbnhiQncxQUMyWlAwZUNKb05UNkNTTWZzS0lwWklIeGFsQmRhc3RZVFp5WHgxTlVyem9MVjJjaEpyX0hjWk9CbmFZeFZSVElwYjhIUXpLOFJ0SkdyOGk1djFlaVhJS2VxSmxaT0E2eExiYi03ZnE4?oc=5",
       "fuente": "BioBioChile (vía Google News)",
@@ -5582,41 +5619,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-21T20:28:00+00:00"
-    },
-    {
-      "titulo": "Eduardo Cretton (UDI) por agenda de seguridad: “Las urgencias legislativas no se respetan en el Senado - Universidad de Chile",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY1lvYWE4SVdMV0Q1VV9QQnA0Z0Jxbi1sUFBEdTJheFlGWHE5RFk3OTlybWdOWXJVUFRVUU1sQmk5cWxXTnB2MklXR2RWeGl1cGVoZkhWRkN2R0FKWl8tUmVJMnB5eGdfR3BBd1ZFbWhGOXRMc3Q4eG95WnhMazlna0ZFaklMaktlOHZRUXZZZ19qMmdjdmttdVpGZW9CaXFLNVZ2QlFLU1pTTUItSWNpZER4RHJTWVcxYzFUM25fTE5oenEzcnRrU0ViUElIQWM?oc=5",
-      "fuente": "Radio Universidad de Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Eduardo Cretton (UDI) por agenda de seguridad: “Las urgencias legislativas no se respetan en el Senado&nbsp;&nbsp;Universidad de Chile",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-21T20:19:49+00:00"
-    },
-    {
-      "titulo": "Gestiones del PPD y la DC con La Moneda reabren debate sobre la coordinación opositora y la cita que prepara la izquierda con Schalper",
-      "link": "https://www.theclinic.cl/2026/12/21/gestiones-del-ppd-y-la-dc-con-la-moneda-reabren-debate-sobre-la-coordinacion-opositora-y-la-cita-que-prepara-la-izquierda-con-schalper/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "Las reuniones que sostuvieron por separado el PPD y la DC con ministros del Gobierno generaron reparos entre los timoneles de oposición, quienes insistieron en la necesidad de actuar de forma coordinada. En ese contexto, acordaron solicitar una reunión con el ministro del Trabajo, Diego Schalper, para presentarle una serie de propuestas en materia laboral. Si bien en el bloque progresista existen ",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-21T20:05:55+00:00"
-    },
-    {
-      "titulo": "La cronología del desastre ambiental de Anglo American en el Mapocho y que Kast abordó 26 días después - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZEswWGU1bF90Z0x3X1lERFpoVTNtalhrM3FXZUFLRzJmZmxlSGZfSkpaS0dWVUFENWl3RXBGWHFfLVN0UmF6MnZSM2hJcEJFMXh5aEZRQURrYUlkd21YRHFCUTJuTkFQUEdncmNST1FoMGxIeWV1THNKY1JSSGlTRTJhVUpPcHF6R3RpdGRkTDdLVlNndXVXeVlIcTV5REp1OHV2RWFNUll0eVdUU3hqaHJCemstcmt5S3Vxajdnb2ZHLVE0TTFxOHp6YTBlY3VCMmtoaTRWNC1uci03ODZlLTBNemdYSW9WQ3lBM2xaeEpNRUhrREZaMWVfTHBRVDA?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "La cronología del desastre ambiental de Anglo American en el Mapocho y que Kast abordó 26 días después&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-21T19:38:26+00:00"
     }
   ]
 }
