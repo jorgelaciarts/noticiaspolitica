@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T15:16:37.424851+00:00",
+  "actualizado": "2026-12-27T15:31:32.441452+00:00",
   "total": 500,
   "items": [
     {
@@ -13,6 +13,19 @@
         "Diputados"
       ],
       "fecha": "2026-12-27T15:13:53+00:00"
+    },
+    {
+      "titulo": "Gobernador del Ñuble: Con este Gobierno se paralizaron los acuerdos que veníamos impulsando",
+      "link": "https://www.cooperativa.cl/noticias/pais/region-de-nuble/gobernador-del-nuble-con-este-gobierno-se-paralizaron-los-acuerdos-que/2026-12-27/115546.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El gobernador del Ñuble, Óscar Crisóstomo (PS), criticó al Gobierno de José Antonio Kast por la paralización de proyectos estratégicos en la región, lo que -a su juicio- ha provocado \"un frenazo\" en los acuerdos de Estado que se venían trabajando con administraciones anteriores.\nEn entrevista con La Tercera, la autoridad regional cuestionó el foco del Ejecutivo al señalar que \"la descentralización",
+      "categorias": [
+        "Presidente",
+        "Diputados",
+        "Gobernadores regionales"
+      ],
+      "fecha": "2026-12-27T14:55:46+00:00"
     },
     {
       "titulo": "Un año de tensiones entre Chile y Argentina que la sintonía ideológica de Kast con Milei no impidió - El Desconcierto",
@@ -5603,17 +5616,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-21T23:31:56+00:00"
-    },
-    {
-      "titulo": "Cartas al director: La conveniente amnesia de la izquierda",
-      "link": "https://www.elciudadano.com/cartas-ciudadanas/cartas-al-director-la-conveniente-amnesia-de-la-izquierda/12/21/",
-      "fuente": "El Ciudadano",
-      "region": "Nacional",
-      "resumen": "El Ciudadano\nSeñor Director: A la izquierda se le advirtió, en todos los tonos y de cuántas maneras fue posible, que sus políticas durante el gobierno de Gabriel Boric terminarían perjudicando el empleo. Hoy, verlos rasgar vestiduras ante las consecuencias de sus propias decisiones parece un chiste de mal gusto. Es un hecho que al Presidente Kast [&#8230;]\nLa entrada Cartas al director: La conveni",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-21T23:21:18+00:00"
     }
   ]
 }
