@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T23:46:26.535098+00:00",
+  "actualizado": "2026-12-27T00:01:42.346011+00:00",
   "total": 500,
   "items": [
     {
@@ -23,6 +23,17 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-26T22:24:25+00:00"
+    },
+    {
+      "titulo": "Boric llama a Kast por la crisis del Mapocho: La Moneda le responde con reproches - El Mostrador",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSFhYVHNJUXhIRlI2UlJPZmVuZnFDemhMREVQZFp3Yjl4LVFGS09abElmczBGUkdQN0Z3dDFvMnd1bUFjeDQ3YW9SZFNudEFydllCaDJWcHp0M3ZkT2NLVm8zRkdDNElrRkJwbWtMVkxoeE5OeEM5Zi1pT1Q5ankyZlBUMkJFRXVCby1SZEY3S2RSWFBRNGYxdU5mVjg4aW1ST1MzemJWWFVOcHdoOVVOVWRXeFlGOEZaaTh4V0J0MVpyY3dpYUdBUFlPRUVRQQ?oc=5",
+      "fuente": "El Mostrador (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Boric llama a Kast por la crisis del Mapocho: La Moneda le responde con reproches&nbsp;&nbsp;El Mostrador",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-26T22:21:22+00:00"
     },
     {
       "titulo": "Gobierno responde a propuesta de Boric por emergencia de Los Bronces y cuestiona gestión de su administración - Teletrece",
@@ -5606,17 +5617,6 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-21T17:08:52+00:00"
-    },
-    {
-      "titulo": "Cinco días después del primer derrame: la reunión de lobby de Anglo American con la ministra de Medio Ambiente por otro proyecto minero",
-      "link": "https://www.theclinic.cl/2026/12/21/cinco-dias-despues-del-primer-derrame-la-reunion-de-lobby-de-anglo-american-con-la-ministra-de-medio-ambiente-por-otro-proyecto-minero/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "Los registros de audiencias también dan cuenta de gestiones ante otras reparticiones del Estado. El jefe de asesores de Hacienda sostuvo dos reuniones con la minera para abordar la fusión con Teck y la tramitación de sus autorizaciones, mientras que el alcalde de Lo Barnechea, Felipe Alessandri, recibió a ejecutivos de la compañía para revisar los compromisos ambientales asociados a Los Bronces In",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-21T17:05:37+00:00"
     }
   ]
 }
