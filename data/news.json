@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T04:01:51.766444+00:00",
+  "actualizado": "2026-12-28T04:16:48.288783+00:00",
   "total": 500,
   "items": [
     {
@@ -213,6 +213,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-27T18:50:47+00:00"
+    },
+    {
+      "titulo": "Más de 8.000 personas siguen sin agua potable en Puerto Montt",
+      "link": "https://www.cooperativa.cl/noticias/pais/region-de-los-lagos/mas-de-8-000-personas-siguen-sin-agua-potable-en-puerto-montt/2026-12-27/150547.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Una alerta amarilla rige en la comuna de Puerto Montt debido a la interrupción del suministro de agua potable que mantiene sin servicio a cerca de 8.680 habitantes de los sectores de La Vara, Senda Norte, Senda Sur y áreas cercanas.\nLa declaración fue adoptada por la Dirección Regional de Senapred Los Lagos en coordinación con la Delegación Presidencial Regional.\nDe acuerdo con el catastro técnico",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-27T18:05:47+00:00"
     },
     {
       "titulo": "Boric cuestiona las declaraciones de Donald Trump sobre Cuba y rechaza una posible intervención militar - Radio Pauta 100.5",
@@ -5599,17 +5610,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-22T13:46:15+00:00"
-    },
-    {
-      "titulo": "Pablo Longueira, por reapertura del caso SQM: “Llevo 12 años defendiéndome de un delito que jamás he cometido”",
-      "link": "https://www.theclinic.cl/2026/12/22/pablo-longueira-por-reapertura-del-caso-sqm-llevo-12-anos-defendiendome-de-un-delito-que-jamas-he-cometido/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "Ante el fallo de la Corte de Apelaciones que ordenó anular el juicio en el que había sido absuelto por un presunto financiamiento irregular de la política, el exsenador dijo que \"prefiero un fallo injusto que reconocer delitos que nunca cometí\". Asimismo, aseguró que su nombre fue ratificado al interior de la UDI para ser candidato a secretario general. \nThe post Pablo Longueira, por reapertura de",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-22T13:45:12+00:00"
     }
   ]
 }
