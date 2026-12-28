@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T13:46:15.362050+00:00",
+  "actualizado": "2026-12-28T14:01:43.211738+00:00",
   "total": 500,
   "items": [
     {
@@ -24,6 +24,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-28T13:39:47+00:00"
+    },
+    {
+      "titulo": "Boric repudió ataque a Cuba: Justificación de Trump recuerda a las farsas esgrimidas por Hitler",
+      "link": "https://www.cooperativa.cl/noticias/pais/gabriel-boric/boric-repudio-ataque-a-cuba-justificacion-de-trump-recuerda-a-las/2026-12-28/103540.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El expresidente Gabriel Boric repudió este lunes el ataque militar de EE.UU. a Cuba y afirmó que la justificación del presidente Donald Trump recuerda \"a las farsas esgrimidas por Hitler\" para invadir Polonia durante el inicio de la Segunda Guerra Mundial.\nA través de su cuenta de X, el exmandatario manifestó que el \"ataque de Estados Unidos a Cuba es inaceptable y merece el repudio de toda la com",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-28T13:35:40+00:00"
     },
     {
       "titulo": "Expresidente Gabriel Boric condena ataque de EEUU contra Cuba - Crónica Digital",
@@ -5593,20 +5604,6 @@
         "Senadores"
       ],
       "fecha": "2026-12-22T18:43:42+00:00"
-    },
-    {
-      "titulo": "Congreso despachó reajuste del sector público con bono infantil y prohibición de casas de apuestas online",
-      "link": "https://www.cooperativa.cl/noticias/pais/politica/congreso-despacho-reajuste-del-sector-publico-con-bono-infantil-y/2026-12-22/153819.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "Por unanimidad, el Senado aprobó este martes el informe de la Comisión Mixta que resolvió las diferencias surgidas durante la tramitación del proyecto de ley que establece el reajuste general de remuneraciones para los trabajadores del sector público, además de conceder aguinaldos y otros beneficios e incorporar diversas disposiciones misceláneas.\nCon esta votación, la iniciativa quedó completamen",
-      "categorias": [
-        "Presidente",
-        "Partidos políticos",
-        "Senadores",
-        "Diputados"
-      ],
-      "fecha": "2026-12-22T18:38:19+00:00"
     }
   ]
 }
