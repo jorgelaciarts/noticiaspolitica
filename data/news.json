@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-28T03:16:59.521554+00:00",
+  "actualizado": "2026-12-28T03:31:39.565172+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Cadem: 92% desaprueba gestión de Anglo American en el Río Mapocho y 77% rechaza labor y gestión de Kast",
+      "link": "https://www.cambio21.cl/politica/cadem-92-desaprueba-gestion-de-anglo-american-en-el-rio-mapocho-y-77-rechaza-labor-y-gestion-de-kast",
+      "fuente": "Cambio21",
+      "region": "Nacional",
+      "resumen": "En esta jornada se dio a conocer la última encuesta Cadem, centrada en la crisis ambiental desatada por la mina de Los Bronces que contaminó el río Mapocho y donde el 92% evalúa mal la gestión de Anglo American, 81% considera que la emergencia no está controlada y 77% desaprueba la labor o gestión de [&#8230;]\nLa entrada Cadem: 92% desaprueba gestión de Anglo American en el Río Mapocho y 77% recha",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-28T03:09:28+00:00"
+    },
     {
       "titulo": "Kast salió a defender la gestión del Gobierno ante la grave crisis ambiental: “Tenemos que encontrar la solución” y “El responsable tiene nombre y apellido”",
       "link": "https://www.cambio21.cl/pais/kast-salio-a-defender-la-gestion-del-gobierno-ante-la-grave-crisis-ambiental-tenemos-que-encontrar-la-solucion-y-el-responsable-tiene-nombre-y-apellido",
@@ -359,6 +370,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-27T15:34:22+00:00"
+    },
+    {
+      "titulo": "Seguridad vial, incendios forestales y Los Bronces: las tres reuniones que liderará el Presidente Kast este domingo - Radio Pauta 100.5",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQlVEOXJyV2pmQ1RJM0swb3VNOUNDcGhLLUx4UDQ2UUgzOEtXVE1id1Q2dlFYUkx2QWIzRkNBSWl2eHRURkpwMVhXR2ZndUJTODNhdHpfcHh0NTlQOV9WNDJtVGFqRDlROERnVTllaDhrOG04M2NWRjJ5QnBLdWRNNjZldjMxNEZfME1wUGRVYS1GZ292SE5SS2ZJbHNDeG41UTRrSGNyd2tQSktHbUlDRVgyRFNTa0pZRHRSS0NhWWtGZEFIY2RDaXAySWlDX2tueW1OcEItZmlSQ3o2Y1Y5MFh3cU91eHI0U1Fpa3RKVl8?oc=5",
+      "fuente": "Pauta.cl (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Seguridad vial, incendios forestales y Los Bronces: las tres reuniones que liderará el Presidente Kast este domingo&nbsp;&nbsp;Radio Pauta 100.5",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-27T15:20:14+00:00"
     },
     {
       "titulo": "«Cable Chino», bencinazo, crisis económica, de seguridad y ambiental: las polémicas que marcaron el gobierno de Kast este 2026",
@@ -5588,28 +5610,6 @@
         "Senadores"
       ],
       "fecha": "2026-12-22T13:20:07+00:00"
-    },
-    {
-      "titulo": "«Chile está de vuelta», dijo Kast en la ONU: tres meses después, el Mapocho contaminado por Anglo American da la vuelta al mundo",
-      "link": "https://www.elciudadano.com/medio-ambiente/contaminacion-mapocho-anglo-american-kast-prensa-internacional/12/22/",
-      "fuente": "El Ciudadano",
-      "region": "Nacional",
-      "resumen": "El Ciudadano\nMientras el Gobierno de Kast promocionaba la minería chilena ante inversionistas internacionales, la contaminación del Mapocho terminó llevando a Anglo American a los titulares de la prensa de cinco continentes\nLa entrada «Chile está de vuelta», dijo Kast en la ONU: tres meses después, el Mapocho contaminado por Anglo American da la vuelta al mundo se publicó primero en El Ciudadano.",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-22T13:12:58+00:00"
-    },
-    {
-      "titulo": "“Son un Gobierno clasista”: Jeannette Jara arremete contra Kast por debate sobre las 40 horas - ADN Radio",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXZJMUVBQzIxYUZqYUJzOUlZWkNES0hjU1h2VVR1dGt1VmU3UXJIZWVzdHVKQ0VfdlF4YW9CNFFFYjVkN2FYazZNMjY5ZE02TmNKclUwbEhHNFJSQmJoWUt2dVpxMWs0Y0kzOU5HVFRWT3hxZ0Q1SlRfdjNLaElfVmZvMzIxUFBuNWVObmV6YklfaWJSa01EQmpkYkthQUM0YzNPN1ljYVhEY3Mwbk81Z0laVDd4Q0lieWV4V3B4ZzFZSGxF0gHYAUFVX3lxTFBqRWtDLS1ERFVwcTZYZTRDQjlHOVU3dEk5WFhnTUhReXE1Rkw0azlQRklGalh3bkprVmo2TVVCMndEWDhpckNna3NrSERBUlA3djIyRU5xVEVoWE9xNmotamI1S3VpX2pDSS1ISnY5aHBkckZOaUFERlM4dGhFSjBfMGpTSkN6SzI0cFoxYUpHODV0WHB6ckRmY2tsbGZleUtLczY1TVk2dWtTenRDbVBUWTJlZmdFMjhqMFpTZWhjQl81VzA0dVp3ckctYkdKWnVrbXQwNldKSQ?oc=5",
-      "fuente": "ADN Radio (vía Google News)",
-      "region": "Nacional",
-      "resumen": "“Son un Gobierno clasista”: Jeannette Jara arremete contra Kast por debate sobre las 40 horas&nbsp;&nbsp;ADN Radio",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-22T13:12:41+00:00"
     }
   ]
 }
