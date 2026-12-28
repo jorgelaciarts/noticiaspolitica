@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-28T19:46:47.792896+00:00",
+  "actualizado": "2026-12-28T20:01:29.343344+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Kast le dice no a reunión del Escudo de las Américas y Gobierno descarta participar en ejercicios militares contra países latinoamericanos",
+      "link": "https://www.cambio21.cl/politica/kast-le-dice-no-a-reunion-del-escudo-de-las-americas-y-gobierno-descarta-participar-en-ejercicios-militares-contra-paises-latinoamericanos",
+      "fuente": "Cambio21",
+      "region": "Nacional",
+      "resumen": "El Presidente José Antonio Kast no participará en la próxima reunión del Escudo de las Américas, iniciativa impulsada por Estados Unidos que convocará a distintos mandatarios del continente este martes 29 de diciembre en Mar-a-Lago. Así lo confirmó el ministro vocero de Gobierno, Gonzalo Arenas, quien también informó que La Moneda evalúa enviar a un [&#8230;]\nLa entrada Kast le dice no a reunión d",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-28T19:56:00+00:00"
+    },
     {
       "titulo": "Pesca artesanal lleva propuestas frente a «El Súperniño»",
       "link": "https://www.elciudadano.com/actualidad/pesca-artesanal-lleva-propuestas-frente-a-el-supernino/12/28/",
@@ -35,6 +47,18 @@
         "Diputados"
       ],
       "fecha": "2026-12-28T19:03:34+00:00"
+    },
+    {
+      "titulo": "Bancada republicana busca cerrar flanco y saca al diputado Kast de comisión investigadora de Los Bronces - La Tercera",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcWpmeXVwX2E3Q3Z0TmxESjEzOWdFdWlZclVBTUg3bHM3d21ueEVWaF9IWEdDdUVkbXBGenpIS3BtTGl1a2FBWnBJTHV1eEY0QkQ2UHpUTGYybWRNTmo1SExJcUUtUDRVUmFVSEo4dEdnQXF6bE5Ia0R1NHdMSy1DQWVBMm10U3FJRGpqbC1mMTdZN2t4OHZ3bXljM3R1Q2NFUWhvaWtGdFVwLUY2SGdYZ0J0STh6RXhIbnpVV3N6OFRRYjYzaUNyc3hOWmRGb0RjZFpFcnZqXzQzUVVNRkQ4cXBR?oc=5",
+      "fuente": "La Tercera (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Bancada republicana busca cerrar flanco y saca al diputado Kast de comisión investigadora de Los Bronces&nbsp;&nbsp;La Tercera",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-28T19:00:00+00:00"
     },
     {
       "titulo": "Bancada republicana busca cerrar flanco y saca al diputado Kast de comisión investigadora de Los Bronces - La Tercera",
@@ -5585,28 +5609,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-23T06:15:23+00:00"
-    },
-    {
-      "titulo": "Alcalde (s) de Coronel por ausencia de Boris Chamorro: \"Tenemos que dar continuidad al municipio\" - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPYWVubHFDSHg4Q0xqUDhXeWdraHlmTFJFd2hkcVB2b0tsdmZpN0tXVHhZT2dfemRucmhQcTYxQ1hTTjFBRXhaYnUyMkNIZGdRTFpYNU9oR05fRG5aTnZDMHJFZHJJNU1mRWJuaGczckllYXYyWW5Rdy1ncXZDYVRISTg3bEg2SXhoa2Z2azc2OURGYWdjdmxsZ2Q4TmZiM0otVE5LRHh4QUdyYmhidERySUpjNGRncDJSQVFZM25YMHZmZ1NOeTl4eloxV3cyNkE2S1I2UmhRRnFlQmNpZkhDTnpSd3hPMlFLVkpPZEpKRHRjZmo0R1lVckxjbnIxU2xfYVBj?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Alcalde (s) de Coronel por ausencia de Boris Chamorro: \"Tenemos que dar continuidad al municipio\"&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-23T04:00:09+00:00"
-    },
-    {
-      "titulo": "Kast aborda críticas por viaje a Visviri en medio de emergencia en la RM: “Algunos se preguntan ¿dónde está el Presidente? Ocupado, con los problemas de la nación” - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOUExBOURqUnF6cjV1VGU0OVc1NEktYl9HU0YxUHZfbllaVTA3b2w2WkdsTEp1c0NSeEtGZGx2N2VTTVVISm9mdzJ3a0JrYk1CU3k3WWZNWXBFQmxiczcwWTBWdXpGTWZObVlubnVVVlFhM0plTEZLSldQZmJ4V1NmZGYxOGNXcUNoR0NaVGJ1RTM3aG0tNGVvaVByQ2xzUkJtMTZZY0N5eWFXcVM5YWVETFVyel9QejhhVkp0enlCY3lqNmRmTmhEVGhiNExtQ2VudlJWbHJtQm1WOXFqMHNqcVFTaGlHaDZPVU9TNzVMOW5KcHJEbnMtTE1JaWFUS0s3eVBFdHhaQTlnRTV0SzVfM19wdlBZSVY2MUQ5OE1NcTBHN2h2NFo4Ng?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Kast aborda críticas por viaje a Visviri en medio de emergencia en la RM: “Algunos se preguntan ¿dónde está el Presidente? Ocupado, con los problemas de la nación”&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-23T03:20:19+00:00"
     }
   ]
 }
