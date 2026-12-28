@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-28T04:50:29.047864+00:00",
+  "actualizado": "2026-12-28T05:02:03.312827+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Editorial Cambio21. El juicio ciudadano ya está hecho: El gobierno no tiene credibilidad ni confianza",
+      "link": "https://www.cambio21.cl/opinion/editorial-cambio21-el-juicio-ciudadano-ya-esta-hecho-el-gobierno-no-tiene-credibilidad-ni-confianza",
+      "fuente": "Cambio21",
+      "region": "Nacional",
+      "resumen": "Se va el año 2026 y en la ciudadanía hay molestia, decepción, ira ya acumulada por años, porque “los viejos y nuevos problemas” no se resuelven por quienes llegan a gobernar cada 4 años, que prometen “el oro y el moro” en las campañas electorales y nada se ha cumplido. Al contrario, el país retrocede [&#8230;]\nLa entrada Editorial Cambio21. El juicio ciudadano ya está hecho: El gobierno no tiene c",
+      "categorias": [
+        "Elecciones"
+      ],
+      "fecha": "2026-12-28T04:26:30+00:00"
+    },
     {
       "titulo": "Cadem: 92% desaprueba gestión de Anglo American en el Río Mapocho y 77% rechaza labor y gestión de Kast",
       "link": "https://www.cambio21.cl/politica/cadem-92-desaprueba-gestion-de-anglo-american-en-el-rio-mapocho-y-77-rechaza-labor-y-gestion-de-kast",
@@ -5599,17 +5610,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-22T13:49:24+00:00"
-    },
-    {
-      "titulo": "CDE se querelló contra ejecutivos de Anglo American: imputa entrega maliciosa de información",
-      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/cde-se-querello-contra-ejecutivos-de-anglo-american-imputa-entrega/2026-12-22/104615.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "El Consejo de Defensa del Estado (CDE) se querelló contra los altos ejecutivos de Anglo American Sur, acusando -entre otras cosas- una entrega maliciosa de información incompleta respecto de las descargas de contaminantes desde la mina Los Bronces hacia afluentes del Río Mapocho.\nSegún consigna Emol, la acción legal interpuesta ayer lunes apunta al gerente general de la faena, Felipe Rau, y a la g",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-22T13:46:15+00:00"
     }
   ]
 }
