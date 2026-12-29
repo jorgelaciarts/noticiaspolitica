@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T00:01:38.568351+00:00",
+  "actualizado": "2026-12-29T00:16:21.163941+00:00",
   "total": 500,
   "items": [
     {
@@ -12,6 +12,17 @@
         "Gobernadores regionales"
       ],
       "fecha": "2026-12-28T23:47:29+00:00"
+    },
+    {
+      "titulo": "Cámaras, luminarias y patrullas: avances en seguridad que destacan alcaldes del Limarí - El Día",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNGFhWFVuZjN3M3d5TGV3M21MU0w5b0dPTzBYMkU2OFVHUnZRR3oxRmVuS0tPcXRfdlV4bG9GeXZXRF9yblp4Qm9Tb3hlQmFSdmdma2t2MEp3bWZCN0VJS1N0SkNvZm92Sk9XSmtpQ1ZDQ2ZUcWlZX3ZLdDUxZlJhUmZZQVpHRDRPT0VRVDlWTGFrOG1za1VDTWY4SXpBT0lheW5Sd3RVSFFkQW5hNmZxejQtakkyM3puNFpaZXVJN21aTGZVZTBXZGYwNENkLW1LSWNTZnN1Zw?oc=5",
+      "fuente": "El Día (La Serena, vía Google News)",
+      "region": "Coquimbo",
+      "resumen": "Cámaras, luminarias y patrullas: avances en seguridad que destacan alcaldes del Limarí&nbsp;&nbsp;El Día",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-28T23:46:52+00:00"
     },
     {
       "titulo": "Caso SQM golpea elección interna de la UDI: dan 3 días a Alessandri y Longueira para defender su lista - BioBioChile",
@@ -1552,6 +1563,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-27T18:00:06+00:00"
+    },
+    {
+      "titulo": "poduje anglo american gobierno kast - La Segunda - La Segunda",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWVNPMFNXRVZvMFFDNGVrOXB3RHdkZ3IzbW9jMHM5YWZGWVFoQzlnRFgzZ1ItMnpyZFZVY3MyTVI5V2tMaEZTV2RFRHBwXzZmeU5hZGZwU0RuRnVjZUJpTEFFNm9maVNUTXdrbWhxaGxZTGFkcEhzY0F4dExMSFFqSGs2UVc0V0RlV0QzT3lXN3BwNnQ3VjhWQVltWQ?oc=5",
+      "fuente": "La Segunda (vía Google News)",
+      "region": "Nacional",
+      "resumen": "poduje anglo american gobierno kast - La Segunda&nbsp;&nbsp;La Segunda",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-27T17:49:34+00:00"
     },
     {
       "titulo": "Otra encuesta muestra el absoluto desplome de Kast: Baja al 15% por las crisis medio ambiental. 76% dice tener “nada de confianza” con el cambio de gabinete",
@@ -5588,28 +5610,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-23T13:54:46+00:00"
-    },
-    {
-      "titulo": "Kast responde a críticas por su agenda en medio de crisis de Los Bronces: “Estamos ocupados con los problemas de nuestra nación” - El Día",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeS12bDUwb3Foem40VDhLX1R5MzByRXNSdFk5VDBNX19VQUdFcUFCTFRlb1hOblNhMEo2cDJHTmc3YkZ5U2hPZUg3TTU0SlNGZVdEaVZ4YWlPWm13TnpGWWh5LVpoNTF5VnJudDg2WFRFZUt5Mm1zUHBWYmZtbHJKVDlITEVIWDFGS2JIRXJuNW43UG96UTVKUEhPb2dXanhXZGVVQV8ybng2WmdETWVHSml3elkzNHhPczY1TGlWdUF3cVF5UHVvM1JpUEtubmZ4cDdhc0hwbzdtdG96Tl9hSlM2Wl85ZEdvZUhQdA?oc=5",
-      "fuente": "El Día (La Serena, vía Google News)",
-      "region": "Coquimbo",
-      "resumen": "Kast responde a críticas por su agenda en medio de crisis de Los Bronces: “Estamos ocupados con los problemas de nuestra nación”&nbsp;&nbsp;El Día",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-23T13:49:31+00:00"
-    },
-    {
-      "titulo": "Tras petición de renuncia de Toledo: Moreira emplaza a parlamentarios oficialistas a definir su lealtad al Presidente Kast - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZ3YwemhCTmx2ODY2RGw4ekNHZ2hWWjAySWFpN3NSczF5RjBFdzdnaDk0U19jSHczX1dVVFVfdko1eGlOam5lMFhvX3VVRE9FQ0otcEVfQ3NyRFlqUWdJRjFrLVpqZUZHWlFPdFFhOGpfemE2b0Y5QWd1bnZKVC1DY0JjdDdKQ0k5WnIzb2RYcHBwWXZVb2p6YWFwVFFtcW94S1JmcWkwN2sxRWJsNFJLdnlBYnJQTjJNZk5RMHNJM0lrMnlJQWJnVFRmelBFU0VjZkpBblBrbmdYQTNxUlJybUxvb096RC1tUWZGeUxYcTlqRWFMUHIwWA?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Tras petición de renuncia de Toledo: Moreira emplaza a parlamentarios oficialistas a definir su lealtad al Presidente Kast&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-23T13:48:28+00:00"
     }
   ]
 }
