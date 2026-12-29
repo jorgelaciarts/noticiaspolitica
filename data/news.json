@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-29T15:46:38.375956+00:00",
+  "actualizado": "2026-12-29T16:01:40.583314+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Columna de Pablo Carvacho: Kast y la duda",
+      "link": "https://www.theclinic.cl/2026/12/29/columna-de-pablo-carvacho-kast-y-la-duda/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "Pablo Carvacho escribe sobre las decisiones del Presidente José Antonio Kast en su primer año de Gobierno. De las dudas y la soberbia.\nThe post Columna de Pablo Carvacho: Kast y la duda appeared first on The Clinic.",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-29T15:52:46+00:00"
+    },
     {
       "titulo": "Ministro de Energía acusa negligencia de Anglo American por contaminación del Mapocho y defiende reacción del Gobierno",
       "link": "https://www.cambio21.cl/politica/ministro-de-energia-acusa-negligencia-de-anglo-american-por-contaminacion-del-mapocho-y-defiende-reaccion-del-gobierno",
@@ -5602,17 +5614,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-23T16:30:00+00:00"
-    },
-    {
-      "titulo": "Enap: Kast despide a Cristián Muga por caso Anglo American - Ex-ante",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWXVHaE0wODlnVjJ1cDk1dXVTQkV5UnFGdmpRS19MUW42c1hCZmRzaDdqUmFMbFlkcHBocHpucUtza2ZvclBhLUFuVjRlaWdGNFVGVVV3bE44VGQtZk5mNWpPNmNsZWlRdW5ZalJFMGRiSzRZT3FIcmpYYUM0TEZHUw?oc=5",
-      "fuente": "Ex-Ante (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Enap: Kast despide a Cristián Muga por caso Anglo American&nbsp;&nbsp;Ex-ante",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-23T16:29:00+00:00"
     }
   ]
 }
