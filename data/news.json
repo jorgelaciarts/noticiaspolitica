@@ -1,7 +1,20 @@
 {
-  "actualizado": "2026-12-29T13:01:32.790152+00:00",
+  "actualizado": "2026-12-29T13:16:40.603516+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "\"Un hilito\" de contaminación... Lo que dejó el primer día de la comisión investigadora Los Bronces",
+      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/un-hilito-de-contaminacion-lo-que-dejo-el-primer-dia-de-la-comision/2026-12-29/094557.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "Con dos sesiones -a las 13:00 y 17:00 horas- comenzó el lunes el trabajo de la comisión especial investigadora instalada en la Cámara de Diputadas y Diputados para indagar las responsabilidades políticas en el desastre ambiental generado por la mina Los Bronces, de la empresa Anglo American, que afecta al Río Mapocho.\nLa jornada no estuvo exenta de polémicas: el ministro del Interior, Claudio Alva",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-29T12:45:57+00:00"
+    },
     {
       "titulo": "Ignacio Walker critica declaración del Gobierno de Chile por ataque a Cuba: “Fue tardía, fue tibia” - Radio Agricultura",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObGo0OFU0UG4waGJfLU1SVXZhSTZJX2JzQWpqT2Z6VTRYVUtzZ3lTNEVDeTF4dU9LcUc2WElVTmFLdXBVczBPZTNNNC1WZkU3T2pNTEx6bGxNUm9XR29hSUlnbngtejh4enRoaWpmeE9UVDFiU0NWNjY1SW56YkpVbS1tMzMyUUVQWlpBbGV4cWFQb2xJZTNqRlFyWmlTbU8tREN1X0N6SXJLeDRlaF9PY1paX3FDeFUtZU1IUUZlMEV2Smo1WXpVNmxDLVI3R1FKXzlMUzRhZGxaR0dMNlRoN0JIaEZraFRSa2JVT18wWlpTUQ?oc=5",
@@ -5599,19 +5612,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-23T15:48:11+00:00"
-    },
-    {
-      "titulo": "Kast pidió renuncia a presidente de ENAP por sumarse a defensa de Anglo American",
-      "link": "https://www.cooperativa.cl/noticias/pais/judicial/ministerio-publico/kast-pidio-renuncia-a-presidente-de-enap-por-sumarse-a-defensa-de-anglo/2026-12-23/123916.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "El presidente del directorio de Empresa Nacional del Petróleo (ENAP), Cristián Muga, se sumó esta mañana al equipo de defensa del CEO global de Anglo American, Duncan Wanblad, en el marco de la investigación penal por los vertimientos que provocaron la contaminación de la cuenca del Río Mapocho y su afluente, el estero San Francisco.\nLa situación generó cuestionamientos debido al doble vínculo de ",
-      "categorias": [
-        "Presidente",
-        "Diputados",
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-23T15:39:16+00:00"
     }
   ]
 }
