@@ -1,7 +1,65 @@
 {
-  "actualizado": "2026-12-29T20:16:28.860318+00:00",
+  "actualizado": "2026-12-29T20:31:34.710241+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Municipalidad de Santiago instalará reja de dos metros para cerrar la Fuente Alemana tras vandalización",
+      "link": "https://www.theclinic.cl/2026/12/29/municipalidad-de-santiago-instalara-reja-de-dos-metros-para-cerrar-la-fuente-alemana-tras-vandalizacion/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "Tras la vandalización que sufrió el monumento en la última protesta ambiental, la municipalidad determinó instalar una reja alrededor de la fuente. La próxima semana se publicará la licitación para concretar el cierre perimetral de esta, que implica una inversión de $50 millones. \nThe post Municipalidad de Santiago instalará reja de dos metros para cerrar la Fuente Alemana tras vandalización appea",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-29T20:22:26+00:00"
+    },
+    {
+      "titulo": "Orrego insiste en declarar Estado de Catástrofe por derrames de Los Bronces y advierte que la emergencia ambiental aún no está controlada",
+      "link": "https://www.cambio21.cl/politica/orrego-insiste-en-declarar-estado-de-catastrofe-por-derrames-de-los-bronces-y-advierte-que-la-emergencia-ambiental-aun-no-esta-controlada",
+      "fuente": "Cambio21",
+      "region": "Nacional",
+      "resumen": "El gobernador de Santiago, Claudio Orrego, volvió a presionar al Gobierno para que declare Estado de Catástrofe frente a la emergencia ambiental que afecta al río Mapocho por los derrames de la mina Los Bronces, de Anglo American. La autoridad regional advirtió que la contaminación todavía no está controlada y pidió al Ejecutivo utilizar todas [&#8230;]\nLa entrada Orrego insiste en declarar Estado",
+      "categorias": [
+        "Gobernadores regionales"
+      ],
+      "fecha": "2026-12-29T20:20:34+00:00"
+    },
+    {
+      "titulo": "Lautaro Carmona (PC) y diferencias en la izquierda sobre Cuba: “Estamos disponibles a hacer un intercambio acerca de su connotación democrática”",
+      "link": "https://www.theclinic.cl/2026/12/29/lautaro-carmona-pc-y-diferencias-en-la-izquierda-sobre-cuba-estamos-disponibles-a-hacer-un-intercambio-acerca-de-su-connotacion-democratica/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "El presidente del Partido Comunista cuestiona la declaración del Gobierno tras el bombardeo de Estados Unidos a Cuba y acusa al Ejecutivo de subordinar su política exterior a los intereses de Donald Trump. Asimismo, advierte sobre los riesgos de que la ofensiva estadounidense se extienda a otros países de la región y plantea que Chile debe marginarse del Escudo de las Américas. Respecto de las dif",
+      "categorias": [
+        "Partidos políticos",
+        "Senadores"
+      ],
+      "fecha": "2026-12-29T20:19:24+00:00"
+    },
+    {
+      "titulo": "Lorena Pizarro y Nelson Venegas piden a Kast retirar a Chile del Escudo de las Américas tras ataque a Cuba - CNN Chile",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRUpOMm93cUZWcEJUc1h6S1ZDTzZPcUMzUWFDSG5kQ0diZGdTY0J6Nl9SMFhLQzcyNHozSVBGNDdGU2FqWUgtQy1zcFJ1Rm5IOFYyMlE2aGFpZEhBVWc2ektpQk83ZVphZWhKUURBNHZnMF9fVmJvUFZUOW9mZ1VWR25NaC1LYkVuWUlyemMwcTAyS0dGdlEtMG9PTVl3TW5ITFE?oc=5",
+      "fuente": "CNN Chile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Lorena Pizarro y Nelson Venegas piden a Kast retirar a Chile del Escudo de las Américas tras ataque a Cuba&nbsp;&nbsp;CNN Chile",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-29T20:18:59+00:00"
+    },
+    {
+      "titulo": "Kast invitó a Boric y Bachelet a viajar juntos a Brasil para la asunción de Lula",
+      "link": "https://www.cooperativa.cl/noticias/pais/presidente-kast/kast-invito-a-boric-y-bachelet-a-viajar-juntos-a-brasil-para-la-asuncion/2026-12-29/164936.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El Presidente José Antonio Kast invitó a los exmandatarios Michelle Bachelet y Gabriel Boric a acompañarlo en el avión presidencial rumbo a Brasil, para asistir a la ceremonia de asunción de Luiz Inácio Lula da Silva, programada para el próximo 5 de enero de 2027.\nSegún informó La Tercera, el Mandatario contactó a ambos expresidentes hace algunas semanas, luego de conocer que recibieron invitacion",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-29T19:49:36+00:00"
+    },
     {
       "titulo": "De comunistas a PDG: Concejales de comunas sobre el Mapocho convocan a asamblea birregional por la cuenca - El Desconcierto",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdER2X0lZWjBDN1VQZTRzamF5UUd4bzNnRmlsc0ZxZlR3T0JZeGhzazJGRFdpUExvRjZsbndXZ3o4d1FpMGZQbFl0OHRnYVVoVHpldWZ5WkNvSGtnOGl1R3E1enQ0RUZTcnlDSlNnTEFNam9OOTJmRXlqem9RekdCdVdsUlNGNEtvbWw2WHd3Q242TF9ud1YwLWVEcUtBZUNKdnhxSGJ4NDU5SlN6Vmg5bkRYTXJyOURJS1hnTEtnUWx3NDB3SFJISmxuUWp0ZFZCejdZ?oc=5",
@@ -13,6 +71,28 @@
         "Concejales"
       ],
       "fecha": "2026-12-29T19:37:00+00:00"
+    },
+    {
+      "titulo": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba - El Mostrador",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOci1vd0puN2kzVkpFbFRvMmN4UFlHNVJ2SThpLTNJVGJHRHlmbGdUY0REWW9RUWRzODRwOUdrOVZrWjRaVnlvaUk0dXc0TWp2anVkZUFWNHhmRk1NUVltaFFEVGFaN3k5Ym5LTXJDV3lHMTRUYjZzVXIwSHdZNF93SEMzZE5mYkxuZW12eFdOQjBIRmJnbzRQbE5oTDJfYlFKYWZxQThrb3k4TzVZRXN4U0N3MWtHNEVJcVdwRFVOVEViU2prYUp6WlpzUkxaa0FJSWEyRllB?oc=5",
+      "fuente": "El Mostrador (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba&nbsp;&nbsp;El Mostrador",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-29T19:27:32+00:00"
+    },
+    {
+      "titulo": "Presidente Kast nombra a Andrés Roccatagliata como nuevo presidente de ENAP - La Tribuna",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNUsyeThoS2MxdWR1Zk1GZXc5b09KVl9jMFViekNQeGxjcUVLLTFDbDFTYWI2Rk93WHAybVRmT0cxR2FEb1B3NUpDRTE1UWhxTHpQYm1Nb2hCM2RDaURJVVdSUW5IOU9fWkJVSzNPYy1GbTlTazQwZFA4NDZUSHBkU3h3cTBjUV9QR1NBMEdteXZwOXJIRUVtck01X3Bwb3VWUGhwV201WGtwMExwajNLR1lmdW5Dd2YxSWM2S2JXczU0RUnSAcsBQVVfeXFMTjZjVGRTQkMwZkE5di1UQVZEOFdUekRPZUgtekd6NUpyN0M3aHRVNlU0cjR5a0Z6enZnd0ZXOWc4TUxOM2szdk0tREtZTWFNV1Rrel9iRHBneERYc3N3OVcyNG56VzVxY0NRaGNKajdadmFmcFNiX2RFZVBLdnZTcmxlZmFadkhVOTczZjBLWl9MdkR0TEdFLU5ZYnVtZkNSNmhDV1BFMHl1WFpzSkozSk1OVkNaejdEMW8tR1hVZlFGR25odHhVc1RCLVk?oc=5",
+      "fuente": "La Tribuna (Los Ángeles, vía Google News)",
+      "region": "Biobío",
+      "resumen": "Presidente Kast nombra a Andrés Roccatagliata como nuevo presidente de ENAP&nbsp;&nbsp;La Tribuna",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-29T19:18:54+00:00"
     },
     {
       "titulo": "Kast cierra 2026 con fuerte desgaste político y apuesta por la recuperación económica - Diario Tiempo21",
@@ -5537,86 +5617,6 @@
         "Alcaldes"
       ],
       "fecha": "2026-12-23T22:40:37+00:00"
-    },
-    {
-      "titulo": "Concha y Chandía volvieron a marcar distancia en una votación que incomodó al oficialismo",
-      "link": "https://ladiscusion.cl/concha-y-chandia-volvieron-a-marcar-distancia-en-una-votacion-que-incomodo-al-oficialismo/",
-      "fuente": "La Discusión (Chillán)",
-      "region": "Ñuble",
-      "resumen": "La alineación oficialista volvió a mostrar fisuras en la Cámara de Diputados. Esta vez, frente a la crisis ambiental provocada por las descargas contaminantes de Anglo American al río Mapocho, Sara Concha (Partido Cristiano) respaldó la solicitud de renuncia de la ministra de Medio Ambiente, Francisca Toledo, mientras Carlos Chandía (RN) optó por abstenerse. Dos [&#8230;]",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-23T22:40:19+00:00"
-    },
-    {
-      "titulo": "La fake news de diputada del PDG que informó \"renuncia\" de ministra Toledo: atribuyen error a asesora - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNV0VoSk1LbnI5TU5rOVY4WnBhajRPTV9jVEJQY3ZUeTNMQUlhcnFweWk5X19OVUhXb1p6dEdQVkozNkc2VEp0WW8tcVFZYkJSTlVhT3U0amdLMk1MTEZGSkdrczdoRjB0SjV5UFk4MFRQb19yeUhNTG1MX2hrcGItTG9TSjIwV01NUkp1SFV3dkhoYlBLWlIyb2RQNVlVbzNEOTRBN2ZhSC1jSVhMc2JEbTFTT1c2b0xoSFhESDB3RUV2TE5hX09WaHNGZ1poMmxwUG44aHI2dFhkM0xBcGJlelVxTF9MSlJNcFhoVzFueElmYWtWOGxBVkRn?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "La fake news de diputada del PDG que informó \"renuncia\" de ministra Toledo: atribuyen error a asesora&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-23T22:29:22+00:00"
-    },
-    {
-      "titulo": "Crisis del Mapocho: alcaldesa de Las Condes emplaza al Gobierno tras muerte de aves y peces - El Mostrador",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZm9Qdy1xUFZUbk5ubVNBODVVZjFOWWs3MU1PZnBzaG5VODNocEE1alRQdHc1bDNEbDUwY3drTUkwNE42dU56RS01RHVJYjdMRmZyS2RLY2otNWV1bU5YRGI5R1BZY3F5a2x4dWROSVc4VEVycUZkZ0xGWlZ1cmpHbDRKTHdKUEktVmxBR2VBdlVjaG83dUFSNE9GQmxLY3FDc1FEMUdPY1FWNTF5d0NZWWJxR3h5TG1xUHNneFlJdFJobDZGTGlVaVVva3hHSk9ESFN2TkxpTklrTjQ?oc=5",
-      "fuente": "El Mostrador (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Crisis del Mapocho: alcaldesa de Las Condes emplaza al Gobierno tras muerte de aves y peces&nbsp;&nbsp;El Mostrador",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-23T22:14:18+00:00"
-    },
-    {
-      "titulo": "Peces muertos en El Monte: alcaldesa acusa \"poca y nada información\" del Gobierno y contrasta con club de golf - El Desconcierto",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSldxcDQ2MUMwcUY2Um44akFla2VnS1FPSGFUa1E5TTZCSHVTVHQzTi0wbHc3LUZNQ0NKTmw1a2w4b2dMaGtsa2JkUGhUdE5SdkdSMFVYUjBfVTVNV0QzTjU2SUh3S0JNNXEtM2xyd1NlaWViN3BreGJkUHUzd0xWemNkYm1GdGxRZ3dmcnJsVE1PQ1dpdDFYaEJleGd3WXNqc0tCY0phSXc0WGtVOGl1RFN4dWFSQV8tcHhleWxfY25McmdEeUJOQ1F6RVYySnBXbnF5eHJlMjRHQzQ?oc=5",
-      "fuente": "El Desconcierto (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Peces muertos en El Monte: alcaldesa acusa \"poca y nada información\" del Gobierno y contrasta con club de golf&nbsp;&nbsp;El Desconcierto",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-23T22:10:19+00:00"
-    },
-    {
-      "titulo": "Del club de golf a los peces de El Monte: alcaldesa critica trato desigual al mundo rural por contaminación del Mapocho - El Desconcierto",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcTRJc1A4LTBYblRoNHhyY0NRSmdFY3JyY0xWNklXbmxROWhxZGJnSEsxS0pENkF2NTFKb2JsdVR0Q2gwdFpFNmdGdWNiVnZ0bkFnbU45Y2hGM2ZDU3ZqZTZMVC04NmZTcnE0d2FqTEdNd1h0aE1rV3Z0cHhJbTk5SDNQOFhfUS13NzRzZmFJLVRzZXdqd3BkSjR0YUxtX0V2RVZaSUsxbUpOR0ZUSHFWYXc0Zlp6LWdJcFdPaVh1Z2JkbmkwWWN3X0hweUMwX3FoWnptVEJMX0YtcU52U2wweE52NjR5cEk?oc=5",
-      "fuente": "El Desconcierto (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Del club de golf a los peces de El Monte: alcaldesa critica trato desigual al mundo rural por contaminación del Mapocho&nbsp;&nbsp;El Desconcierto",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-23T22:10:00+00:00"
-    },
-    {
-      "titulo": "Diputado Cristián Araya presidirá comisión investigadora por Los Bronces y anuncia citación a ministros - Radio Agricultura",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcnZJZlNfNV9NaXF5M2RVbzBwbVRrWVhPdXIzcHhsX2t2eF9Ca2VlTm1Vb25UYUFOZmliMzRuT3JQVXA2aUxJNkFYQmVXQS11d05LYm9KdzZzVFY4U3M3YWNqZkktbnNTNC1TQ2ZwQVkwUE9BalU2Y1NUUWFBYzA1TGt1UUtRQ2hteXlxWVRoTzJtdncyZnJlX3FIeG83cFRFeDE2VlJGamUyaVlkc1FscDNzblNmRXY2c1ZoTGluOExJeVVzQm1tdXJlZjdHdWJnTEtqVTJDQU1PaTZLb2pYU0dEdGowWnZvTXBFSnI1V2d4ci1tOXc?oc=5",
-      "fuente": "Radio Agricultura (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Diputado Cristián Araya presidirá comisión investigadora por Los Bronces y anuncia citación a ministros&nbsp;&nbsp;Radio Agricultura",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-23T22:00:12+00:00"
-    },
-    {
-      "titulo": "Diputado Araya: “José Antonio Kast, que decía chao guías ambientales, tiene que partir por comerse sus palabras” - Universidad de Chile",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUElHcmN2RkpnUkcycC14UVM1WG1pR3VpS0NLaHZfSkUwVjgyMmw1Zndsbnl1TEJSdWV0ZThScm01M1Jxa1p4cHhpSUtMSUFBWG9kWEhvSmt4Zm1BZk1FR1ZkT3hTVjI0ZFhlYzR5c0dYTkJRem5jTlpiVEh0ZVNXZlRkQUp1RFlIUEFYZjh1eTJONlV0S2k3Z002RERaLUk3SWV4STktVWp4Y19aWHpzMC1zTUxfdDVIQThLcXJUNFpkQWVVb3hOcG9ZNHR0b1VMeXBFZ05KWEJ3a2M?oc=5",
-      "fuente": "Radio Universidad de Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Diputado Araya: “José Antonio Kast, que decía chao guías ambientales, tiene que partir por comerse sus palabras”&nbsp;&nbsp;Universidad de Chile",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-23T21:46:21+00:00"
     }
   ]
 }
