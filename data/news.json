@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T09:46:32.520772+00:00",
+  "actualizado": "2026-12-29T10:01:36.724393+00:00",
   "total": 500,
   "items": [
     {
@@ -45,6 +45,17 @@
         "Senadores"
       ],
       "fecha": "2026-12-29T08:17:48+00:00"
+    },
+    {
+      "titulo": "Entre Trump y China: el incómodo equilibrio de Kast tras el ataque a Cuba - El Mostrador",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMUo3eWxOWDRQaGUwdFdJTGxfT1RYRVo2by1ERVpONWUwSFcwV3NJZk55emQzQTJDMWoxTUVpUGVNNjk2RV80aWx2UV9MQjlCOFlFZlZEUXNUdGxlemJ6SjhjMUtrOHBWZUcxM1lXeUJtQnNfeDA5U0NvTlJ2TkZ4ZlBBSThxcnJvRU9UQVlXSEx3cWJUNW5xdEdxT0pYMURKRmFmZnhzYW05eVl5bzUta2Q2Q0xFUU12UU95X2tTOWRDRGs?oc=5",
+      "fuente": "El Mostrador (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Entre Trump y China: el incómodo equilibrio de Kast tras el ataque a Cuba&nbsp;&nbsp;El Mostrador",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-29T08:10:38+00:00"
     },
     {
       "titulo": "Diputada Naveillán (libertaria exrepublicana) está en coma inducido: parlamentaria sigue en extrema gravedad y amiga revela cómo comenzó la crisis",
@@ -5599,17 +5610,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-23T15:01:51+00:00"
-    },
-    {
-      "titulo": "Las muecas y burlas de Javier Milei contra la oposición en pleno Congreso argentino",
-      "link": "https://www.theclinic.cl/2026/12/23/las-muecas-y-burlas-de-javier-milei-contra-la-oposicion-en-pleno-congreso-argentino/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "El presidente de Argentina, Javier Milei, protagonizó un polémico momento en la Cámara de Diputados de su país, donde simuló llorar para burlarse de parlamentarios de oposición.\nEl mandatario llegó junto a su hermana, Karina Milei, para celebrar con la bancada oficialista la aprobación del Presupuesto 2027 y de un nuevo régimen de incentivos a las grandes inversiones, conocido como Súper RIGI.\nEn ",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-23T14:58:43+00:00"
     }
   ]
 }
