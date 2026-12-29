@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T14:16:26.908905+00:00",
+  "actualizado": "2026-12-29T14:31:31.529161+00:00",
   "total": 500,
   "items": [
     {
@@ -24,6 +24,18 @@
         "Senadores"
       ],
       "fecha": "2026-12-29T14:01:22+00:00"
+    },
+    {
+      "titulo": "Ministro Mas calificó como \"filtración\" nueva caída de contaminantes de Los Bronces",
+      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/ministro-mas-califico-como-filtracion-nueva-caida-de-contaminantes-de/2026-12-29/105049.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El ministro de Minería, Daniel Mas, afirmó este martes que no hubo un nuevo derrame de contaminantes de la faena Los Bronces, de Anglo American, sino que se trató de una filtración remanente del incidente ocurrido el 19 de diciembre pasado.\nLa situación fue informada por la empresa a la Superintendencia de Medio Ambiente por las vías correspondientes, explicó la ministra de Medio Ambiente Francisc",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-29T13:50:49+00:00"
     },
     {
       "titulo": "Seguirá siendo gratis: Municipalidad de Arica desestima idea de comenzar a cobrar por butacas del Carnaval Andino con la Fuerza del Sol - Diario Financiero",
@@ -5601,18 +5613,6 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-23T15:59:26+00:00"
-    },
-    {
-      "titulo": "Ministro Campos: El sector agrícola es una víctima de las actuaciones de Anglo American",
-      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/ministro-campos-el-sector-agricola-es-una-victima-de-las-actuaciones-de/2026-12-23/125745.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "El ministro de Agricultura, Jaime Campos, afirmó en Cooperativa que el sector productivo que su cartera representa es \"víctima\" de Anglo American, considerando que múltiples cultivos fueron regados con el agua del Río Mapocho que la mina Los Bronces contaminó.\n\"Objetivamente, este deterioro al medioambiente es un episodio muy, pero muy lamentable. Y más allá de los efectos inmediatos, esto lesiona",
-      "categorias": [
-        "Gobernadores regionales",
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-23T15:57:45+00:00"
     }
   ]
 }
