@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T17:31:17.851863+00:00",
+  "actualizado": "2026-12-29T17:46:27.208289+00:00",
   "total": 500,
   "items": [
     {
@@ -12,6 +12,19 @@
         "Presidente"
       ],
       "fecha": "2026-12-29T17:25:35+00:00"
+    },
+    {
+      "titulo": "SMA formulará cargos por contaminación del Río Mapocho ocurrido en 2025",
+      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sma-formulara-cargos-por-contaminacion-del-rio-mapocho-ocurrido-en-2025/2026-12-29/142451.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "La Superintendencia del Medio Ambiente (SMA) anunció que formulará cargos por un episodio de contaminación ocurrido en el Río Mapocho en mayo de 2025, durante el Gobierno de Gabriel Boric, en el marco de sesión especial investigadora de la Cámara Baja instalada para indagar las responsabilidades políticas de la emergencia ambiental generada por la mina Los Bronces.\n\"El 2025 una persona denunció qu",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-29T17:24:51+00:00"
     },
     {
       "titulo": "Los Bronces: comisión investigadora pone bajo la mira al gobierno de Boric por contaminación de 2025 - Ex-ante",
@@ -209,6 +222,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-29T15:32:33+00:00"
+    },
+    {
+      "titulo": "Responde al tratamiento pero sigue grave: Actualizan estado de salud de diputada Gloria Naveillán tras ser hospitalizada - Meganoticias",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORk5xSUNBUF9pRzJTTHZVZnpqTTYwem1sY21pX2xzcDRVd3pPUWVCZHJoakZ1c2R5VWhOeXZEZmg2MndLNDEzUzROX3FHcTdROUFGR09rdkc4WHdxRkJZbGpOYkdEWnp3Rm5SeUxjOWNTajlzUmJCVlRHM2FCSnVvVzhlblNJRGc4WjRWTzEtd241UGZDc0FZdFJnT0ZnNFQ0OXlpTFY2WWFYSEhpdVRQTmdveFphc3l0TnJvS9IBwgFBVV95cUxPeVpvUl9CeXoyblV5NlFKMEJPY05CTk9CSnpPM1dyUFc1WFlGdWNWYlNHMEFYZ1owQ2dWQTNFYm5mMXlSWVNPb0tTTGxqcVNyTUhEWlRvUU1TSy0wdERjdXhKUmZwR2tvY0FBMFk5U2dMdGltN2VuOW9jTmVBb00xSWY1N1ZsNHhYUU1SckY1OUJ3MkpXMW4xNVdLY1ZlaDZCMkRKNVNnYUtXZjlES1FKbnRkLW5BaHM4UllNcGlCdVJBUQ?oc=5",
+      "fuente": "Meganoticias (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Responde al tratamiento pero sigue grave: Actualizan estado de salud de diputada Gloria Naveillán tras ser hospitalizada&nbsp;&nbsp;Meganoticias",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-29T15:19:00+00:00"
     },
     {
       "titulo": "Qué hizo Piñera para tomar control de minera en emergencia y qué podría hacer Kast con Anglo American - BioBioChile",
@@ -5594,29 +5618,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-23T19:00:00+00:00"
-    },
-    {
-      "titulo": "Ministro Mas anunció clausura de Los Bronces por incumplimiento de ultimátum sobre medidas de seguridad",
-      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/ministro-mas-anuncio-clausura-de-los-bronces-por-incumplimiento-de/2026-12-23/155702.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "El ministro de Minería, Daniel Mas, anunció esta jornada la clausura de la minera Los Bronces por el incumplimiento de las medidas de seguridad exigidas a Anglo American tras el derrame en el estero San Francisco, afluente del río Mapocho.\nEl Servicio Nacional de Geología y Minería (Sernageomin) dio plazo hasta la noche del martes 22 para que las seis medidas ordenadas fueran subsanadas. Sin embar",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-23T18:57:02+00:00"
-    },
-    {
-      "titulo": "“Es un desastre ambiental y debe intervenirse por esta vía”: Alcalde Luksic presiona por decretar Estado de Catástrofe tras contaminación en el Mapocho",
-      "link": "https://www.theclinic.cl/2026/12/23/es-un-desastre-ambiental-y-debe-intervenirse-por-esta-via-alcalde-luksic-presiona-por-decretar-estado-de-catastrofe-tras-contaminacion-en-el-mapocho/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "El jefe comunal instó al Presidente Kast a tomar medidas drásticas frente a la crisis ambiental que vive la Región Metropolitana: \"La Constitución permite al Presidente declarar Estado de Catástrofe ante una calamidad pública. Está hecha para momentos como éste, en que es necesario intervenir y tomar el control de la emergencia\". Esta semana, los ministros Chomali y Arenas abordaron dicha posibili",
-      "categorias": [
-        "Presidente",
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-23T18:38:32+00:00"
     }
   ]
 }
