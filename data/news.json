@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T05:46:14.924187+00:00",
+  "actualizado": "2026-12-30T06:01:40.144764+00:00",
   "total": 500,
   "items": [
     {
@@ -2553,6 +2553,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-28T12:34:46+00:00"
+    },
+    {
+      "titulo": "Noticias sobre Luis Cuello - El Desconcierto",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zQkE3RUJoQktCMV9nNWRCOUZoeWZyOWtFTWFGOEhpZUV5Nlp0NXhHX0ZQbE1jbDg1UnF4S2VlMVpuNENqQnZSbTdiWlBaYjhjU2lzeA?oc=5",
+      "fuente": "El Desconcierto (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Noticias sobre Luis Cuello&nbsp;&nbsp;El Desconcierto",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-28T12:31:58+00:00"
     },
     {
       "titulo": "Expresidente Boric califica de \"inaceptable\" el ataque de EE.UU. a Cuba e insta al Gobierno de Kast a rechazarlo - Teletrece",
@@ -5611,17 +5622,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-24T15:43:13+00:00"
-    },
-    {
-      "titulo": "Diego Schalper por “revisión” a 40 Horas: Buscará “acomodar cierta forma de calcular esas horas” - Radio Agricultura",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWHEtME9yel9WZXNsMFNpSWpvZnJDX2VUQ010eUFnbVh2T2Uwek9odEIyVkZ5S0lrY01qWFQ5T2dUZ3Z6c1ZOdXVmTGVNWHB2UzBLb3hwQUxqMzloZkpmWkVhVWxBb05jUnVpMy1OWVVLMVZtZF96YkRJenJkdG50WVRHRkZSOHVMaXVLcHNSdWdScXJLbHUzWFlrQmgxNk9RaGI2S0JudDZ1SjBJRE5CWmdxalRNUEU4MWs2WXFhWkVYeEVDX01nTGpZNUZNMWtEVUdiYzgyajQ3RnluQ18yNGhTQWNZdw?oc=5",
-      "fuente": "Radio Agricultura (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Diego Schalper por “revisión” a 40 Horas: Buscará “acomodar cierta forma de calcular esas horas”&nbsp;&nbsp;Radio Agricultura",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-24T15:41:10+00:00"
     }
   ]
 }
