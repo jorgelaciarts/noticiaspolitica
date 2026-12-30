@@ -1,7 +1,32 @@
 {
-  "actualizado": "2026-12-30T13:01:26.978193+00:00",
+  "actualizado": "2026-12-30T13:16:17.354064+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Desempleo se ubicó bajo el 10% en noviembre, pero desocupados superan el millón de personas",
+      "link": "https://www.theclinic.cl/2026/12/30/desempleo-se-ubico-bajo-el-10-en-noviembre-pero-desocupados-superan-el-millon-de-personas/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "Aunque el indicador retrocedió 0,3 pp. respecto del trimestre móvil anterior, el desempleo aumentó 1,3 pp. en doce meses, en un escenario marcado por un crecimiento de la fuerza de trabajo superior al de la ocupación. Ministro del Trabajo, Diego Schalper, anunció un nuevo paquete de medidas para \"apoyar a quien busca trabajo y destrabar a quien quiere darlo\". \nThe post Desempleo se ubicó bajo el 1",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2026-12-30T13:08:44+00:00"
+    },
+    {
+      "titulo": "Moreira llama a la derecha a cerrar filas con Kast y advierte riesgo de un nuevo estallido social",
+      "link": "https://www.cambio21.cl/politica/moreira-llama-a-la-derecha-a-cerrar-filas-con-kast-y-advierte-riesgo-de-un-nuevo-estallido-social",
+      "fuente": "Cambio21",
+      "region": "Nacional",
+      "resumen": "En medio de las protestas por la crisis ambiental de Los Bronces y las diferencias que todavía separan a los partidos oficialistas, el senador Iván Moreira (UDI) llamó a los sectores de derecha a respaldar al Gobierno de José Antonio Kast y dejar de lado sus disputas internas. El vicepresidente del Senado dirigió especialmente su [&#8230;]\nLa entrada Moreira llama a la derecha a cerrar filas con K",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos",
+        "Senadores",
+        "Diputados"
+      ],
+      "fecha": "2026-12-30T13:08:10+00:00"
+    },
     {
       "titulo": "Boric califica de “vergonzosos” los elogios del embajador de Kast a Donald Trump",
       "link": "https://www.cambio21.cl/politica/boric-califica-de-vergonzosos-los-elogios-del-embajador-de-kast-a-donald-trump",
@@ -14,6 +39,28 @@
       "fecha": "2026-12-30T12:56:30+00:00"
     },
     {
+      "titulo": "Kast condena violencia a carabineros en marchas contra Anglo American: “Vamos ir con todo el rigor de la ley contra aquellos delincuentes” - CNN Chile",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQzJCb2tTWkxPb0wxV01YOWdwUllqc25xY1JYTFV3cWhQSDh1RVFzdDVGWHh5VFpic2U0cWpDLWNrQUk0VTA3SU9HczcydjY5QWg1TVRfRFBRbFdwdkdnZE1ab3Itdk83Zi1HN1doYkNQWUticE5ZM1A1bURyRFhJaEM0V3lJNzc2RmV4RENpcS1fZlhSbWZud01mZ2VZNi1QTXpXS1dWT2U1d1czeS1Sa09uVzRqZ3F0UmZMODBocUtZRWZuMThGLTNPajRhMkY3dll6aWRrODZIajd4TnIwZWVuX21IdDM4SXV0ajBUNzNqNFAxVmFMMWZ3?oc=5",
+      "fuente": "CNN Chile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Kast condena violencia a carabineros en marchas contra Anglo American: “Vamos ir con todo el rigor de la ley contra aquellos delincuentes”&nbsp;&nbsp;CNN Chile",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-30T12:55:47+00:00"
+    },
+    {
+      "titulo": "Camioneros acusan incumplimientos del Gobierno y emplazan a Kast por acuerdos pendientes - Diario Tiempo21",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXNJYWZJZnVSTjNJb29lemN1empwZ0FBV1ktYnRGVEx2emlMYzhOYXB3bEY3aHFncUl5X2ttano3X0hUSUNSdmJ4ZVJhWUl2MXVoaVhJd2piMGYyR1BzS2FyVU9PY0ZTM20xM0liZm43bkVaVkpCUzRObTFTbmtWZEdyWjNmWUN3ek9PbGVFSEZLa01DYk1mQS1jNjJHOHFaZFBXdU1INzlXaVZMcUxJOU0yRQ?oc=5",
+      "fuente": "Tiempo21 (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Camioneros acusan incumplimientos del Gobierno y emplazan a Kast por acuerdos pendientes&nbsp;&nbsp;Diario Tiempo21",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-30T12:55:34+00:00"
+    },
+    {
       "titulo": "\"Que vergüenza\": Expresidente Boric reacciona a elogios de embajador de Chile en EE.UU a Donald Trump - Teletrece",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVV5Z25jYVg5NkQxN3dPc1Z0Ull0VTJEb3Mtb0lyWlItXzBGVHhsT0hzZ0J2VVhRaTFtXy1nQlYyNU5ZbHNQdS1weWpsdmpzSG8tVEhLQmN2UXJUTWVkNW0wVWEyX2tWN00tTmNDTE5XYjJrTlVqUEM1TnpycC1TMWpYOHdWQU5OUXRUQW9SckxtRnJtREtxdFU2TXpMSDRUUEViemRKMHEtLUtZRWVvMA?oc=5",
       "fuente": "T13 (vía Google News)",
@@ -23,6 +70,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-30T12:54:00+00:00"
+    },
+    {
+      "titulo": "“La confianza está absolutamente rota”: la radiografía de Axel Callís a los primeros nueve meses del Gobierno de Kast - ADN Radio",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTFVCdHVJRGlPQ0FZWTg5TXkyQ1BwYkNzYVZ1SnNjd2k2MTEwMUphMnhrdGlYOXY2aHRsNGVwbk83WnI1d2FXa2Z4UW9ZazdvVnVlcVJOdWh1eTltMXNDMl9IOG43ZkYxS2tFUFFUcm5pdDUxNTk5LUpoSUJPd2dIbDI5emJuaURhMmxHSk9KWlFzLUdpbURpSGFqVU1yckxZT3M2OTFZbnpoUE1HNmNXY1RRTmZTdzdrNmhQTmdneXFxUWVrd0N4OVlWTnBwQzZvdlpSS0diaGJvcjQxMWR3cF9hMlXSAfgBQVVfeXFMUEplRmdWdTJET1I0MkNmdW5BVDhzc2xoT0t5N0gwMFM0elhXaEVveTFuMHFaTDFzcXMyMWhDUF9OZG1zbGRvMXgzUXlMbkxVUFhydDM5WXBZY1lXcGVIemNFM3dzN3JWM0xUNUNobmJRSXBQU1lMZWotWkE5dEhpOF9MYTBKbW9WNFFxbU03STdtajFGYldnZk5sbUlHSGVsYnNBbXNVYmc2VFlzMlMwT3JoV1ZNVXdEM2tvczA4Rk1UX3B2NEN6UHhuVWRYRUhQbjh0RndrdTNzNlNXZTlDT3Y4Q0VQREVrdjQwUjlIdkNoRjN5NGlXejI?oc=5",
+      "fuente": "ADN Radio (vía Google News)",
+      "region": "Nacional",
+      "resumen": "“La confianza está absolutamente rota”: la radiografía de Axel Callís a los primeros nueve meses del Gobierno de Kast&nbsp;&nbsp;ADN Radio",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-30T12:47:04+00:00"
     },
     {
       "titulo": "\"Qué verguenza\": Boric se lanza contra embajador que deseó larga vida a Trump en nombre de Chile - BioBioChile",
@@ -80,6 +138,17 @@
       "fecha": "2026-12-30T12:22:00+00:00"
     },
     {
+      "titulo": "Kast advierte que perseguirá con todo el rigor de la ley a quienes ataquen a carabineros en marchas - BioBioChile",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTmQ3MUVQc3lHU3hVVmtzMk54TTdMZGNzT05pOVFPekRTMHlZdEtFWm0zNjE0Y1dGanJZM0oyWEN3T1FnUzdoTldZYWk0X0tTUFljZEFNVVYxb0VDQ0hIbUluc2RabTMxUE9DWms1d2EtUW91bHV2UW5XekM0cjFXN0VNekxyZlNIWlp6OUJVeG1QUDhhN1NpZ0M3WkJsRGpkQ3VJakd3R05DSzN2WHFOWVNpbUJGV0VIOTI5TXEwcXFlY01FUXBnS1BSc0RIVjY4S2hMRU4wWTVsbERuUHdwaDZld3lNSU92ZnpPS1pRLXZiT3ZuMlRjdkNJVQ?oc=5",
+      "fuente": "BioBioChile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Kast advierte que perseguirá con todo el rigor de la ley a quienes ataquen a carabineros en marchas&nbsp;&nbsp;BioBioChile",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-30T12:21:06+00:00"
+    },
+    {
       "titulo": "Moreira llama a defender a Kast y acusa a \"extrema izquierda\" de querer repetir el estallido social - BioBioChile",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSnJaVmdZXzVjdFR5X0VOSFhBOGFhSmYwV3NzSEZZV1BFRG1XV1FjeXhkbGNLTTQtN1VHendPMHlJRDQ2T1FRUnFQaXl6aVRVeGprSzFFMGtXdmM3dzNhNjN6cE0wcFlncU43TnlGd3JBUGtDYWdOQkhCRmQ4clNBY1libXU3WmlrMGpIZ0lBQlctUDU3UjBlbTkzZHhKaE9fYW5kSWxxdENWYXFRYnZuRUV2bFZzcHhjYk5zdUpvc3N6Y1dZX2JDSVRCUkI1MkpxeTJ1bWtjcWhKZk9pbDZ6ZEVFSHpFVDQzc2o3Y1dURXFaNmtRem4weHFrSTJWTWc?oc=5",
       "fuente": "BioBioChile (vía Google News)",
@@ -89,6 +158,18 @@
         "Presidente"
       ],
       "fecha": "2026-12-30T12:10:37+00:00"
+    },
+    {
+      "titulo": "Desempleo tuvo una leve baja y llegó al 9,7 por ciento",
+      "link": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/desempleo-tuvo-una-leve-baja-y-llego-al-9-7-por-ciento/2026-12-30/090338.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El desempleo tuvo una leve baja en el trimestre septiembre-noviembre y marcó un 9,7 por ciento, según dio a conocer este miércoles el Instituto Nacional de Estadísticas (INE).\nEn doce meses, la cifra registró un ascenso de 1,3 puntos porcentuales, producto del alza de la fuerza de trabajo (1,7%), mayor a la presentada por las personas ocupadas (0,3%).\nPor su parte, el número de personas desocupada",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-30T12:03:38+00:00"
     },
     {
       "titulo": "“Informan lo que quieren, hay que intervenir”: Alessandri acusa falta de credibilidad de Anglo American e insiste al Gobierno que declare zona de catástrofe",
@@ -5539,86 +5620,6 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-24T18:37:23+00:00"
-    },
-    {
-      "titulo": "Gobierno de Chile presenta querella contra Anglo American - Crónica Digital",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT3ZGeUl4NVRpU0U1TktKOXlvazZqZnB6aWhBN05KbU8xZllUaHNrQnZPUkE4N1Y2dUhQcGVHRlZoZXZ0TXh6UHJ0SXVSbUZUSXNqUjVkQTZnejd4WlJ6SkpaYnQzbnczOW1DVkpIV3VHclhsbjA0MlN5SnBlZ19MZHB0Nl9jVGRHMmxfbg?oc=5",
-      "fuente": "Crónica Digital (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Gobierno de Chile presenta querella contra Anglo American&nbsp;&nbsp;Crónica Digital",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-24T18:33:25+00:00"
-    },
-    {
-      "titulo": "Cancillería envió nota de protesta a Argentina tras ingreso de gendarmes a Campos de Hielo Sur",
-      "link": "https://www.cooperativa.cl/noticias/pais/relaciones-exteriores/argentina/cancilleria-envio-nota-de-protesta-a-argentina-tras-ingreso-de-gendarmes/2026-12-24/153258.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "Cancillería confirmó que envió una nota de protesta a Argentina tras el paso no autorizado de gendarmes extranjeros en los Campos de Hielo Sur, lo que fue valorado por parlamentarios oficialistas representantes de regiones australes. \nLos hechos fueron protagonizados por efectivos de la Gendarmería Nacional de Argentina en el sector de Circo de los Altares, cuya delimitación fronteriza definitiva ",
-      "categorias": [
-        "Presidente",
-        "Partidos políticos",
-        "Senadores",
-        "Diputados"
-      ],
-      "fecha": "2026-12-24T18:32:58+00:00"
-    },
-    {
-      "titulo": "Consejeros mapuches ante Conadi llaman a alcalde de Temuco a regularizar situación de hortaliceras - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPS1hTWE9JNFRyWXllaFdEdHFHaFJiTDAzcUFpN1hhTVlSZUV3dzdHZ1hRVk45WUZTR1VGLWJyT20wX3JxMlQ3Y0Y0a25SZ1RsSklhN0J0djVsU2hyUXdGdUZoQlY0My1yQ1VweHNObG55M2lPYTVBYmF1M0x2MlFKSjFxYm9UdWFfRDY0QUszcEJoUkE4ZjVyVllnOVVOX1UxYURuWmR2dnhlbWNpRWRZa1VFOUpVMGxmQTJTYm5hVXZhUHVzTlFONnMyWHRWd0s3blg2QkJVcXp2Wk4tSlhXLVNFaFpzei1BazVZaWVya1VUa2Eta1hENWhFdlVPcXZZa0RUTG9TaVZHWktoNlhOMg?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Consejeros mapuches ante Conadi llaman a alcalde de Temuco a regularizar situación de hortaliceras&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-24T18:26:26+00:00"
-    },
-    {
-      "titulo": "Advierten \"daño crónico\" en el estero de Tomé tras teñirse de rojo por quinta vez en tres meses",
-      "link": "https://www.cooperativa.cl/noticias/pais/region-del-biobio/advierten-dano-cronico-en-el-estero-de-tome-tras-tenirse-de-rojo-por/2026-12-24/151710.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "Un \"daño crónico\" constataron los monitoreos independientes en el estero Perpelén de Tomé, en la Región del Biobío, luego de que el cauce apareciera nuevamente teñido de rojo.\nSegún relatan vecinos del barrio Explanada, este corresponde al quinto episodio registrado durante los últimos tres meses, situación que mantiene en alerta a organizaciones ambientales, comerciantes y autoridades.\nAnte la re",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-24T18:17:10+00:00"
-    },
-    {
-      "titulo": "“Desarma la Red”: Diputados buscan responsabilizar a plataformas por la venta ilegal de armas y fuegos artificiales - Radio Agricultura",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZFlyRFBFZFdpNW5lTkUtYy1TSGlldXFzYW45MHRvVWFWQ3g4dE5WX0t2X2ZwYkJYUGVPdXdLSkRTREFkQ1lBaGJjN204QmlIVlFic0RRb1BLLWU0MGhDZWJvRl9TQ0kxR3l2XzRTTG5XN1dvLVdubl83ODRKVE45c2oxYTF5NHNlNjRpeDNDNFg0TlBqaW10aVIzdGRYOXZHM3FadHFHbl9MQlVScWtreGRfTmx1ZlZJSTlNeE8tWlUxSFZLZEJxZl8zQ05WbElGbjA5TEdiOExHNmF1UF82Q0tKcklRTTRqZnlPNF9RR05XRW1oVWRYUldFa3gyU2FRTmc?oc=5",
-      "fuente": "Radio Agricultura (vía Google News)",
-      "region": "Nacional",
-      "resumen": "“Desarma la Red”: Diputados buscan responsabilizar a plataformas por la venta ilegal de armas y fuegos artificiales&nbsp;&nbsp;Radio Agricultura",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-24T18:00:18+00:00"
-    },
-    {
-      "titulo": "Entre aceitunas de Azapa y regalos al senador: la cuestionada sesión navideña en el Congreso liderada por Mirosevic",
-      "link": "https://www.theclinic.cl/2026/12/24/entre-aceitunas-de-azapa-y-regalos-al-senador-la-cuestionada-sesion-navidena-en-el-congreso-liderada-por-mirosevic/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "Acusado por el Gobierno de obstruir la agenda de seguridad y apodado el “Grinch” por parlamentarios, Vlado Mirosevic (PL) sesionó de igual manera en vísperas de Navidad. Entre aceitunas de Azapa y regalos al senador, la comisión despachó a la Sala el término de las notificaciones realizadas por Carabineros.\nThe post Entre aceitunas de Azapa y regalos al senador: la cuestionada sesión navideña en e",
-      "categorias": [
-        "Senadores"
-      ],
-      "fecha": "2026-12-24T17:52:45+00:00"
-    },
-    {
-      "titulo": "Municipalidad de Penco asume diseño de proyecto para reconstruir Escuela Vipla e impulsará campaña de financiamiento - Diario Concepción",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMXFrdHQ0N3NuTG9JcXBqOVNjS1l0REZFOVJsSVVMbzRheDd2NGdKTWxaS0cyaEhvcjNrZ1NLT2lMTFctSzdLalN4cGxrNk05NFMxQldnUFJFbXJqVDNVVW1NTFhSN3pJWE44azJ1VVpieTN0STJPWXlvMnhRWG1FWFpWcGRrMXhVWHZCZFVSR253Znl6Z0NfNg?oc=5",
-      "fuente": "Diario Concepción (vía Google News)",
-      "region": "Biobío",
-      "resumen": "Municipalidad de Penco asume diseño de proyecto para reconstruir Escuela Vipla e impulsará campaña de financiamiento&nbsp;&nbsp;Diario Concepción",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-24T17:42:56+00:00"
     }
   ]
 }
