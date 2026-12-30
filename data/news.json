@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-30T17:16:34.317676+00:00",
+  "actualizado": "2026-12-30T17:31:32.371195+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Gobierno responde a Boric por críticas a Ergas y apunta a gesto de su exembajador Valdés a demócratas - BioBioChile",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOcm9yUUk0YVZ3ZlhGVUlfZ3FTaHlza1VQUzVZRjcwNEd0TkVFalprWHhFVHd4Z3RzSlZMTG80aUNkUEdiQkh6V2xOMkRKZE5YY1hQUThPejdUYzEzMkpzM1Z5LU1jcDFjVkZTMThRdk1tcVBqQUV2YzFEV3hSajdEb0pxZkhwbFQ5aU1oYVNRZE1aeWxEY1l0SU8tamc5dDkwYWY3LVBxRUlCS0loaXRua0pnZUlUQkhxQW03dV9EQmxQU29LaUxHVGMzRXZoMElTSFdYaXcwMjB5TlpDdUJldGJJZGZ6MXB0S2x2dFI5Q01UdUhQRzl5b0M4bGF1Zw?oc=5",
+      "fuente": "BioBioChile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Gobierno responde a Boric por críticas a Ergas y apunta a gesto de su exembajador Valdés a demócratas&nbsp;&nbsp;BioBioChile",
+      "categorias": [
+        "Presidente",
+        "Partidos políticos"
+      ],
+      "fecha": "2026-12-30T17:22:08+00:00"
+    },
     {
       "titulo": "Los Bronces: Recortes presupuestarios se instalan en discusión por fiscalización ambiental a empresas",
       "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/los-bronces-recortes-presupuestarios-se-instalan-en-discusion-por/2026-12-30/135816.html",
@@ -26,6 +38,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-30T16:56:57+00:00"
+    },
+    {
+      "titulo": "Gobierno respaldó al embajador Ergas tras elogios a Trump: \"Fueron a título personal\"",
+      "link": "https://www.cooperativa.cl/noticias/pais/relaciones-exteriores/ee-uu/gobierno-respaldo-al-embajador-ergas-tras-elogios-a-trump-fueron-a/2026-12-30/134852.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "El Gobierno defendió la continuidad del embajador de Chile en Estados Unidos, Andrés Ergas, luego de la polémica generada por sus elogios al presidente Donald Trump durante una cena del Escudo de las Américas, en Mar-a-Lago, donde le deseó \"una larga vida para que pueda seguir liderando el camino\".\n\n\"Las palabras del embajador Ergas fueron palabras a título personal\", explicó el ministro de la Sec",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-30T16:48:52+00:00"
     },
     {
       "titulo": "[Confidencial] Los elogios de la ministra Lincolao a Manouchehri, el diputado más controvertido del PS - Ex-ante",
@@ -5605,28 +5628,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-25T14:39:42+00:00"
-    },
-    {
-      "titulo": "Dramática caída en la aprobación de Kast: llega al 15% y su desaprobación alcanza un nuevo récord - www.elobservatodo.cl",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY01MV3Zud2ZyMFBZSUxKZ1FHLU1mMWExTVEzdzA2djUwNzdRcjQwRGJaNmxsVjJKTWxQYkxzazAyR3ZCSlZrYzdWWTRiem5hZTN3aUlQczVhM1hfOFpkSzNnWFViUFJ4MXRXVGJHUkVaRmcxVW1FejdsNzdZYmJrTkFpcVNIZ2QwcFhVZFhlQl9CYmtuLXRlVlNYdndQb3h3YU96em92Y0N5N3FCeExUVXYyOXU4a21USFU2anh3OFRlT2UxbmxOaA?oc=5",
-      "fuente": "El Observatodo (La Serena, vía Google News)",
-      "region": "Coquimbo",
-      "resumen": "Dramática caída en la aprobación de Kast: llega al 15% y su desaprobación alcanza un nuevo récord&nbsp;&nbsp;www.elobservatodo.cl",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-25T14:23:53+00:00"
-    },
-    {
-      "titulo": "Presentan alcances de licitación de nueva Planta de Revisión Técnica",
-      "link": "https://ladiscusion.cl/presentan-alcances-de-licitacion-de-nueva-planta-de-revision-tecnica/",
-      "fuente": "La Discusión (Chillán)",
-      "region": "Ñuble",
-      "resumen": "En el marco del trabajo de coordinación con los municipios involucrados en el proceso de licitación de nuevas Plantas de Revisión Técnica (PRT), la Seremi de Transportes y Telecomunicaciones de Ñuble realizó una nueva presentación, esta vez ante el Concejo Municipal de Bulnes, instancia en la que se dieron a conocer los principales antecedentes del [&#8230;]",
-      "categorias": [
-        "Concejales"
-      ],
-      "fecha": "2026-12-25T14:00:47+00:00"
     }
   ]
 }
