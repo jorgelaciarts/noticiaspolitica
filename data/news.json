@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-30T10:46:34.865044+00:00",
+  "actualizado": "2026-12-30T11:01:38.257081+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Kast invitó a Boric y Bachelet a viajar  juntos a Brasil para asunción de Lula",
+      "link": "https://laprensaaustral.cl/2026/12/30/kast-invito-a-boric-y-bachelet-a-viajar-juntos-a-brasil-para-asuncion-de-lula/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "El Presidente José Antonio Kast invitó a los exMandatarios Michelle Bachelet y Gabriel Boric a acompañarlo en el avión presidencial rumbo a Brasil, para asistir a la ceremonia de asunción de Luiz Inácio Lula da Silva, programada para el próximo 5 de enero de 2027. Según informó La Tercera, el Mandatario contactó a ambos exPresidentes...",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-30T11:00:42+00:00"
+    },
     {
       "titulo": "Trump exige obediencia a Cuba y amenaza con nuevos ataques mientras los demócratas preparan un freno en el Senado - Interferencia |",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNjNMNjRFZFpwN1RvcXhnQjJZV1F0TEVBSmcxYUVfS0FKc1VyTU5CYUdmSTBOb0JMQUNuRGZYTW5aTkdlUmkzVWwxVGwxSDhrUXBkNEk1a0ttaDVYektwaEpvMDFOb0FoV2hiMG1IdDVWV1V4aEQyT0RfdHZ5aVk1Wl9MXzBocGE3N3RmOWdrSlFGTUhXaFMxUnUzZnEtTG5FTFRTZmZNMG9sWUdEQkZ0YzZnLV90QTdXc3NjWC1mRi00QQ?oc=5",
@@ -23,6 +35,17 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-30T08:10:17+00:00"
+    },
+    {
+      "titulo": "Lo que Keynes le diría a Kast respecto a la economía chilena - El Líbero",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVEhxY2FzRWpFNGRzNE03aXRQSTE2LWpNQXk3WGVqcnRWSmdrd0J3WUlYbW9IZDJZQ1E1VnU5UGdfVldmTklGT25NS2NoVUJ2a0h2NEpPRVdQVERsZ08xTGhVUmE5Y09MeXRTMnJpZ1BEV2wxWjlpMldtQTk5WUgzQTdZTkFwNWFLc0Yyc29BZ01BcHM?oc=5",
+      "fuente": "El Líbero (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Lo que Keynes le diría a Kast respecto a la economía chilena&nbsp;&nbsp;El Líbero",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-30T07:20:00+00:00"
     },
     {
       "titulo": "Diputados piden antecedentes a ministerio de Seguridad y a Carabineros por manifestante gravemente herida por perdigón en protesta por el río Mapocho",
@@ -5601,28 +5624,6 @@
         "Partidos políticos"
       ],
       "fecha": "2026-12-24T16:30:00+00:00"
-    },
-    {
-      "titulo": "Ministro Mas evita responder cuándo se enteró Kast de representación de Muga a Anglo American - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLWxnWGo3aHU0N1Rwejl0ZDRuRXNQZlZYMlZLcEltVHBvQlVpbWhFbFA1SW5Gdko3bFhfLWpKY2NfVFliQTFneWdzMjU2LWhsZ0VwVk9obzVhdVc3SDRaWGZSdU1sQVZHbVU1WXA3VG04NnAyMjJTVUVkTld1bDlaWjYzYzFMMndsbHFkTWw1aF9Za2haSUpFWkNEMWpZZ0F0NW1VUldRTHQ2WWpLaE1UemdQZzRadGozQnVRalJQb2Q4TUdoTFR4U1lTNW9kM2FZSnZfM1VVeVhjSE1jXzVOR2FfTmgzMjZUZDZoblZqS1FrSUk?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Ministro Mas evita responder cuándo se enteró Kast de representación de Muga a Anglo American&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-24T16:27:05+00:00"
-    },
-    {
-      "titulo": "Alcalde de Lo Barnechea pidió declarar emergencia hídrica por crisis del río Mapocho",
-      "link": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/alcalde-de-lo-barnechea-pidio-declarar-emergencia-hidrica-por-crisis-del/2026-12-24/132107.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-24T16:21:07+00:00"
     }
   ]
 }
