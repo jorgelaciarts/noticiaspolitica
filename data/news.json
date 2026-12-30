@@ -1,7 +1,41 @@
 {
-  "actualizado": "2026-12-30T11:16:35.459595+00:00",
+  "actualizado": "2026-12-30T11:31:36.170059+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Gobierno de Chile anuncia recortes de empleo en el sector público - Crónica Digital",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRGU2WE5DeXEySmluT3NmcGtTdC0tZU9LaGJDN2ZubWtYcGFndjZCazVFdGViUUVyRFBSOFU1UjNvajlyQzRVS2JnTVhtSWgxdUo5dFJwUFlTVk9LOWxycVZYWHpMT2dhUzAtS09SbW8yTjBPRnlHV0YwcmpPaktEUDJHeF9KS0thMGZDOThFaE1GR0N0eUsw?oc=5",
+      "fuente": "Crónica Digital (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Gobierno de Chile anuncia recortes de empleo en el sector público&nbsp;&nbsp;Crónica Digital",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-30T11:21:41+00:00"
+    },
+    {
+      "titulo": "Cinco eventos masivos en trámite, quinientas personas en el Cementerio y mucha diversión promete este Año Nuevo",
+      "link": "https://laprensaaustral.cl/2026/12/30/cinco-eventos-masivos-en-tramite-quinientas-personas-en-el-cementerio-y-mucha-diversion-promete-este-ano-nuevo/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "La Municipalidad de Punta Arenas dispuso un plan especial de emergencia y seguridad, para las celebraciones de Año Nuevo (31 de diciembre y el feriado irrenunciable del 1 de enero). La medida reforzará personal, vehículos y turnos para responder ante posibles contingencias en la comuna. “Pueden ocurrir accidentes o presentarse situaciones vinculadas con la salud...",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2026-12-30T11:18:05+00:00"
+    },
+    {
+      "titulo": "Elecciones UDI: Diputada Weisse plantea evaluar candidatura de Pablo Longueira por caso SQM - Radio Pauta 100.5",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZldtVDVFelJZenFpTWZmNmpGbWg5Qnp1SHhIeHZDQUtSVHZuM285Z3AxYzZZazRGeFFpNk90NlFYRE1Lei1WWThFUXZXeDdITjZMcHIxUU1SSk5EeHJaanNRWFBfSHN2Yll2U1NXYkVEZThndlZvM2xDUXZMSVFZeGx3YUw4VnZNVTBJRkVzcDl3cVpEcmFIUGYydU1BOXVDUjAzc2ZQU19yRVRMMUlnRENlS3VIeU1tMS10c1R0cW9TRlljMG04eWdPVkxVbnJxa0VZeg?oc=5",
+      "fuente": "Pauta.cl (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Elecciones UDI: Diputada Weisse plantea evaluar candidatura de Pablo Longueira por caso SQM&nbsp;&nbsp;Radio Pauta 100.5",
+      "categorias": [
+        "Partidos políticos",
+        "Diputados"
+      ],
+      "fecha": "2026-12-30T11:15:45+00:00"
+    },
     {
       "titulo": "Operación del vertedero de Leñadura se la adjudicó una empresa sin experiencia previa en manejo de residuos",
       "link": "https://laprensaaustral.cl/2026/12/30/operacion-del-vertedero-de-lenadura-se-la-adjudico-una-empresa-sin-experiencia-previa-en-manejo-de-residuos/",
@@ -5591,39 +5625,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-24T16:32:20+00:00"
-    },
-    {
-      "titulo": "Sube presión para que La Moneda decrete Estado de Catástrofe por emergencia en Los Bronces - La Tercera",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUlAyMGdENlVHSkRNejFOdjlGRndlR0VsTjNIdzF6ZDk0MW91dkJ4UFpDX2dkTGNiaGMwdjc4ODBYSUhydm9QTGxhQlJtcUpJb0F5ZVhpRktlVjR1YTRQMVVydlZwaVRBeW1TcHJ3RlJ0MU5JOV95Mi1RNGdMMVRZRjU1NTRvOEp3TGktOEV2bUdiVWhKeHRpd2tza3IzUWdlUk83RnhQYkVJUkJEb29fSHJzeTB4Z0c2Q1l1VzRyUE55S2Nia3FNTnFlWXZ2S1U?oc=5",
-      "fuente": "La Tercera (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Sube presión para que La Moneda decrete Estado de Catástrofe por emergencia en Los Bronces&nbsp;&nbsp;La Tercera",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-24T16:32:20+00:00"
-    },
-    {
-      "titulo": "Presidente de la UDI reconoce que las vocerías del Gobierno por la contaminación del río Mapocho fueron “tardías” - CNN Chile",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeWxka0VpREhaTFpTVDlpdWxQbU5peE5majVnNTNsV1htZzZ4T3BJcDlSZGFPSXdaeDRjTHJLdzBCSzlfVjlETjJpZjhfZ2FRSGxYZExDLW5TRFAyNlNEcG5oZlVXc2ZZeVpKZF9tQ3NpSDFVX0wzdmNZTzVEWW9yWmtXVERzUXkxdkp0WEUybzdwNElHZ0ZWTlAwWHJJazVnYTgxTGNxQ0ZYZ3dldFpkTGpEU3lUbVNqYks4VVVPbGUzdUVpSGJVNWVpU1Yxb1lNaVJfSXY5cHRpZw?oc=5",
-      "fuente": "CNN Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Presidente de la UDI reconoce que las vocerías del Gobierno por la contaminación del río Mapocho fueron “tardías”&nbsp;&nbsp;CNN Chile",
-      "categorias": [
-        "Partidos políticos"
-      ],
-      "fecha": "2026-12-24T16:32:02+00:00"
-    },
-    {
-      "titulo": "Ex superintendente Osvaldo Macías se suma al equipo asesor de Fintual para su proyecto de crear una AFP",
-      "link": "https://www.theclinic.cl/2026/12/24/ex-superintendente-osvaldo-macias-se-suma-al-equipo-asesor-de-fintual-para-su-proyecto-de-crear-una-afp/",
-      "fuente": "The Clinic",
-      "region": "Nacional",
-      "resumen": "El exregulador se integrará al grupo que ya conformaban la exministra del Trabajo María José Zaldívar y la exgerenta general de AFP Modelo Verónica Guzmán. Macías y Zaldívar trabajaron juntos en la reforma previsional del segundo gobierno de Sebastián Piñera y posteriormente participaron desde roles distintos en la discusión de la reforma impulsada por Gabriel Boric.\nThe post Ex superintendente Os",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-24T16:31:55+00:00"
     }
   ]
 }
