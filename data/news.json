@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T15:01:36.278257+00:00",
+  "actualizado": "2026-12-31T15:16:31.420711+00:00",
   "total": 500,
   "items": [
     {
@@ -12,6 +12,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-31T14:49:29+00:00"
+    },
+    {
+      "titulo": "Marine Le Pen candidata presidencial de Agrupación Nacional - Diario Financiero",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRkJUcnJRdmVEQ0dxZDJ6ZUIybkxra0kwbDdOblFmeWhnU3VZWDIyRVk1U1p6UnNWaHYzMjRfRFpueml5TFFOdHZhUlUtZEZwYjk0QlA3a1R0cTVucTJwb2pDT1ZXaTEwVkNZc2RFMHZ3TTNwQU1EblVNcGE0QU5hSEdnWmMzRG5QSkMxdlc2U0RpNFJvUVBGYmxxOA?oc=5",
+      "fuente": "Diario Financiero (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Marine Le Pen candidata presidencial de Agrupación Nacional&nbsp;&nbsp;Diario Financiero",
+      "categorias": [
+        "Candidatos"
+      ],
+      "fecha": "2026-12-31T14:45:00+00:00"
     },
     {
       "titulo": "El Gobierno de Chile en el 2026: una interpelación en 1000 palabras - El Desconcierto",
@@ -57,6 +68,17 @@
         "Presidente"
       ],
       "fecha": "2026-12-31T14:10:00+00:00"
+    },
+    {
+      "titulo": "El Primer Café: Contraloría y Trump, problemas para La Moneda al cerrar 2026",
+      "link": "https://www.cooperativa.cl/noticias/pais/politica/el-primer-cafe-contraloria-y-trump-problemas-para-la-moneda-al-cerrar/2026-12-31/105649.html",
+      "fuente": "Cooperativa - País",
+      "region": "Nacional",
+      "resumen": "",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-31T13:56:49+00:00"
     },
     {
       "titulo": "Balance 2026: La caída de respaldo de Kast, la crisis de la oposición y las deudas políticas - ADN Radio",
@@ -5615,28 +5637,6 @@
         "Gobernadores regionales"
       ],
       "fecha": "2026-12-27T02:00:00+00:00"
-    },
-    {
-      "titulo": "Expresidente Boric propone a Kast paquete de medidas frente a la crisis ambiental del río Mapocho - Universidad de Chile",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWDUzRnRvbU12UmNTWndzbjlTN0ZyVXM3aHB2cWJPU2cyYVpiQ1RpeFBjQTJCOWEwQmJDODJnSFBvSWllLXA0bmJoai1CREN1MmxOTGdtcl9BdjBHNVRsbFBkaUdqcjBuMzNtVlk2QXlIMjJMQXJZSFhaWll0LUwxdFR4dFgyU0J1OHp4MkRxTUZDcnFHbDRKYUo0MEhLR2ZlMDhaWGlsdFBQYl90Y21FdFU2M3NCNnVSTEVKNm4zTVgzT1pnTGFDOGp6TXc4UQ?oc=5",
-      "fuente": "Radio Universidad de Chile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Expresidente Boric propone a Kast paquete de medidas frente a la crisis ambiental del río Mapocho&nbsp;&nbsp;Universidad de Chile",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-27T01:58:56+00:00"
-    },
-    {
-      "titulo": "Confirman que diputada  Gloria Naveillán (libertaria exrepublicana) se encuentra hospitalizada y gravemente enferma",
-      "link": "https://www.cambio21.cl/politica/confirman-que-diputada-libertaria-exrepublicana-gloria-naveillan-se-encuentra-hospitalizada-y-gravemente-enferma",
-      "fuente": "Cambio21",
-      "region": "Nacional",
-      "resumen": "La familia y el equipo de la diputada Gloria Naveillán comunicaron que la parlamentaria se encuentra hospitalizada y gravemente enferma. A través de un mensaje, su entorno agradeció profundamente las muestras de cariño y preocupación. Además, pidieron tenerla presente en las oraciones y enviarle fuerza y buenas energías para su pronta recuperación. Naveillán integra la [&#8230;]\nLa entrada Confirm",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-27T01:42:06+00:00"
     }
   ]
 }
