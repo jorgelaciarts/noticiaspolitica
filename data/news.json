@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-31T15:31:38.309231+00:00",
+  "actualizado": "2026-12-31T15:46:33.366348+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "José Antonio Kast presidente de la República - Diario Financiero",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRXNwWE1vZ0VWM1lzR0NNOVk3dzktNXlSRVlwWWJScGExZGhMYmp4OWVtMGxaT1ctS3A0ckZPRkNDWU9yUjlYOFRYNXBNbENaaTJEd1paLUJQcC1uYjNyMXE4Mk9HQi0ybFZrUTE1MEc0RVZ1aC1kT2l2NThIWEpaeS13cldRNFk?oc=5",
+      "fuente": "Diario Financiero (vía Google News)",
+      "region": "Nacional",
+      "resumen": "José Antonio Kast presidente de la República&nbsp;&nbsp;Diario Financiero",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-31T15:40:00+00:00"
+    },
     {
       "titulo": "Acusaciones a Carabineros, un registro de una explosión en una barricada y la reacción de Kast: el giro en el caso de la trombonista herida en la marcha contra Anglo American",
       "link": "https://www.theclinic.cl/2026/12/31/acusaciones-a-carabineros-un-registro-de-una-explosion-en-una-barricada-y-la-reaccion-de-kast-el-giro-en-el-caso-de-la-trombonista-herida-en-la-marcha-contra-anglo-american/",
@@ -5625,18 +5637,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-27T02:30:57+00:00"
-    },
-    {
-      "titulo": "Expresidente Boric se contacta con Kast y entrega propuesta de medidas para enfrentar crisis ambiental por derrames de Los Bronces. También está firmado por 9 exministros",
-      "link": "https://www.cambio21.cl/politica/expresidente-boric-se-contacta-con-kast-y-entrega-propuesta-de-medidas-para-enfrentar-crisis-ambiental-por-derrames-de-los-bronces-tambien-esta-firmado-por-9-exministros",
-      "fuente": "Cambio21",
-      "region": "Nacional",
-      "resumen": "El expresidente Gabriel Boric se comunicó durante la tarde de este sábado 26 de diciembre con el actual mandatario, José Antonio Kast, para entregarle una propuesta de medidas destinada a enfrentar la emergencia ambiental en el río Mapocho, vinculada a los derrames de la mina Los Bronces. El documento fue elaborado junto a exministros de [&#8230;]\nLa entrada Expresidente Boric se contacta con Kast",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-27T02:03:20+00:00"
     }
   ]
 }
