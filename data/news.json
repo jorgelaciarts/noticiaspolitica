@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-31T16:16:32.412710+00:00",
+  "actualizado": "2026-12-31T16:31:35.350904+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Senadora Camila Flores se sienta al lado de nuevo fiscal que la investigará por la “cuota Flores” y el exfiscal Carlos Gajardo asegura que “es una falta de criterio”",
+      "link": "https://www.cambio21.cl/pais/senadora-camila-flores-se-sienta-al-lado-de-nuevo-fiscal-que-la-investigara-por-la-cuota-flores-y-el-exfiscal-carlos-gajardo-asegura-que-es-una-falta-de-criterio",
+      "fuente": "Cambio21",
+      "region": "Nacional",
+      "resumen": "En Valparaíso asumió el nuevo Fiscal Regional Mario Carrera, que antes oficiaba en Arica. En la la investidura del nuevo jefe regional del Ministerio Público en la Quinta Región, el fiscal Carrera, llegaron importantes invitados y en primera fila estaba el Fiscal Nacional, Ángel Valencia, junto al nuevo persecutor regional. Y al lado de ellos [&#8230;]\nLa entrada Senadora Camila Flores se sienta a",
+      "categorias": [
+        "Senadores"
+      ],
+      "fecha": "2026-12-31T16:29:02+00:00"
+    },
     {
       "titulo": "Toledo y Campos: los ministros de Kast que quedaron en la mira de la oposición tras la crisis del río Mapocho",
       "link": "https://www.theclinic.cl/2026/12/31/toledo-y-campos-los-ministros-de-kast-que-quedaron-en-la-mira-de-la-oposicion-tras-la-crisis-del-rio-mapocho/",
@@ -263,6 +274,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-31T11:09:09+00:00"
+    },
+    {
+      "titulo": "Kast despide el año acorralado por una economía en recesión y la crisis del río Mapocho - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbDNRTUFXNVA2T180eFVjRDFOWjA5RWR2R0xUdmxjU05fMEdndUZPWXNaM1l3bFJxckl2NkpKZTlJck02Uko2RlJDNFMxNUJOaXhBRXVmMWdYeGc2Z3VuWUM2ZWt0MVNuZXV1N2N1cFlHVGZIam1hRE1DMlJ0TV9CNmdlNFY4d1pSU0swemdscTRiSGdBOXEtWFFic0o4czZJSklhNDRIbDY5emdySWZvbVdlTFR2UXdFb3V6UHEwcTZ4aUhjU3l3eEFrRnJGTHE2SEUxeDFhMNIB8gFBVV95cUxQblBrNWNlQ1hxeUk1dW92QWw0NG94TjZsQnBRVTRPS1NObEJ0dUhsRkdzbU1vLWhlXzRGY2ZZS3pWSWdsYlV2amVzcG1OT3JNV3daQmZKc0dRQUVHV1pNeHFZWERaay0yTVBxQ2x4VWFqZ0F0M0lYRWtXTmdwaVE3VURHQTBRV0NVazJfMU53Y0xnUUpmNS0xUkZKN0lHeE8yRXBuZUlNcnl1VFRJZXV6RHEwaHNwRkt3Y21vbzFaMktBZDVuaHFvTmpiLUVJRklFYUpWSFF2ZUtYa0ZJeGRhcEZ2Z2QtUURZYTZkOVM4X3BLdw?oc=5",
+      "fuente": "Infobae - América/Chile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Kast despide el año acorralado por una economía en recesión y la crisis del río Mapocho&nbsp;&nbsp;Infobae",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-31T11:02:00+00:00"
     },
     {
       "titulo": "Mujer herida en marcha contra Anglo American: Kast cuestiona acusaciones contra Carabineros - El Desconcierto",
@@ -5614,29 +5636,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-27T09:00:00+00:00"
-    },
-    {
-      "titulo": "El Mapocho arrastra a Kast al río - El Mostrador",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTDAzeDZubFFPT2RGX2M2MDk3ZjhqcnUwYV9PSXlPTXpERmVWS0s2OTh3eVdWeTl2bTFzajZPRUtKVDNaVkdvVGFQS3FhZC1ZcnNSc1g1WHVNYkJpaWgxQ0JSZWdHVDhqbWx5cklsbUk1OVdVU3ltLUpUTWFFWGttbGc0MTV5OGY3?oc=5",
-      "fuente": "El Mostrador (vía Google News)",
-      "region": "Nacional",
-      "resumen": "El Mapocho arrastra a Kast al río&nbsp;&nbsp;El Mostrador",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-27T08:16:23+00:00"
-    },
-    {
-      "titulo": "\"Se encuentra grave\": Partido Nacional Libertario comparte el estado de salud de la diputada Gloria Naveillan - 24Horas",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVlVQbDJjbGw1VFZDd2liMnhhay10N3RoY0F5czFZa1FYckdKVWc0TVJ4WGZyZVhjVERBdmVpaE5xUEwyc2ZmYkF0RWVNVjItWGpCdVZIeU55SDlxT2RZY0ZfY2l0NTlxRG05MXVRMGctQ2pBN3NKSHJ6SGRBLWNmZnpNVDJJcDFjdUFqanhvNWZWZlk5UVVtaHY3ZEMzLWpPM09Vdy1hcUJvY3o4OHdRetIBtgFBVV95cUxQSFlDQ3YteGVZME9vX3VTbjlaMGI0TS11ZVBoWENLZmFOUXdhT2V5cXV6ZmpEQmxFckFVN05QaDJDbkN6MnVCSWdpZ0kyRzRpNGdTaUFRelJlOGhWWG1lZHJOLXNJSFhQb1BMVUl5M0Faem92ZXRydUEtTklnZFFkaGVOejJBbFF1X1VZMzNPcy1Jci1lc1pTa2ZlWDJBUEFtemxDenc0LWFxaEpTN1l1V1R6bVBFdw?oc=5",
-      "fuente": "24Horas (vía Google News)",
-      "region": "Nacional",
-      "resumen": "\"Se encuentra grave\": Partido Nacional Libertario comparte el estado de salud de la diputada Gloria Naveillan&nbsp;&nbsp;24Horas",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-27T02:45:00+00:00"
     }
   ]
 }
