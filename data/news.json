@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-31T04:16:09.317773+00:00",
+  "actualizado": "2026-12-31T04:31:35.245073+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Gobierno de Kast pagó $159 millones a encuestadora fundada por hijos de Lavín sin contrato previo",
+      "link": "https://www.cambio21.cl/politica/gobierno-de-kast-pago-159-millones-a-encuestadora-fundada-por-hijos-de-lavin-sin-contrato-previo",
+      "fuente": "Cambio21",
+      "region": "Nacional",
+      "resumen": "Once días después de que asumiera José Antonio Kast, Chiletendencia SpA ya hacía encuestas para la Segegob. Siguió haciéndolas durante cinco meses, sin contrato ni procedimiento de compra. Fuentes internas del gobierno señalan que el servicio fue requerido por &#8220;las autoridades ministeriales de la época&#8221;, que ya se pagó y que se instruyeron procedimientos administrativos. [&#8230;]\nLa e",
+      "categorias": [
+        "Presidente",
+        "Diputados"
+      ],
+      "fecha": "2026-12-31T04:20:45+00:00"
+    },
     {
       "titulo": "Comuna de La Granja alza la voz por la recuperación del río Mapocho",
       "link": "https://www.cambio21.cl/tendencias/comuna-de-la-granja-alza-la-voz-por-la-recuperacion-del-rio-mapocho",
@@ -5621,17 +5633,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-26T20:09:50+00:00"
-    },
-    {
-      "titulo": "Alcalde Desbordes arremete contra Anglo American por el río Mapocho - El Día",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVnVpU2l6a25Ja1k5ZlV5VEtJNEMxSWFkdTZRalVPb0EwZUZZYVZZLVBTUXlpTHh3eHFfZlJvbDZycVo4SjRVbVJUN28zX0dvR21BN2xHQ2JZdHdKd1YtS0FTWm5NUkVDZFZyUnFMWXRqbUJHZko1RmFkWmpaMlV5QjRtQ1JkZW1XREQwbU5OTXBNVU42Qk9MdDRjdnBQOHBWSWYtZW9raGZ1ZUdLN0RoUE9VVzREdW1LMjczWllUZ1Q?oc=5",
-      "fuente": "El Día (La Serena, vía Google News)",
-      "region": "Coquimbo",
-      "resumen": "Alcalde Desbordes arremete contra Anglo American por el río Mapocho&nbsp;&nbsp;El Día",
-      "categorias": [
-        "Alcaldes"
-      ],
-      "fecha": "2026-12-26T19:34:11+00:00"
     }
   ]
 }
