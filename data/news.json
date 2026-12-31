@@ -1,7 +1,30 @@
 {
-  "actualizado": "2026-12-31T12:16:23.359687+00:00",
+  "actualizado": "2026-12-31T12:46:46.319818+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Senador Moreira (UDI) apunta contra Trump por nuevos aranceles al cobre: \"No se condice con el grado de amistad\" - Teletrece",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSFpPSFRUZlJ5dDJXY0E3XzFyN19raGFiQWxzQ2d0Yl9xOFFPbkRIRmZpZ0gyTU9KMmZkMXFaeTlxYVRlSG5hcTdKZ3djdXY3dVJlQUF2Mk5MUUFaZDNkd2d3a0NKVFVyMzZfejdMNkN3Y2dZOW9qRzJKWnlHQTllSGhSbFBqMmthQnNlQlZ3SGw4NFdvNmhEVXJ3QXJYblJGc0t5X1VKREdKbHRJRWtDd3ZDb1JFOUU?oc=5",
+      "fuente": "T13 (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Senador Moreira (UDI) apunta contra Trump por nuevos aranceles al cobre: \"No se condice con el grado de amistad\"&nbsp;&nbsp;Teletrece",
+      "categorias": [
+        "Partidos políticos",
+        "Senadores"
+      ],
+      "fecha": "2026-12-31T12:28:29+00:00"
+    },
+    {
+      "titulo": "Presidente Kast pide dejar que \"las instituciones funcionen\" en caso de mujer herida en protesta - Universidad de Chile",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUV9FOTNzZGcxYTQ1SVp1QzNBOEw0WXYtY2pIUUZ3dFNCWkZXRmxKV3lqSTVvRHhmdGJXWnMteThKdDVXVmpkRTBHcFRpYWdXMWc0VTFGa0Zlb3V4TXM3d3kwN0RrT3A1ZkhIYTJWdEtkV3oyeG45SXJwLXkwSFB0TjhwZVVjWFZydmVIWXFibDBxMVE0RFBYVkcyM3lFc3d3ZUtvU1NKTmkxcVZ1RDFTX1p1a3dTLVRUTVlJYkl2UFRtanBuc0NKTGJn?oc=5",
+      "fuente": "Radio Universidad de Chile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Presidente Kast pide dejar que \"las instituciones funcionen\" en caso de mujer herida en protesta&nbsp;&nbsp;Universidad de Chile",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-31T12:16:17+00:00"
+    },
     {
       "titulo": "Director de Activa Research analiza escenario de Kast: “Recuperar credibilidad, recuperar confianza no es fácil” - Radio Agricultura",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRWQtYXVCRDJMSFN6VWdNTlp3bXcxQ0xRbzNOT1ZBOGlPdm5IaTJXTDZaWnIwZ1NuMjRMM293ZkNZOTVSalNvYW1kXzMyQi1WTklOWnZJaDdGcTlfZHhrckR3eHB0MXNXdDRNVGJxQW9SVmREdFZ5Y0RlNHlaSmw4eTRnTmRfODNiYm9ScWd1ZjhXTFlERVMxWjRPR2M5Z1VHSzZ3TjFERnZhS2FWTlNWb1NLa0xDQ0RFaUpGVWZUMkxOUThxSU1tYlB3?oc=5",
@@ -5613,28 +5636,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-26T22:21:22+00:00"
-    },
-    {
-      "titulo": "Gobierno responde a propuesta de Boric por emergencia de Los Bronces y cuestiona gestión de su administración - Teletrece",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOak1OdlNBZDNBa3Y4b0NvemVER1FUeDg5bEctV0g0ZzZfbGFCWFVFbTVtXzFpd0NnWTVWR3c5WEVwU2dGc1V2Uk8xQUFmdU1RWEd3TjJpclBGLWVWeGR4ZmY3QmUtZVhjSFVNQ1RIZHlJYTJhS1NxTGlIbTVDSnRxdlRiOVlyR0YtRW9Gbk9kQi1vRmU1azlZcVFNUE9vVnpsOUhkMURESUNLOGJLSDAtbjNraFlTMm05TElyU29JY1NaWkFO?oc=5",
-      "fuente": "T13 (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Gobierno responde a propuesta de Boric por emergencia de Los Bronces y cuestiona gestión de su administración&nbsp;&nbsp;Teletrece",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-26T22:19:21+00:00"
-    },
-    {
-      "titulo": "Boric ofrece colaboración a Kast por crisis del Mapocho y plantea nuevas exigencias a Anglo American - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMmxnR3dsVWoxNGtiUTBscl9vSG9tdk5oSmxycXloR2JMS1pKS2FYbTdORHdkeWViWU5zZFN3V0JPLTZDTHNrZzVaek9veVV4Zm4tTXhOTjRxdjVsbndMMTliZ2FOYWR6UE4waEpaSjlZdW92SnZJZlQ0RU1iVVEtblZUcHZPbGs2MG5Ba0hVSnZCNUxTcm5FRGlTR1ZwRUNzWUtuelhvNl9IeHJ5YWhOS2Y0THJ6Wk56RkxsR2dFM2QxT1FqaS1mYjdDVXpMeTZkZDFtVTJLSlpwOFlmakhWOGNIeWVxVnBUWXhYQXZ4LXpIQjAzSF9GY2NaN25Wd3ZqamRUcHkyUm5qZGhYTHNuYw?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Boric ofrece colaboración a Kast por crisis del Mapocho y plantea nuevas exigencias a Anglo American&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-26T22:03:23+00:00"
     }
   ]
 }
