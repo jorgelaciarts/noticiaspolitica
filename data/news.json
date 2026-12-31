@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T20:46:28.329206+00:00",
+  "actualizado": "2026-12-31T21:01:28.776284+00:00",
   "total": 500,
   "items": [
     {
@@ -363,6 +363,17 @@
         "Diputados"
       ],
       "fecha": "2026-12-31T14:22:58+00:00"
+    },
+    {
+      "titulo": "Gobierno de Chile cuestiona arancel de Trump al cobre: \"Plantearemos nuestras preocupaciones - El Desconcierto",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT2t1d2hnY2xIb2VTUFlqc1NSSWs2UW9kOG1xSUpuVkxwS2p2NjdJT2VlV0pWYWtiekowSDY0RGhrN0lhWURSWF9jWFBfcWpQSWVEaXdYME85OXRqQVpwYktXZjVMVnRaaEtVVFpocjJ3d3VwV0FSdXhOZlNWVVNpZkN4RUs5MWhPTmNmZVRkX1FlTWlLaUl6eF8wQU1LN2F2SVlFc2x1cVU1OS16M3B2Rm8tTmw3VldBZUpQWGhoajlCVUVHS0hKYTh3?oc=5",
+      "fuente": "El Desconcierto (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Gobierno de Chile cuestiona arancel de Trump al cobre: \"Plantearemos nuestras preocupaciones&nbsp;&nbsp;El Desconcierto",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-31T14:19:00+00:00"
     },
     {
       "titulo": "A 9 meses del festejo: Contraloría ordena sumario en La Moneda por cóctel de Kast pagado de su bolsillo - El Desconcierto",
@@ -5622,19 +5633,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-27T15:13:53+00:00"
-    },
-    {
-      "titulo": "Gobernador del Ñuble: Con este Gobierno se paralizaron los acuerdos que veníamos impulsando",
-      "link": "https://www.cooperativa.cl/noticias/pais/region-de-nuble/gobernador-del-nuble-con-este-gobierno-se-paralizaron-los-acuerdos-que/2026-12-27/115546.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "El gobernador del Ñuble, Óscar Crisóstomo (PS), criticó al Gobierno de José Antonio Kast por la paralización de proyectos estratégicos en la región, lo que -a su juicio- ha provocado \"un frenazo\" en los acuerdos de Estado que se venían trabajando con administraciones anteriores.\nEn entrevista con La Tercera, la autoridad regional cuestionó el foco del Ejecutivo al señalar que \"la descentralización",
-      "categorias": [
-        "Presidente",
-        "Diputados",
-        "Gobernadores regionales"
-      ],
-      "fecha": "2026-12-27T14:55:46+00:00"
     }
   ]
 }
