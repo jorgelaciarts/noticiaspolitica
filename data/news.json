@@ -1,7 +1,18 @@
 {
-  "actualizado": "2027-01-01T11:46:19.087404+00:00",
+  "actualizado": "2027-01-01T12:01:28.877766+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Roban maletas, dinero y documentos desde el automóvil del senador Karim Bianchi en Curacaví",
+      "link": "https://laprensaaustral.cl/2027/01/01/roban-maletas-dinero-y-documentos-desde-el-automovil-del-senador-karim-bianchi-en-curacavi/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "El senador independiente Karim Bianchi denunció haber sido víctima de un robo mientras se encontraba en un restaurante de la comuna de Curacaví, en la Región Metropolitana. El hecho ocurrió durante el mediodía del miércoles, cuando desconocidos ingresaron a su automóvil y sustrajeron diversas especies que mantenía en su interior. Entre los artículos robados se...",
+      "categorias": [
+        "Senadores"
+      ],
+      "fecha": "2027-01-01T12:00:45+00:00"
+    },
     {
       "titulo": "El desastre del Gobierno de Kast: la lista de casos de incompetencias y escándalos que destruyeron Chile - El Desconcierto",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZndJa3JUV29ISU12V2lnT3k5MHlFSmM2Si1HMVRTQlVfZ0dIUnkxbFRqLU1jMllVV0VpUHlOU3M0aXRNUW9COFdyWXhDMk9GdlZ4c1A4WGhpenltUmZFT0JjSkQ3SW82d2pWUE1iNXFISm9QVzNCYUE2d3BsWlRqUjRURzlVTkdqclVZWkF3b0xHS1RSZTBnMkVxdEoweEJQR2luX1huRVoyZVNzTm12ZFpUTG9NdzVtVXRtUGpyNDBvR2d4SV9nZ2ZwN252OEZ1d2Zr?oc=5",
@@ -5623,18 +5634,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-28T01:26:46+00:00"
-    },
-    {
-      "titulo": "Derrame: Kast rechaza \"aprovechamiento político de una crisis tan grave\"",
-      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/derrame-kast-rechaza-aprovechamiento-politico-de-una-crisis-tan-grave/2026-12-27/221912.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "El Presidente José Antonio Kast expresó este domingo su rechazo hacia lo que calificó como un \"aprovechamiento político\" de la crisis de contaminación en el Río Mapocho, aunque sin nombrar a los actores cuestionados.\nTras sostener un nuevo Comité de Emergencia en La Moneda por las descargas de metales y sustancias tóxicas desde la mina Los Bronces, el Mandatario reiteró que \"la responsable de esta",
-      "categorias": [
-        "Presidente",
-        "Diputados"
-      ],
-      "fecha": "2026-12-28T01:19:12+00:00"
     }
   ]
 }
