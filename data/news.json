@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T15:31:41.021555+00:00",
+  "actualizado": "2027-01-01T15:46:30.476448+00:00",
   "total": 500,
   "items": [
     {
@@ -80,6 +80,17 @@
         "Presidente"
       ],
       "fecha": "2027-01-01T14:15:02+00:00"
+    },
+    {
+      "titulo": "arancel trump eeuu embajador kast - La Segunda - La Segunda",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdExQcUpMX1k5ZVY0N196UXltd2ZEdDBOb2pnS213aXAzTXdrb3VXSk84MFV2cnZqWVlheWpXTEZUNUxVbjhYWTM4dURRVFNvcmlPblJYQ2lpTWpTbmZxcmF4NXdsYU1ZbEFEbmZlQkZ3QWtlMHA5cWhUV0lJbnNxbVUtWDF5VUEtdzhsUWdpbnNSc1VhUmc1Qg?oc=5",
+      "fuente": "La Segunda (vía Google News)",
+      "region": "Nacional",
+      "resumen": "arancel trump eeuu embajador kast - La Segunda&nbsp;&nbsp;La Segunda",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2027-01-01T13:50:32+00:00"
     },
     {
       "titulo": "Organizaciones mapuche cuestionan falta de política indígena del Gobierno de Kast - Diario Tiempo21",
@@ -5626,17 +5637,6 @@
         "Diputados"
       ],
       "fecha": "2026-12-28T08:38:47+00:00"
-    },
-    {
-      "titulo": "Editorial Cambio21. El juicio ciudadano ya está hecho: El gobierno no tiene credibilidad ni confianza",
-      "link": "https://www.cambio21.cl/opinion/editorial-cambio21-el-juicio-ciudadano-ya-esta-hecho-el-gobierno-no-tiene-credibilidad-ni-confianza",
-      "fuente": "Cambio21",
-      "region": "Nacional",
-      "resumen": "Se va el año 2026 y en la ciudadanía hay molestia, decepción, ira ya acumulada por años, porque “los viejos y nuevos problemas” no se resuelven por quienes llegan a gobernar cada 4 años, que prometen “el oro y el moro” en las campañas electorales y nada se ha cumplido. Al contrario, el país retrocede [&#8230;]\nLa entrada Editorial Cambio21. El juicio ciudadano ya está hecho: El gobierno no tiene c",
-      "categorias": [
-        "Elecciones"
-      ],
-      "fecha": "2026-12-28T04:26:30+00:00"
     }
   ]
 }
