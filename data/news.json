@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T08:31:22.797159+00:00",
+  "actualizado": "2027-01-01T08:46:23.979918+00:00",
   "total": 500,
   "items": [
     {
@@ -34,6 +34,17 @@
         "Presidente"
       ],
       "fecha": "2027-01-01T02:03:45+00:00"
+    },
+    {
+      "titulo": "Republicanos bancada diputados - La Segunda - La Segunda",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUFIyY0VrVFpGYTUxdWhZWUJnajhWdjlGc1hHZWwxQk1jalgzT3AxOWZubXFzcnMwZ0VEd0hrTXlSdmJmcTktQmVIdGtvTjVQdUpnbGsyRndVYWdWZzc0dmRUTTBsNkVVSC11ejNpamxzRy1MWVM4VXJYZWlLZXUxMWpUanUxVWg3S0E3emE5UFhrd0Vm?oc=5",
+      "fuente": "La Segunda (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Republicanos bancada diputados - La Segunda&nbsp;&nbsp;La Segunda",
+      "categorias": [
+        "Diputados"
+      ],
+      "fecha": "2027-01-01T01:18:39+00:00"
     },
     {
       "titulo": "Presidente Kast en cadena nacional de fin de año: \"El 2027 será el año del crecimiento y del empleo\" - Emol",
@@ -5624,17 +5635,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-28T01:17:35+00:00"
-    },
-    {
-      "titulo": "Kast por crisis del Mapocho: \"Desde el primer día nuestro gobierno ha enfrentado esta crisis\" - BioBioChile",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNbHRwS1MxX2ZkUWFDejdoSVgzVDFkNjhiSEtxSVJBRHZueHg2dGZLVElfcU51SzNMWVQtSGd2aDlzcmE2c1kwSVhsSmU2amJKWkY5YzNJNXBCeFFIYWMtTFhJY3BBQ3N5TXR6ZDM0QThrU3dCRmJVTUpfdXZHdV9WRGZjMUVKeGxUUFVLWmh5THhaaTVDSklsdVZScHpySkF6dHZKVUw4ZG95YTZyanJOejRZaXVDRjlLakhXVURlRTBYYk1SQ012Ul9iemNqV05ZU0VkaWpkZWQxWWprbFlScU5RZkRnMkRkV2t5T0pBd0lYR3NfUUtmWWZtaUVORnNiclJN?oc=5",
-      "fuente": "BioBioChile (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Kast por crisis del Mapocho: \"Desde el primer día nuestro gobierno ha enfrentado esta crisis\"&nbsp;&nbsp;BioBioChile",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-28T01:15:26+00:00"
     }
   ]
 }
