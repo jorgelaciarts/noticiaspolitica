@@ -1,7 +1,18 @@
 {
-  "actualizado": "2027-01-02T11:46:37.393950+00:00",
+  "actualizado": "2027-01-02T12:01:25.529421+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Fondo Social Presidente de la República",
+      "link": "https://laprensaaustral.cl/2027/01/02/fondo-social-presidente-de-la-republica/",
+      "fuente": "La Prensa Austral (Punta Arenas)",
+      "region": "Magallanes",
+      "resumen": "En dependencias de la Biblioteca Pública Municipal Barrio 18 Septiembre, un total de 23 organizaciones sociales de la comuna de Punta Arenas resultaron adjudicatarias de recursos del Fondo Social Presidente de la República, modalidad FONDES 2026, por un monto global de $22.256.520, tras un proceso en el que más de 90 agrupaciones presentaron iniciativas y...",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2027-01-02T11:54:41+00:00"
+    },
     {
       "titulo": "Un justo reconocimiento a los alcaldes de Ñuble",
       "link": "https://ladiscusion.cl/un-justo-reconocimiento-a-los-alcaldes-de-nuble/",
@@ -5629,17 +5640,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-28T14:04:36+00:00"
-    },
-    {
-      "titulo": "Boric condena ataque de EEUU a Cuba: compara argumentos de Trump con las excusas de Hitler - El Mostrador",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNanVtU0ZKdVo1Z1pnVVpuNlo3R05Mc21ia3lyek1UOU1MTzAtaFdXNm9SeGVXUWdsTnJnMDZmcUtwTjY2VU03M25OSUFpcnpvUHdjTmRCNDA1NXV2TGdJd1B4NW1FcGptNlh6Ump2WUdkTmVXdGpUc1RGN3BFTXVfS3kxTXM0Vk5QZEhVeTQyM2F4R1hYaTNTU3ZoMUVKZ2RHTDFYYUFvQy1laHFtOENZWHdYUGVxUlZXNWJUT2JET0ItRll1TGE2cXh2V0lBSVlmeU9oc1lWbzA5QQ?oc=5",
-      "fuente": "El Mostrador (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Boric condena ataque de EEUU a Cuba: compara argumentos de Trump con las excusas de Hitler&nbsp;&nbsp;El Mostrador",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-28T13:53:36+00:00"
     }
   ]
 }
