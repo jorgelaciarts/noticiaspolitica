@@ -1,7 +1,18 @@
 {
-  "actualizado": "2027-01-02T13:01:33.292224+00:00",
+  "actualizado": "2027-01-02T13:16:25.343227+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "La Agenda para fiscalizar relaves que el gobierno de Kast sacó de Contraloría y que podría revivir en 2027 - El Desconcierto",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQWwxenBUeVdKMmJXZy1hXzBRUWhSTjhZSFlMM1dCdGN6ajZYaVJnd1puRXVRM242d0FtVThXbTlzT2w5elpVdGpHLTNpSlVXT01PZ1VvdVhRcUR4blpiQlhpeElSRjN3QVJ3OHBkRFQzZ0cxcEREeHJPb0M5YXc0NWhJZGhLNmVCSS1rM0VIM2R2VjhIVW9jM3hvVG1Ja1d5TW1aN2xxb1phUlQxWVdYWnQ1MHdQbGF6akNZcy1OUGlhZ0s5ZGhxZ2Fsa053c0tzaWdoeQ?oc=5",
+      "fuente": "El Desconcierto (vía Google News)",
+      "region": "Nacional",
+      "resumen": "La Agenda para fiscalizar relaves que el gobierno de Kast sacó de Contraloría y que podría revivir en 2027&nbsp;&nbsp;El Desconcierto",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2027-01-02T13:00:00+00:00"
+    },
     {
       "titulo": "Fondo Social Presidente de la República",
       "link": "https://laprensaaustral.cl/2027/01/02/fondo-social-presidente-de-la-republica/",
@@ -5629,17 +5640,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-28T14:07:21+00:00"
-    },
-    {
-      "titulo": "Ministro Mas: No creemos que llegamos tarde a la emergencia ambiental",
-      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/ministro-mas-no-creemos-que-llegamos-tarde-a-la-emergencia-ambiental/2026-12-28/110436.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "El ministro de Minería, Daniel Mas, abordó la mala evaluación del Gobierno respecto a su reacción ante la emergencia ambiental que afecta al Río Mapocho, cuando comenzó la extracción de solución ácida del tranque Pérez Caldera, perteneciente a la operación Los Bronces de Anglo American.\nEl líder de la cartera precisó que la operación comenzó con un ritmo bajo y se espera ir aumentándolo con el tie",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-28T14:04:36+00:00"
     }
   ]
 }
