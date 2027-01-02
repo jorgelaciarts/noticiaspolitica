@@ -1,7 +1,18 @@
 {
-  "actualizado": "2027-01-02T11:16:35.457149+00:00",
+  "actualizado": "2027-01-02T11:31:33.752461+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Un justo reconocimiento a los alcaldes de Ñuble",
+      "link": "https://ladiscusion.cl/un-justo-reconocimiento-a-los-alcaldes-de-nuble/",
+      "fuente": "La Discusión (Chillán)",
+      "region": "Ñuble",
+      "resumen": "Señor Director: Cuando ocurre un problema en el barrio, en un camino rural o en medio de una catástrofe, la puerta que primero golpean los vecinos es la del municipio. Durante este 2026, los alcaldes de las 21 comunas de Ñuble volvieron a estar a la altura de esa responsabilidad, demostrando un compromiso que merece [&#8230;]",
+      "categorias": [
+        "Alcaldes"
+      ],
+      "fecha": "2027-01-02T11:21:39+00:00"
+    },
     {
       "titulo": "Kaiser arremete contra La Moneda por crisis en Cuba  y califica de “pusilánime”  la postura del Gobierno",
       "link": "https://laprensaaustral.cl/2027/01/02/kaiser-arremete-contra-la-moneda-por-crisis-en-cuba-y-califica-de-pusilanime-la-postura-del-gobierno/",
@@ -5629,17 +5640,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-28T13:53:36+00:00"
-    },
-    {
-      "titulo": "Análisis del excanciller Walker: Agresión injustificada contra una dictadura totalitaria",
-      "link": "https://www.cooperativa.cl/noticias/mundo/cuba/analisis-del-excanciller-walker-agresion-injustificada-contra-una/2026-12-28/104538.html",
-      "fuente": "Cooperativa - País",
-      "region": "Nacional",
-      "resumen": "El exministro de Relaciones Exteriores Ignacio Walker aseguró en El Primer Café que el ataque de Estados Unidos a Cuba constituye una agresión injustificada, sin perjuicio de que la isla esté gobernada por una \"dictadura oprobiosa\".\nEl extimonel DC -actualmente independiente- enfatizó que se trata de una \"acción militar absolutamente contraria al derecho internacional\", pues el artículo 51 de la C",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-28T13:45:38+00:00"
     }
   ]
 }
