@@ -1,7 +1,18 @@
 {
-  "actualizado": "2027-01-02T01:16:20.073455+00:00",
+  "actualizado": "2027-01-02T01:31:27.213415+00:00",
   "total": 500,
   "items": [
+    {
+      "titulo": "Crisis de desempleo continúa y el gobierno sigue con sus metáforas. Por M. Margarita Indo, Profesora y Pdta DC RM",
+      "link": "https://www.cambio21.cl/opinion/crisis-de-desempleo-continua-y-el-gobierno-sigue-con-sus-metaforas-por-m-margarita-indo-profesora-y-pdta-dc-rm",
+      "fuente": "Cambio21",
+      "region": "Nacional",
+      "resumen": "La administración Kast con la leve reducción del desempleo del mes de diciembre a 9,7% destacó que era “una buena noticia y la creación de 160.000 empleos”, como siempre el gobierno sigue en las metáforas y medias verdades al mirar los datos del INE. La crisis de desempleo es fuerte y se agudizó este 2026 [&#8230;]\nLa entrada Crisis de desempleo continúa y el gobierno sigue con sus metáforas. Por ",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2027-01-02T01:17:04+00:00"
+    },
     {
       "titulo": "Codelco firmó acuerdo con Palantir antes de la visita de Peter Thiel a Chile y su reunión con Kast - BioBioChile",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORFhGd2J5MFZvSlN4bWJZQXdZLVdYZC1XWmRrX3JQNnhXRlNTZDBIdUJ5a0Z5XzFudnIwdk1wdUhRNXRmM092RHBWbTRnRWUzMEVUbmlHSS1FY3d1NmZWVmlCM3gyTUZMQXJsOWZvUVA3VG9oc0MwYTd3ZkMyZXJhVnlxeW5ubVVVTGsyb244R2liaFRqalZrV2pIM2I3V0VEUElFeGdtZnFBeG5xZThmTWVSR1M2dVpCSWJtN1Z3WVFZUWhMNzdzQ19aYmRNT0NBVlFJbHdZMUhyR2szRVctS3htV2NMVlZ3WnNZVnd2Nmo5bHdMcXQ1VDJR?oc=5",
@@ -347,6 +358,17 @@
         "Presidente"
       ],
       "fecha": "2027-01-01T09:52:00+00:00"
+    },
+    {
+      "titulo": "Autonomía Constitucional del Servel pasa a tercer trámite - Servicio Electoral de Chile (Servel)",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNHlNRmdSV2VGaG5fMXdQUkpLVmhweWFEa0xLbmMtVUY1eVJ4VDd3NkQ3X0o2YVl2RkJPNGJEbEtVZmp2Rkc3ZWdUMnltZUFMSlNIR3pUeldLaG5yV1hfNW9SRWQ1c3loQ0Z2Q2NCdm1VdjEzdzBkU2tkWm9iMF83c083a1dKTzNzeUZJa1RZSmhtTUU5VGNBbzVpa2Y?oc=5",
+      "fuente": "Servicio Electoral (Servel, vía Google News)",
+      "region": "Nacional",
+      "resumen": "Autonomía Constitucional del Servel pasa a tercer trámite&nbsp;&nbsp;Servicio Electoral de Chile (Servel)",
+      "categorias": [
+        "Servicio Electoral"
+      ],
+      "fecha": "2027-01-01T09:38:11+00:00"
     },
     {
       "titulo": "Kast destaca avances en seguridad y fija el crecimiento y el empleo como prioridades para 2027 - La Tercera",
@@ -5615,28 +5637,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-28T12:38:43+00:00"
-    },
-    {
-      "titulo": "Presidente de la CPC ante ofrecimiento de Boric por crisis ambiental: “Hay que dejar las trincheras políticas a un lado” - Radio Agricultura",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdlhaNUlReXFwOUlmZVFRdFVlVVlONEp5NG1UdjVzdTBxNVVsSC14NG4tVjBKeXZ1YjRnVDlZRndqazZmOWxnQjEyb2gtWmRNbzk4RG05NjVMVTR0aVN4VnVSRVVDNGJDRFdaa2Jrb0FBNzZMd3U4SzVIZ2VUemItSkhpdlV5U1pWeUJmYVdiMG53VXFfQkEyb1liNHJidnRwcVlremo2UC1qWmdhU21zbWxGLWdsUklqUWtJ?oc=5",
-      "fuente": "Radio Agricultura (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Presidente de la CPC ante ofrecimiento de Boric por crisis ambiental: “Hay que dejar las trincheras políticas a un lado”&nbsp;&nbsp;Radio Agricultura",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-28T12:34:46+00:00"
-    },
-    {
-      "titulo": "Noticias sobre Luis Cuello - El Desconcierto",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zQkE3RUJoQktCMV9nNWRCOUZoeWZyOWtFTWFGOEhpZUV5Nlp0NXhHX0ZQbE1jbDg1UnF4S2VlMVpuNENqQnZSbTdiWlBaYjhjU2lzeA?oc=5",
-      "fuente": "El Desconcierto (vía Google News)",
-      "region": "Nacional",
-      "resumen": "Noticias sobre Luis Cuello&nbsp;&nbsp;El Desconcierto",
-      "categorias": [
-        "Diputados"
-      ],
-      "fecha": "2026-12-28T12:31:58+00:00"
     }
   ]
 }
