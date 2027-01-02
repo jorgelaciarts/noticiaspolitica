@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T11:01:41.834367+00:00",
+  "actualizado": "2027-01-02T11:16:35.457149+00:00",
   "total": 500,
   "items": [
     {
@@ -27,6 +27,17 @@
         "Diputados"
       ],
       "fecha": "2027-01-02T11:00:14+00:00"
+    },
+    {
+      "titulo": "Newsletter Poder: Kast sacude al modelo y a la derecha",
+      "link": "https://www.theclinic.cl/2027/01/02/newsletter-poder-kast-sacude-al-modelo-y-a-la-derecha/",
+      "fuente": "The Clinic",
+      "region": "Nacional",
+      "resumen": "El periodista Juan Diego Montalva escribe una nueva edición del Newsletter Poder, centrada en las últimas cifras económicas del gobierno de Kast.\nThe post Newsletter Poder: Kast sacude al modelo y a la derecha appeared first on The Clinic.",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2027-01-02T11:00:00+00:00"
     },
     {
       "titulo": "Piñera y Kast: dos estilos para enfrentar una crisis minera - La Tercera",
@@ -4892,6 +4903,17 @@
       "fecha": "2026-12-28T21:14:37+00:00"
     },
     {
+      "titulo": "Boric compara a Trump con Hitler: El ataque a Cuba \"recuerda a las farsas esgrimidas para justificar la invasión a Polonia\" - Universidad de Chile",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeFU4a25JMHZ6d0lHc0dCQURVM0l5RXBRdVVWQ0NfOEdwTlY4ZDVfUG85emJSTU82SC1KOWlyQVZYMzRLQ1NkVFNyNDBpS1B3TW9LTHRhTnhrWktPWUlJRXBobXQ5Z0k0a2FRczB2Ml9ybDVkZ1c0WU82ZEJiR28wc1d2WmdhblpNaUtrMmpWVjJuTi1oeE5uMmJHSzg1SHJaM2VfWHIxWHgtRXZ4U25NYXd6UzI2Wmt2S2R0cDlwenFOdkpEMDI2cGFHcVRUNl9yM2hwOExQZ20xTGpSNkJ2cWFPMHhqSUIzYk44VA?oc=5",
+      "fuente": "Radio Universidad de Chile (vía Google News)",
+      "region": "Nacional",
+      "resumen": "Boric compara a Trump con Hitler: El ataque a Cuba \"recuerda a las farsas esgrimidas para justificar la invasión a Polonia\"&nbsp;&nbsp;Universidad de Chile",
+      "categorias": [
+        "Presidente"
+      ],
+      "fecha": "2026-12-28T21:04:41+00:00"
+    },
+    {
       "titulo": "Oposición respalda a Orrego y presiona al Gobierno para decretar estado de catástrofe por crisis ambiental de Los Bronces",
       "link": "https://www.cambio21.cl/pais/oposicion-respalda-a-orrego-y-presiona-al-gobierno-para-decretar-estado-de-catastrofe-por-crisis-ambiental-de-los-bronces",
       "fuente": "Cambio21",
@@ -5618,29 +5640,6 @@
         "Presidente"
       ],
       "fecha": "2026-12-28T13:45:38+00:00"
-    },
-    {
-      "titulo": "Diputados del PC, PS y Frente Amplio repudian ataque de EEUU a Cuba",
-      "link": "https://www.lanacion.cl/diputados-del-pc-ps-y-frente-amplio-repudian-ataque-de-eeuu-a-cuba/",
-      "fuente": "La Nación",
-      "region": "Nacional",
-      "resumen": "Parlamentarios de los partidos Comunista, Socialista y Frente Amplio condenaron el ataque de Estados Unidos a Cuba. Según dijo el presidente Donald Trump, este tenía como objetivo eliminar el “programa de drones y misiles ofensivos”.En su cuenta de X, el diputado Marcos Barraza (PC) condenó &#8220;categóricamente el cobarde y criminal ataque militar de Estados Unidos [&#8230;]\nThe post Diputados d",
-      "categorias": [
-        "Partidos políticos",
-        "Diputados"
-      ],
-      "fecha": "2026-12-28T13:45:11+00:00"
-    },
-    {
-      "titulo": "Kast cierra el año en crisis: por tercera semana consecutiva supera el 70% de desaprobación - El Nortero",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ19sTnJPMjlNVkNyUE5hX3VrajRZc19iX1BNNXM3RDk0NDVSNkNkWFVGMXhrRzF1QzZmcDktUnZ0c29GOXY2c3FTaXg2STJZNVRvZlIxaloxX2pQVGV4eTNQc19SMmM1ZjNObHh2MGhlQzh0QjVOTFpLeHVhbDFZakw2ajVJNHVNbVB2UDUyZjBfN2xtSG9iV3NobU11blVHamROTmUyUnVHVzV3V0NQQnh4ME9KamZPZC1GdGpsVXpSSFU?oc=5",
-      "fuente": "El Nortero (Antofagasta, vía Google News)",
-      "region": "Antofagasta",
-      "resumen": "Kast cierra el año en crisis: por tercera semana consecutiva supera el 70% de desaprobación&nbsp;&nbsp;El Nortero",
-      "categorias": [
-        "Presidente"
-      ],
-      "fecha": "2026-12-28T13:44:35+00:00"
     }
   ]
 }
